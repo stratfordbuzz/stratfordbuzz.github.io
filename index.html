@@ -309,7 +309,10 @@ function updateStats(){
   const todays = DATA.upcoming.filter(e => eventIsToday(e, today)).length;
   $("#stat-upcoming").textContent = live;
   $("#stat-today").textContent = todays;
-  const upd = DATA.generated ? new Date(DATA.generated+"T12:00:00").toLocaleDateString("en-CA",{month:"long",day:"numeric",year:"numeric"}) : "today";
+  // "generated" is a plain date (YYYY-MM-DD); take the date part in case a
+  // full datetime ever lands there, or the append below makes an Invalid Date.
+  const genDate = DATA.generated ? String(DATA.generated).split("T")[0] : "";
+  const upd = genDate ? new Date(genDate+"T12:00:00").toLocaleDateString("en-CA",{month:"long",day:"numeric",year:"numeric"}) : "today";
   $("#stat-updated").textContent = upd;
   $("#foot-updated").textContent = upd;
   $("#count-upcoming").textContent = "("+live+")";
