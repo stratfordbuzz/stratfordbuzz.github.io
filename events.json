@@ -1,23 +1,6 @@
 {
-  "generated": "2026-12-11",
   "today": "2026-12-11",
-  "sources": [
-    "https://visitstratford.ca/calendar/",
-    "https://ontarioeventsbuzz.ca/events-in-stratford",
-    "https://allevents.in/stratford/all",
-    "https://stayhappening.com/stratford",
-    "https://stratfordtheatre.com/events",
-    "https://stratfordtheatre.com/plays-2027",
-    "https://downtownstratford.ca/downtown-stratford-news/winter-wander-land-2/",
-    "https://www.stratford.ca/santa",
-    "https://www.facebook.com/events/1591945205955271/",
-    "https://www.facebook.com/events/2324772724762348/",
-    "https://www.facebook.com/events/3275373149328738/",
-    "https://www.facebook.com/events/1794693764976682/",
-    "https://www.facebook.com/events/1243687641768442/",
-    "https://calendar.stratford.ca",
-    "https://yourmagnoliagroup.com/blog.html/categories/canada"
-  ],
+  "generated": "2026-12-11T14:12:55.797038",
   "upcoming": [
     {
       "title": "Christmas Trail",
@@ -408,6 +391,21 @@
       "image": null,
       "featured": false,
       "page": "events/retro-music-bingo-christmas-party-20261211.html"
+    },
+    {
+      "title": "Paint Your Partner",
+      "date": "2026-12-11",
+      "end_date": "2026-12-23",
+      "start_time": "18:00",
+      "venue": "The Imagined Canvas",
+      "address": "95 Frederick St, Stratford, ON N5A 3V6",
+      "category": "Workshop",
+      "price": "$75",
+      "description": "A night to connect over creativity and humour — come with your partner, date or bestie for a fun ‘slightly guided’ painting night.",
+      "url": "https://www.eventbrite.ca/e/paint-your-partner-tickets-2004809650633",
+      "image": null,
+      "featured": false,
+      "page": "events/paint-your-partner-20261211.html"
     },
     {
       "title": "Messiah",
@@ -1124,7 +1122,7 @@
       "category": "Community",
       "price": "Free",
       "description": "A free festive evening walk through downtown Stratford to see the holiday lights.",
-      "url": "",
+      "url": "https://www.eventbrite.com/e/women-walking-stratford-festive-downtown-lights-walk-december-15-tickets-2005555146431",
       "image": null,
       "featured": false,
       "page": "events/women-walking-stratford-festive-downtown-lights-walk-20261215.html"
@@ -1312,14 +1310,14 @@
     {
       "title": "CREATIVE MARKETPLACE FAIR 2026",
       "date": "2026-12-18",
-      "end_date": null,
-      "start_time": null,
+      "end_date": "2026-12-20",
+      "start_time": "10:00",
       "venue": "Lakeside Drive (between North & Front Street)",
       "address": "65 Lakeside Drive, Stratford, ON N5A 7S3",
       "category": "Market",
-      "price": null,
+      "price": "Free",
       "description": "A creative marketplace fair at Stratford Art in the Park on Lakeside Drive.",
-      "url": "",
+      "url": "https://www.eventbrite.com/e/creative-marketplace-fair-2026-tickets-1992704354366",
       "image": null,
       "featured": false,
       "page": "events/creative-marketplace-fair-2026-20261218.html"
@@ -1385,6 +1383,21 @@
       "page": "events/lights-on-tales-trails-20261218.html"
     },
     {
+      "title": "Stratford Artists Takeover: The UNDER $250 Art Show — Artist Reception",
+      "date": "2026-12-18",
+      "end_date": null,
+      "start_time": "17:00",
+      "venue": "Matilda Gallery & Art Bar",
+      "address": "85 Downie St, Stratford, ON",
+      "category": "Market",
+      "price": "Free",
+      "description": "Artist reception for the Stratford Artists Takeover: The UNDER $250 Art Show at Matilda Gallery & Art Bar.",
+      "url": "https://www.eventbrite.ca/e/stratford-artists-takeover-the-under-250-art-show-artist-reception-tickets-2006344971820",
+      "image": null,
+      "featured": false,
+      "page": "events/stratford-artists-takeover-the-under-250-art-show-artist-reception-20261218.html"
+    },
+    {
       "title": "Pet Portrait Paint Night",
       "date": "2026-12-18",
       "end_date": null,
@@ -1392,9 +1405,9 @@
       "venue": "The Imagined Canvas",
       "address": "95 Frederick St, Stratford, ON N5A 3V6",
       "category": "Workshop",
-      "price": null,
+      "price": "$49.64",
       "description": "A beginner-friendly group paint night at The Imagined Canvas where you paint your pet from a photo you provide.",
-      "url": "",
+      "url": "https://www.eventbrite.ca/e/pet-portrait-paint-night-tickets-2004809819137",
       "image": null,
       "featured": false,
       "page": "events/pet-portrait-paint-night-20261218.html"
@@ -1572,9 +1585,9 @@
       "venue": "The Imagined Canvas",
       "address": "95 Frederick St, Stratford, ON N5A 3V6",
       "category": "Workshop",
-      "price": null,
+      "price": "$135.22",
       "description": "A full-day creative workshop at The Imagined Canvas.",
-      "url": "",
+      "url": "https://www.eventbrite.ca/e/create-your-day-full-day-workshop-tickets-2004809909407",
       "image": null,
       "featured": false,
       "page": "events/create-your-day-full-day-workshop-20261219.html"
@@ -2772,9 +2785,9 @@
       "venue": "Stratford Art in the Park",
       "address": "Lakeside Drive, Stratford, ON N5A 7S3",
       "category": "Market",
-      "price": null,
+      "price": "Free",
       "description": "A crafts market at Stratford Art in the Park on Lakeside Drive, running January 9-10.",
-      "url": "",
+      "url": "https://www.eventbrite.com/e/milabi-crafts-market-tickets-2003401563005",
       "image": null,
       "featured": false,
       "page": "events/milabi-crafts-market-20270109.html"
@@ -2825,6 +2838,21 @@
       "page": "events/what-makes-a-house-a-home-wooden-model-workshop-20270109.html"
     },
     {
+      "title": "What Makes a House a Home · Wooden Model Workshop in Stratford (Morning)",
+      "date": "2027-01-09",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "The Falstaff Family Centre",
+      "address": "35 Waterloo Street North, Stratford, ON",
+      "category": "Workshop",
+      "price": "$84.55–$144.72",
+      "description": "A wooden model workshop in Stratford with Crafted Calm.",
+      "url": "https://www.eventbrite.com/e/what-makes-a-house-a-home-wooden-model-workshop-in-stratford-morning-tickets-2006235496376",
+      "image": null,
+      "featured": false,
+      "page": "events/what-makes-a-house-a-home-wooden-model-workshop-in-stratford-morning-20270109.html"
+    },
+    {
       "title": "Soup's On",
       "date": "2027-01-09",
       "end_date": null,
@@ -2838,6 +2866,21 @@
       "image": null,
       "featured": false,
       "page": "events/soup-s-on-20270109.html"
+    },
+    {
+      "title": "What Makes a House a Home · Wooden Model Workshop in Stratford (2 PM)",
+      "date": "2027-01-09",
+      "end_date": null,
+      "start_time": "14:00",
+      "venue": "The Falstaff Family Centre",
+      "address": "35 Waterloo Street North, Stratford, ON",
+      "category": "Workshop",
+      "price": "$84.55–$144.72",
+      "description": "A wooden model workshop in Stratford with Crafted Calm.",
+      "url": "https://www.eventbrite.com/e/what-makes-a-house-a-home-wooden-model-workshop-in-stratford-2-pm-tickets-2006235705000",
+      "image": null,
+      "featured": false,
+      "page": "events/what-makes-a-house-a-home-wooden-model-workshop-in-stratford-2-pm-20270109.html"
     },
     {
       "title": "Creatures of Light at Night",
@@ -2862,9 +2905,9 @@
       "venue": "Best Western Plus The Arden Park Hotel",
       "address": "552 Ontario Street, Stratford, ON",
       "category": "Market",
-      "price": null,
-      "description": "The Stratford Toys, Games, & Collectibles Show at the Arden Park Hotel.",
-      "url": "https://www.eventbrite.ca/o/stratford-toys-games-and-collectibles-shows-64547430173",
+      "price": "$5 at the door",
+      "description": "The Stratford Toys, Games, & Collectibles Show at the Arden Park Hotel. Adults $5 cash at the door; kids 12 and under free.",
+      "url": "https://www.eventbrite.ca/e/stratford-toys-games-collectibles-show-january-10-2027-tickets-2005080101559",
       "image": null,
       "featured": false,
       "page": "events/stratford-toys-games-collectibles-show-20270110.html"
@@ -2924,7 +2967,7 @@
       "category": "Community",
       "price": "Free",
       "description": "A free Indigenous arts and cultural learning workshop on dream catchers, led by Knowledge Carrier Christin Dennis.",
-      "url": "",
+      "url": "https://www.eventbrite.ca/e/indigenous-arts-and-cultural-learning-series-dream-catchers-tickets-2006412661281",
       "image": null,
       "featured": false,
       "page": "events/indigenous-arts-and-cultural-learning-series-dream-catchers-20270113.html"
@@ -3005,6 +3048,21 @@
       "page": "events/stratford-farmers-market-20270116.html"
     },
     {
+      "title": "Indigenous Arts and Cultural Learning Series - Men's Talking Circle (18+)",
+      "date": "2027-01-16",
+      "end_date": null,
+      "start_time": "18:00",
+      "venue": "Falstaff Family Centre",
+      "address": "35 Waterloo Street North, Stratford, ON N5A 5H6",
+      "category": "Community",
+      "price": "Free",
+      "description": "A free Indigenous arts and cultural learning workshop — Men’s Talking Circle (18+), led by Knowledge Carrier Christin Dennis.",
+      "url": "https://www.eventbrite.ca/e/indigenous-arts-and-cultural-learning-series-mens-talking-circle-18-tickets-2006436493564",
+      "image": null,
+      "featured": false,
+      "page": "events/indigenous-arts-and-cultural-learning-series-men-s-talking-circle-18-20270116.html"
+    },
+    {
       "title": "Live Music - Double Take",
       "date": "2027-01-16",
       "end_date": null,
@@ -3078,6 +3136,21 @@
       "image": null,
       "featured": false,
       "page": "events/dotable-mandalas-20270120.html"
+    },
+    {
+      "title": "Indigenous Arts and Cultural Learning Series - Bone Chokers",
+      "date": "2027-01-20",
+      "end_date": null,
+      "start_time": "18:00",
+      "venue": "Falstaff Family Centre",
+      "address": "35 Waterloo Street North, Stratford, ON N5A 5H6",
+      "category": "Community",
+      "price": "Free",
+      "description": "A free Indigenous arts and cultural learning workshop on bone chokers, led by Knowledge Carrier Christin Dennis.",
+      "url": "https://www.eventbrite.ca/e/indigenous-arts-and-cultural-learning-series-bone-chokers-tickets-2006415126655",
+      "image": null,
+      "featured": false,
+      "page": "events/indigenous-arts-and-cultural-learning-series-bone-chokers-20270120.html"
     },
     {
       "title": "Flavours of Home: Syria — A Shared Table, A Journey, A New Home",
@@ -3879,12 +3952,12 @@
       "date": "2027-03-13",
       "end_date": null,
       "start_time": "20:00",
-      "venue": "Factory163",
-      "address": "163 King Street, Stratford, ON N5A 4S2",
+      "venue": "151 Lorne Ave E",
+      "address": "151 Lorne Avenue East, Stratford, ON N5A 7X2",
       "category": "Music",
-      "price": "From $10",
-      "description": "A teen rave at Factory163, Stratford's only teen EDM dance event.",
-      "url": "",
+      "price": "$10–$12.50",
+      "description": "A teen-only rave (ages 14–18, alcohol-free) with heavy bass and kandi trading.",
+      "url": "https://www.eventbrite.com/e/glow-riot-teen-rave-stratford-tickets-2004067141769",
       "image": null,
       "featured": false,
       "page": "events/glow-riot-teen-rave-stratford-20270313.html"
@@ -4079,7 +4152,7 @@
       "category": "Festival",
       "price": "$7–$37",
       "description": "Stratford Comicon at the Arden Park Hotel — comics, creators and collectibles.",
-      "url": "https://www.eventbrite.ca/e/stratford-comicon-april-17th-2027-comic-con-tickets-2005926293542?aff=ebdssbcategorybrowse",
+      "url": "https://www.eventbrite.ca/e/stratford-comicon-april-17th-2027-comic-con-tickets-2005926293542",
       "image": null,
       "featured": false,
       "page": "events/stratford-comicon-20270417.html"
@@ -4184,7 +4257,7 @@
       "category": "Market",
       "price": null,
       "description": "The Stratford Toys, Games, & Collectibles Show at the Arden Park Hotel.",
-      "url": "https://www.eventbrite.ca/e/stratford-toys-games-collectibles-show-may-2-2027-tickets-2005080539870?aff=ebdssbdestsearch",
+      "url": "https://www.eventbrite.ca/e/stratford-toys-games-collectibles-show-may-2-2027-tickets-2005080539870",
       "image": null,
       "featured": false,
       "page": "events/stratford-toys-games-collectibles-show-20270502.html"
