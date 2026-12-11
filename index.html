@@ -216,7 +216,8 @@ function render(){
   else events.sort((a,b)=> b.date.localeCompare(a.date));
 
   // filters
-  if(catFilter) events = events.filter(e => e.category === catFilter);
+  if(catFilter === "Free") events = events.filter(e => (e.price||"").toLowerCase() === "free");
+  else if(catFilter) events = events.filter(e => e.category === catFilter);
   if(quickFilter === "today") events = events.filter(e => eventIsToday(e, today));
   if(quickFilter === "weekend"){
     events = events.filter(e => {
@@ -309,7 +310,8 @@ function cardHTML(e, today, view, groupDate){
 function renderCats(){
   const row = $("#cat-row");
   row.innerHTML = '<button class="cat'+(catFilter===null?' active':'')+'" data-cat="">All</button>'
-    + CATS.map(c => '<button class="cat'+(catFilter===c?' active':'')+'" data-cat="'+c+'">'+c+'</button>').join("");
+    + CATS.map(c => '<button class="cat'+(catFilter===c?' active':'')+'" data-cat="'+c+'">'+c+'</button>').join("")
+    + '<button class="cat'+(catFilter==="Free"?' active':'')+'" data-cat="Free">Free</button>';
   row.querySelectorAll(".cat").forEach(b => b.addEventListener("click", () => {
     catFilter = b.dataset.cat || null;
     renderCats(); render();
