@@ -152,7 +152,7 @@
     </div>
     <div>
       <h4>Where the listings come from</h4>
-      <p>Events are gathered daily from Stratford's own sources and checked against the organizer's page before they appear here. Every listing links out to the real event — tickets, times and details live with the organizer, so please confirm there before you head out.</p>
+      <p>Events are gathered daily from Stratford's own sources and checked against the organizer's page before they appear here. Every listing has its own detail page here on Stratford Buzz, and each one links out to the organizer's real event page — tickets, times and details live with the organizer, so please confirm there before you head out.</p>
       <ul style="margin-top:10px">
         <li><a href="https://visitstratford.ca/calendar/" target="_blank" rel="noopener">Destination Stratford</a></li>
         <li><a href="https://ontarioeventsbuzz.ca/events-in-stratford" target="_blank" rel="noopener">Ontario Events Buzz</a></li>
@@ -176,6 +176,10 @@ let query = "";
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+// Detail pages live at events/<slug>.html — slug rule matches
+// data/build_detail_pages.py: slugify(title) + "-" + date-without-dashes.
+function slugify(s){ return s.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,""); }
+function detailURL(e){ return e.page || ("events/" + slugify(e.title) + "-" + e.date.replace(/-/g,"") + ".html"); }
 
 function fmtDay(iso){ const d = new Date(iso+"T12:00:00"); return d.toLocaleDateString("en-CA",{weekday:"long", month:"long", day:"numeric", year:"numeric"}); }
 function fmtShort(iso){ const d = new Date(iso+"T12:00:00"); return d.toLocaleDateString("en-CA",{month:"short", day:"numeric"}); }
@@ -270,7 +274,7 @@ function cardHTML(e, today, view, groupDate){
     + '<div class="date-block"><div class="dow">'+dow+'</div><div class="day">'+day+'</div><div class="mon">'+mon+'</div>'
     + (range ? '<div class="range">'+range+'</div>' : '') + '</div>'
     + '<div class="card-body">'
-    + '<h3><a href="'+esc(e.url)+'" target="_blank" rel="noopener">'+esc(e.title)+'</a></h3>'
+    + '<h3><a href="'+esc(detailURL(e))+'">'+esc(e.title)+'</a></h3>'
     + '<div class="meta"><span>🕐 '+esc(time)+'</span><span>📍 '+esc(e.venue)+addr+'</span><span class="price">'+price+'</span></div>'
     + '<div class="pills"><span class="pill cat-'+esc(e.category)+'">'+esc(e.category)+'</span>'
     + (ongoing ? '<span class="pill free">Ongoing now</span>' : '')
@@ -278,7 +282,7 @@ function cardHTML(e, today, view, groupDate){
     + (ended ? '<span class="pill">Ended</span>' : '')
     + '</div>'
     + (e.description ? '<p class="desc">'+esc(e.description)+'</p>' : '')
-    + '<a class="details-link" href="'+esc(e.url)+'" target="_blank" rel="noopener">Event details &amp; tickets →</a>'
+    + '<a class="details-link" href="'+esc(detailURL(e))+'">Event details →</a>'
     + '</div></article>';
 }
 
