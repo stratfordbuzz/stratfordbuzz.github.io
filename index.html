@@ -89,9 +89,6 @@
   .pill.cat-Food{color:#e8b25e;border-color:rgba(232,178,94,.45)}
   .pill.free{color:#8fce9b;border-color:rgba(143,206,155,.45)}
   .pill.featured{color:#e8c96a;border-color:rgba(232,201,106,.6);background:rgba(232,201,106,.10)}
-  .featured-sec{margin:6px 0 28px;border:1px solid rgba(232,201,106,.45);border-radius:var(--radius);padding:20px 20px 10px;background:linear-gradient(180deg,rgba(232,201,106,.08),rgba(232,201,106,.02))}
-  .featured-sec h2{font-size:1.2rem;font-weight:800;color:var(--gold-soft)}
-  .featured-sec .sub{color:var(--muted);font-size:.88rem;margin:4px 0 6px}
   .desc{margin-top:10px;color:#c9cdd6;font-size:.95rem}
   .details-link{display:inline-block;margin-top:12px;font-weight:600;font-size:.9rem}
   .empty{padding:60px 20px;text-align:center;color:var(--muted)}
@@ -136,6 +133,7 @@
     <div class="tabs">
       <button class="tab active" data-view="upcoming">All events <span class="count" id="count-upcoming"></span></button>
       <button class="tab" data-view="past">Past Events <span class="count" id="count-past"></span></button>
+      <a class="tab" href="featured.html">★ Featured Events</a>
     </div>
     <div class="filters">
       <input type="search" id="search" placeholder="Search events, venues, places…" aria-label="Search events">
@@ -230,19 +228,6 @@ function render(){
     events = events.filter(e => [e.title, e.venue, e.address, e.description, e.category].join(" ").toLowerCase().includes(q));
   }
 
-  // Featured Events — only on the unfiltered upcoming view
-  let featuredHTML = "";
-  if(view === "upcoming" && !catFilter && !quickFilter && !query){
-    const feat = DATA.upcoming.filter(e => e.featured && eventLive(e, today)).slice();
-    feat.sort((a,b)=> ((a.date < today ? today : a.date) + (a.start_time || "99")) < ((b.date < today ? today : b.date) + (b.start_time || "99")) ? -1 : 1);
-    if(feat.length){
-      featuredHTML = '<section class="featured-sec"><h2>★ Featured Events</h2>'
-        + '<p class="sub">From the Stratford Arts and Culture Collective and the Provocation Ideas Festival — checked daily.</p><div class="cards">';
-      feat.forEach(e => { featuredHTML += cardHTML(e, today, view, (e.date < today ? today : e.date)); });
-      featuredHTML += '</div></section>';
-    }
-  }
-
   if(!events.length){
     list.innerHTML = '<div class="empty"><h3>Nothing matches that.</h3><p>Try clearing a filter — or check back tomorrow, new listings land daily.</p></div>';
     return;
@@ -271,7 +256,7 @@ function render(){
     dayEvents.forEach(e => { html += cardHTML(e, today, view, date); });
     html += '</div>';
   });
-  list.innerHTML = featuredHTML + html;
+  list.innerHTML = html;
 }
 
 function cardHTML(e, today, view, groupDate){
