@@ -76,34 +76,6 @@
       "page": "events/friday-night-sessions-20261210.html"
     },
     {
-      "title": "Trivia & Music Bingo",
-      "date": "2026-12-10",
-      "end_date": "2026-12-29",
-      "start_time": null,
-      "venue": "The Bunker Performance Lounge & Cafe",
-      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
-      "category": "Community",
-      "price": "Free",
-      "description": "Free trivia and music bingo nights at The Bunker.",
-      "url": "https://ontarioeventsbuzz.ca/e/trivia-music-bingo-8752/",
-      "image": null,
-      "page": "events/trivia-music-bingo-20261210.html"
-    },
-    {
-      "title": "Open Mic Night",
-      "date": "2026-12-10",
-      "end_date": "2026-12-30",
-      "start_time": null,
-      "venue": "The Bunker Performance Lounge & Cafe",
-      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
-      "category": "Music",
-      "price": "Free",
-      "description": "The Bunker's free open mic night series, running through the end of December.",
-      "url": "https://ontarioeventsbuzz.ca/e/open-mic-night-8753/",
-      "image": null,
-      "page": "events/open-mic-night-20261210.html"
-    },
-    {
       "title": "Settlement Worker Drop-In Hours",
       "date": "2026-12-10",
       "end_date": "2026-12-31",
@@ -200,20 +172,6 @@
       "url": "https://www.stratford.ca/play-here/facility-rentals/arenas/public-skating/",
       "image": null,
       "page": "events/free-skating-20261210.html"
-    },
-    {
-      "title": "The 3 C's: Coffee, Connection and Conversation",
-      "date": "2026-12-10",
-      "end_date": "2026-12-16",
-      "start_time": "09:30",
-      "venue": "Stratford Agriplex",
-      "address": "357 McCarthy Road, Stratford, ON",
-      "category": "Community",
-      "price": null,
-      "description": "A morning coffee and conversation group at the Agriplex.",
-      "url": "https://ontarioeventsbuzz.ca/e/the-3-c-s-coffee-connection-and-conversation-8715/",
-      "image": null,
-      "page": "events/the-3-c-s-coffee-connection-and-conversation-20261210.html"
     },
     {
       "title": "BattleBots",
@@ -505,7 +463,7 @@
       "category": "Workshop",
       "price": null,
       "description": "A hands-on mosaic stained glass workshop at The Imagined Canvas.",
-      "url": "https://stayhappening.com/e/grout-style-mosaic-stain-glass-workshop-E2IT05NFQFQ",
+      "url": "https://www.instagram.com/p/DfkEmDEoHZt/",
       "image": null,
       "page": "events/grout-style-mosaic-stained-glass-workshop-20261212.html"
     },
@@ -561,7 +519,7 @@
       "category": "Workshop",
       "price": null,
       "description": "A crafternoon workshop making flower-pressed plaques.",
-      "url": "https://stayhappening.com/e/crafternoon-series-flower-pressed-plaques-E2IT036145U",
+      "url": "https://www.eventbrite.ca/e/crafternoon-series-flower-pressed-plaques-tickets-2003088028214",
       "image": null,
       "page": "events/crafternoon-series-flower-pressed-plaques-20261212.html"
     },
@@ -589,7 +547,7 @@
       "category": "Workshop",
       "price": null,
       "description": "Make your own fresh Christmas arrangement at Cozyn's Garden Centre.",
-      "url": "https://stayhappening.com/e/create-your-own-fresh-christmas-arrangement-E2IT068CYJA",
+      "url": "https://www.facebook.com/cozyns/posts/pfbid0anZgnngUxSZ5VkW9igor81ntyMmvCcEvg2QXBhZqs3V1222U491LnXVBSGwDamcol",
       "image": null,
       "page": "events/create-your-own-fresh-christmas-arrangement-20261213.html"
     },
@@ -631,7 +589,7 @@
       "category": "Workshop",
       "price": "$44",
       "description": "A Bob Ross-style nostalgic landscape painting afternoon at The Imagined Canvas.",
-      "url": "https://stayhappening.com/e/nostalgic-landscapes-bob-style-E2IT03GWBRT",
+      "url": "https://www.eventbrite.com/e/nostalgic-landscapes-bob-style-tickets-2004175560051",
       "image": null,
       "page": "events/nostalgic-landscapes-bob-style-20261213.html"
     },
@@ -650,6 +608,20 @@
       "page": "events/paint-your-house-20261213.html"
     },
     {
+      "title": "Music Bingo at The Bunker",
+      "date": "2026-12-13",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Community",
+      "price": "Free",
+      "description": "Music bingo night at The Bunker — free, drop in.",
+      "url": "https://ontarioeventsbuzz.ca/e/trivia-music-bingo-8752/",
+      "image": null,
+      "page": "events/music-bingo-at-the-bunker-20261213.html"
+    },
+    {
       "title": "Stratford Warriors vs. St. Marys Lincolns",
       "date": "2026-12-13",
       "end_date": null,
@@ -664,6 +636,20 @@
       "page": "events/stratford-warriors-vs-st-marys-lincolns-20261213.html"
     },
     {
+      "title": "Music Bingo at The Bunker",
+      "date": "2026-12-14",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Community",
+      "price": "Free",
+      "description": "Music bingo night at The Bunker — free, drop in.",
+      "url": "https://ontarioeventsbuzz.ca/e/trivia-music-bingo-8752/",
+      "image": null,
+      "page": "events/music-bingo-at-the-bunker-20261214.html"
+    },
+    {
       "title": "SSYO Winter Recital",
       "date": "2026-12-14",
       "end_date": null,
@@ -673,7 +659,7 @@
       "category": "Music",
       "price": null,
       "description": "The Stratford Symphony Youth Orchestra's winter recital at Avondale United Church.",
-      "url": "https://stayhappening.com/e/ssyo-winter-recital-E2IT02N3CMG",
+      "url": "https://www.instagram.com/p/Dgc7xNAEZLN/",
       "image": null,
       "page": "events/ssyo-winter-recital-20261214.html"
     },
@@ -692,16 +678,58 @@
       "page": "events/paint-night-at-chuck-s-roadhouse-stratford-20261215.html"
     },
     {
+      "title": "Music Bingo at The Bunker",
+      "date": "2026-12-15",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Community",
+      "price": "Free",
+      "description": "Music bingo night at The Bunker — free, drop in.",
+      "url": "https://ontarioeventsbuzz.ca/e/trivia-music-bingo-8752/",
+      "image": null,
+      "page": "events/music-bingo-at-the-bunker-20261215.html"
+    },
+    {
+      "title": "The 3 C's: Coffee, Connection and Conversation",
+      "date": "2026-12-16",
+      "end_date": null,
+      "start_time": "09:30",
+      "venue": "Stratford Agriplex",
+      "address": "357 McCarthy Road, Stratford, ON",
+      "category": "Community",
+      "price": "Free for SLAAA members",
+      "description": "SLAAA 55+ social morning in Ritsma Hall at the Stratford Agriplex: coffee, connection and conversation, 9:30–11:00 AM. Free for SLAAA members; registration required.",
+      "url": "https://ontarioeventsbuzz.ca/e/the-3-c-s-coffee-connection-and-conversation-8715/",
+      "image": null,
+      "page": "events/the-3-c-s-coffee-connection-and-conversation-20261216.html"
+    },
+    {
+      "title": "Open Mic Night",
+      "date": "2026-12-16",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Free",
+      "description": "The Bunker's open mic night — bring a song, a poem, or just listen. Free, drop in.",
+      "url": "https://ontarioeventsbuzz.ca/e/open-mic-night-8753/",
+      "image": null,
+      "page": "events/open-mic-night-20261216.html"
+    },
+    {
       "title": "Ornament Decorating, Drop In",
       "date": "2026-12-17",
-      "end_date": null,
+      "end_date": "2026-12-20",
       "start_time": "12:00",
       "venue": "315 Front St, Unit 1",
       "address": "315 Front St, Unit 1, Stratford, ON",
       "category": "Workshop",
-      "price": null,
-      "description": "Drop-in ornament decorating in downtown Stratford.",
-      "url": "https://stayhappening.com/e/ornament-decorating-drop-in-E2IT07C14OM",
+      "price": "$34.99",
+      "description": "Drop-in ornament decorating at The Grove Rentals: $34.99 includes two ornaments and all supplies. Dec 17–18, 12–7 PM; Dec 19–20, 12–4 PM.",
+      "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02Q17RLq6iqZRww4m722TabSJLhmgApKVhMBLf1LwGJyf6crL7NrBVQTq1Hf5L7xxjl&id=61581649604582",
       "image": null,
       "page": "events/ornament-decorating-drop-in-20261217.html"
     },
@@ -854,7 +882,7 @@
       "address": "104 Wellington Street, Stratford, ON N5A 2L5",
       "category": "Music",
       "price": "$25–$30",
-      "description": "The Bunker's Saturday Night Live series presents A John Prine Christmas.",
+      "description": "The Souvenirs perform A John Prine Christmas — a holiday night of John Prine songs. Doors 7 PM, show 8 PM.",
       "url": "https://simpletix.com/e/saturday-night-live-a-john-prine-christmas-tickets-300245",
       "image": null,
       "page": "events/saturday-night-live-a-john-prine-christmas-20261219.html"
@@ -872,20 +900,6 @@
       "url": "https://facebook.com/events/s/21st-annual-holiday-shaker/1072886489099134/",
       "image": null,
       "page": "events/21st-annual-holiday-shaker-20261219.html"
-    },
-    {
-      "title": "A John Prine Christmas tour",
-      "date": "2026-12-19",
-      "end_date": null,
-      "start_time": "22:00",
-      "venue": "The Bunker Performance Lounge & Cafe",
-      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
-      "category": "Music",
-      "price": null,
-      "description": "A John Prine Christmas tour stop at The Bunker — a late show on the same night as the Saturday Night Live set.",
-      "url": "https://happeningnext.com/event/a-john-prine-christmas-tour-eid3a0eajh7ph",
-      "image": null,
-      "page": "events/a-john-prine-christmas-tour-20261219.html"
     },
     {
       "title": "Rod Beattie's A Christmas Carol",
@@ -916,6 +930,34 @@
       "page": "events/sff-hallmark-christmas-20261220.html"
     },
     {
+      "title": "Trivia Night at The Bunker",
+      "date": "2026-12-20",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Community",
+      "price": "Free",
+      "description": "Trivia night at The Bunker — free, drop in.",
+      "url": "https://ontarioeventsbuzz.ca/e/trivia-music-bingo-8752/",
+      "image": null,
+      "page": "events/trivia-night-at-the-bunker-20261220.html"
+    },
+    {
+      "title": "Trivia Night at The Bunker",
+      "date": "2026-12-21",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Community",
+      "price": "Free",
+      "description": "Trivia night at The Bunker — free, drop in.",
+      "url": "https://ontarioeventsbuzz.ca/e/trivia-music-bingo-8752/",
+      "image": null,
+      "page": "events/trivia-night-at-the-bunker-20261221.html"
+    },
+    {
       "title": "Social Art @ Montana's Stratford",
       "date": "2026-12-22",
       "end_date": null,
@@ -928,6 +970,20 @@
       "url": "https://stayhappening.com/e/social-art-montanas-stratford-in-the-pumpkin-patch-E2IT03ANYKO",
       "image": null,
       "page": "events/social-art-montana-s-stratford-20261222.html"
+    },
+    {
+      "title": "Trivia Night at The Bunker",
+      "date": "2026-12-22",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Community",
+      "price": "Free",
+      "description": "Trivia night at The Bunker — free, drop in.",
+      "url": "https://ontarioeventsbuzz.ca/e/trivia-music-bingo-8752/",
+      "image": null,
+      "page": "events/trivia-night-at-the-bunker-20261222.html"
     },
     {
       "title": "Women Walking — Full Moon Walk",
@@ -967,7 +1023,7 @@
       "category": "Family",
       "price": null,
       "description": "A gluten-free sampler sizzler event on Ontario Street.",
-      "url": "https://stayhappening.com/e/sampler-sizzler-gluten-free-E2IT00KALAC",
+      "url": "https://www.facebook.com/reel/1093290140392980/",
       "image": null,
       "page": "events/sampler-sizzler-gluten-free-20261223.html"
     },
@@ -995,9 +1051,51 @@
       "category": "Music",
       "price": null,
       "description": "A Christmas concert and sing-along at Jubilee Stratford.",
-      "url": "https://stayhappening.com/e/stratford-christmas-concert-andamp-sing-along-E2IT05FIQBI",
+      "url": "https://thewiebesmusic.com/tour-dates/",
       "image": null,
       "page": "events/stratford-christmas-concert-sing-along-20261223.html"
+    },
+    {
+      "title": "Open Mic Night",
+      "date": "2026-12-23",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Free",
+      "description": "The Bunker's open mic night — bring a song, a poem, or just listen. Free, drop in.",
+      "url": "https://ontarioeventsbuzz.ca/e/open-mic-night-8753/",
+      "image": null,
+      "page": "events/open-mic-night-20261223.html"
+    },
+    {
+      "title": "Open Mic Night",
+      "date": "2026-12-24",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Free",
+      "description": "The Bunker's open mic night — bring a song, a poem, or just listen. Free, drop in.",
+      "url": "https://ontarioeventsbuzz.ca/e/open-mic-night-8753/",
+      "image": null,
+      "page": "events/open-mic-night-20261224.html"
+    },
+    {
+      "title": "Open Mic Night",
+      "date": "2026-12-25",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Free",
+      "description": "The Bunker's open mic night — bring a song, a poem, or just listen. Free, drop in.",
+      "url": "https://ontarioeventsbuzz.ca/e/open-mic-night-8753/",
+      "image": null,
+      "page": "events/open-mic-night-20261225.html"
     },
     {
       "title": "Stratford Farmers' Market",
@@ -1012,6 +1110,76 @@
       "url": "https://ontarioeventsbuzz.ca/e/stratford-farmers-market-8787/",
       "image": null,
       "page": "events/stratford-farmers-market-20261226.html"
+    },
+    {
+      "title": "Open Mic Night",
+      "date": "2026-12-26",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Free",
+      "description": "The Bunker's open mic night — bring a song, a poem, or just listen. Free, drop in.",
+      "url": "https://ontarioeventsbuzz.ca/e/open-mic-night-8753/",
+      "image": null,
+      "page": "events/open-mic-night-20261226.html"
+    },
+    {
+      "title": "Open Mic Night",
+      "date": "2026-12-27",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Free",
+      "description": "The Bunker's open mic night — bring a song, a poem, or just listen. Free, drop in.",
+      "url": "https://ontarioeventsbuzz.ca/e/open-mic-night-8753/",
+      "image": null,
+      "page": "events/open-mic-night-20261227.html"
+    },
+    {
+      "title": "Open Mic Night",
+      "date": "2026-12-28",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Free",
+      "description": "The Bunker's open mic night — bring a song, a poem, or just listen. Free, drop in.",
+      "url": "https://ontarioeventsbuzz.ca/e/open-mic-night-8753/",
+      "image": null,
+      "page": "events/open-mic-night-20261228.html"
+    },
+    {
+      "title": "Open Mic Night",
+      "date": "2026-12-29",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Free",
+      "description": "The Bunker's open mic night — bring a song, a poem, or just listen. Free, drop in.",
+      "url": "https://ontarioeventsbuzz.ca/e/open-mic-night-8753/",
+      "image": null,
+      "page": "events/open-mic-night-20261229.html"
+    },
+    {
+      "title": "Open Mic Night",
+      "date": "2026-12-30",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Free",
+      "description": "The Bunker's open mic night — bring a song, a poem, or just listen. Free, drop in.",
+      "url": "https://ontarioeventsbuzz.ca/e/open-mic-night-8753/",
+      "image": null,
+      "page": "events/open-mic-night-20261230.html"
     },
     {
       "title": "Out of the Ashes NYE Gala",
@@ -1107,7 +1275,7 @@
       "category": "Community",
       "price": null,
       "description": "A weekly trivia night at Gilly's Pubhouse.",
-      "url": "https://stayhappening.com/e/stratford-gillys-trivia-night-E2IT062K5BT",
+      "url": "https://www.gillyspubhouse.online/entertainment",
       "image": null,
       "page": "events/stratford-gilly-s-trivia-night-20270105.html"
     },
@@ -1373,7 +1541,7 @@
       "category": "Market",
       "price": null,
       "description": "The Stratford Wedding Expo at the Arden Park Hotel — vendors and ideas for winter weddings.",
-      "url": "https://stayhappening.com/e/stratford-wedding-expo-winter-2027-E2IT04VHRF6",
+      "url": "https://www.theweddingring.ca/stratford-wedding-expo",
       "image": null,
       "page": "events/stratford-wedding-expo-winter-2027-20270130.html"
     },
@@ -1415,7 +1583,7 @@
       "category": "Community",
       "price": null,
       "description": "A weekly trivia night at Gilly's Pubhouse.",
-      "url": "https://stayhappening.com/e/stratford-gillys-trivia-night-E2IT062S5I7",
+      "url": "https://www.gillyspubhouse.online/entertainment",
       "image": null,
       "page": "events/stratford-gilly-s-trivia-night-20270202.html"
     },
@@ -1457,7 +1625,7 @@
       "category": "Music",
       "price": null,
       "description": "An evening of live music at Jobsite Brewing Company.",
-      "url": "https://stayhappening.com/e/jobsite-brewing-E2IT04VHRCB",
+      "url": "https://www.jobsitebrewing.ca/new-events-1",
       "image": null,
       "page": "events/live-music-at-jobsite-brewing-20270212.html"
     },
@@ -1513,7 +1681,7 @@
       "category": "Community",
       "price": null,
       "description": "A weekly trivia night at Gilly's Pubhouse.",
-      "url": "https://stayhappening.com/e/stratford-gillys-trivia-night-E2IT0633E7P",
+      "url": "https://www.gillyspubhouse.online/entertainment",
       "image": null,
       "page": "events/stratford-gilly-s-trivia-night-20270302.html"
     },
@@ -1541,7 +1709,7 @@
       "category": "Market",
       "price": null,
       "description": "The Stratford Toys, Games, & Collectibles Show at the Arden Park Hotel.",
-      "url": "https://stayhappening.com/e/stratford-toys-games-andamp-collectibles-show-march-14-2027-E118SB85LOE80",
+      "url": "https://www.facebook.com/StratfordToysGamesCollectiblesShow/posts/pfbid02HRCqyoi9rEgpT5Q1qGXsxmFzwvHa587BW1p3hUFzPy7WsNfAp4L6outmbWq5BUkJl",
       "image": null,
       "page": "events/stratford-toys-games-collectibles-show-20270314.html"
     },
@@ -1569,7 +1737,7 @@
       "category": "Music",
       "price": null,
       "description": "The Kiwanis Festival of the Performing Arts celebrates its 100th anniversary at Avondale United Church.",
-      "url": "https://stayhappening.com/e/100-years-of-harmony-kfpa-celebrates-its-100th-E2IT056Y3JB",
+      "url": "https://www.facebook.com/KFPAStratford/posts/pfbid0wisoR5FmaAthodUydofaYrSEH7HPccia9Y9rg2SvqDste9jZmW4cbHYCLyyujDNBl",
       "image": null,
       "page": "events/100-years-of-harmony-kfpa-celebrates-its-100th-20270402.html"
     },
@@ -1609,8 +1777,8 @@
       "venue": "Best Western Plus The Arden Park Hotel",
       "address": "552 Ontario Street, Stratford, ON",
       "category": "Sports",
-      "price": "$25–$73",
-      "description": "Game Changer Wrestling comes to Stratford for a live wrestling night at the Arden Park Hotel.",
+      "price": "$20–$35",
+      "description": "GCW — Ontario's longest-running wrestling promotion, live in Stratford: a charity wrestling night with Ontario wrestlers, merch, and a food-bank drive. Bring non-perishable food items.",
       "url": "https://stayhappening.com/e/gcw-stratford-april-17th-2027-live-wrestling-E118SB8LPNW05",
       "image": null,
       "page": "events/gcw-stratford-live-wrestling-20270417.html"
@@ -1921,7 +2089,7 @@
       "category": "Family",
       "price": null,
       "description": "Holiday photos and Christmas magic with Santa at Cozyn's Garden Centre.",
-      "url": "https://stayhappening.com/e/santa%E2%80%99s-coming-to-cozyn%E2%80%99s-holiday-photos-andamp-christmas-magic-E2IT068CXJS",
+      "url": "https://www.facebook.com/reel/1192101503382114/",
       "image": null,
       "page": "events/santa-s-coming-to-cozyn-s-holiday-photos-christmas-magic-20261205.html"
     },
@@ -1935,7 +2103,7 @@
       "category": "Workshop",
       "price": null,
       "description": "A Little Gardeners workshop making Santa's little greenery pots at Cozyn's.",
-      "url": "https://stayhappening.com/e/little-gardeners-santa%E2%80%99s-little-greenery-pot-workshop-E2IT068D1JN",
+      "url": "https://www.facebook.com/cozyns/posts/pfbid0anZgnngUxSZ5VkW9igor81ntyMmvCcEvg2QXBhZqs3V1222U491LnXVBSGwDamcol",
       "image": null,
       "page": "events/little-gardeners-santa-s-little-greenery-pot-workshop-20261205.html"
     },
@@ -1977,7 +2145,7 @@
       "category": "Workshop",
       "price": null,
       "description": "A full-day create-your-own workshop at The Imagined Canvas.",
-      "url": "https://stayhappening.com/e/create-your-day-full-day-workshop-E2IT036148R",
+      "url": "https://www.eventbrite.ca/e/create-your-day-full-day-workshop-tickets-2004176087629",
       "image": null,
       "page": "events/create-your-day-full-day-workshop-20261128.html"
     },
@@ -2061,7 +2229,7 @@
       "category": "Market",
       "price": "Free",
       "description": "The 2026 Christmas Market at the Stratford Rotary Complex.",
-      "url": "https://allevents.in/stratford/christmas-market/200029680007730?ref=faq",
+      "url": "https://www.facebook.com/groups/535133280506066/permalink/2037906923562020/",
       "image": null,
       "page": "events/2026-christmas-market-20261120.html"
     },
@@ -2131,7 +2299,7 @@
       "category": "Music",
       "price": null,
       "description": "Karaoke night at Chuck's Roadhouse in Stratford.",
-      "url": "https://stayhappening.com/e/karaoke-at-chucks-stratford-E2IT03BS62Q",
+      "url": "https://www.gemstoneentertainment.com/shows",
       "image": null,
       "page": "events/karaoke-at-chuck-s-stratford-20261120.html"
     },
@@ -2145,7 +2313,7 @@
       "category": "Market",
       "price": null,
       "description": "The Stratford Makers Market Christmas Market at the Rotary Complex.",
-      "url": "https://allevents.in/stratford/christmas-market/200029680007730?ref=faq",
+      "url": "https://www.facebook.com/groups/535133280506066/permalink/2037906923562020/",
       "image": null,
       "page": "events/stratford-makers-market-christmas-market-20261120.html"
     },
@@ -2257,7 +2425,7 @@
       "category": "Workshop",
       "price": "$44",
       "description": "A Bob Ross-style nostalgic landscape painting afternoon at The Imagined Canvas.",
-      "url": "https://stayhappening.com/e/nostalgic-landscapes-bob-style-E118SB7NDOG5Q",
+      "url": "https://www.eventbrite.com/e/nostalgic-landscapes-bob-style-tickets-2004175560051",
       "image": null,
       "page": "events/nostalgic-landscapes-bob-style-20261115.html"
     },
