@@ -62,20 +62,6 @@
       "page": "events/the-gift-exchange-20261209.html"
     },
     {
-      "title": "Friday Night Sessions",
-      "date": "2026-12-10",
-      "end_date": "2026-12-25",
-      "start_time": null,
-      "venue": "The Bunker Performance Lounge & Cafe",
-      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
-      "category": "Music",
-      "price": "Free",
-      "description": "The Bunker's free weekly Friday Night Sessions live music series, running through Christmas.",
-      "url": "https://www.bunkerstratford.com/event-details/sol-nights-jamaal-cody-eve-thompson-friday-night-sessions",
-      "image": null,
-      "page": "events/friday-night-sessions-20261210.html"
-    },
-    {
       "title": "Settlement Worker Drop-In Hours",
       "date": "2026-12-10",
       "end_date": "2026-12-31",
@@ -396,20 +382,6 @@
       "url": "https://www.stratfordwarriors.hockey/a-december-to-remember-celebrate-the-holiday-season-with-the-stratford-warriors",
       "image": null,
       "page": "events/stratford-warriors-vs-lasalle-vipers-20261211.html"
-    },
-    {
-      "title": "Sol Nights, Jamaal Cody, Lauren Neilson — Friday Night Sessions",
-      "date": "2026-12-11",
-      "end_date": null,
-      "start_time": "20:00",
-      "venue": "The Bunker Performance Lounge & Cafe",
-      "address": "104 Wellington St, Stratford, ON N5A",
-      "category": "Music",
-      "price": "Free (tips)",
-      "description": "Live music at The Bunker as part of the Friday Night Sessions series. Doors 7 PM, music 8 PM; the night runs on tips and merch.",
-      "url": "https://www.facebook.com/events/1591945205955271/",
-      "image": null,
-      "page": "events/sol-nights-jamaal-cody-lauren-neilson-friday-night-sessions-20261211.html"
     },
     {
       "title": "Friday Night Sessions: Sol Nights, Jamaal Cody, Lauren Neilson",
@@ -1967,6 +1939,20 @@
     }
   ],
   "past": [
+    {
+      "title": "SWFF Bring Your Own Vinyl Night",
+      "date": "2026-12-10",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": null,
+      "description": "SWFF Presents: Bring Your Own Vinyl Night at The Bunker.",
+      "url": "https://www.bunkerstratford.com/event-details/swff-presents-bring-your-own-vinyl-night-2026-12-10-19-00",
+      "image": null,
+      "page": "events/swff-bring-your-own-vinyl-night-20261210.html"
+    },
     {
       "title": "International Inspirations: David Chang",
       "date": "2026-12-10",
