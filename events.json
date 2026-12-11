@@ -104,20 +104,6 @@
       "page": "events/thursday-night-writing-club-20261210.html"
     },
     {
-      "title": "Variety Nights",
-      "date": "2026-12-10",
-      "end_date": "2026-12-31",
-      "start_time": null,
-      "venue": "The Bunker Performance Lounge & Cafe",
-      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
-      "category": "Music",
-      "price": "Free",
-      "description": "Free variety performance nights at The Bunker.",
-      "url": "https://ontarioeventsbuzz.ca/e/variety-nights-8754/",
-      "image": null,
-      "page": "events/variety-nights-20261210.html"
-    },
-    {
       "title": "COMMON COLLECTIVE: if you lived here, you'd be home by now",
       "date": "2026-12-10",
       "end_date": "2027-01-10",
@@ -392,8 +378,8 @@
       "address": "194 Avondale Ave, Stratford, ON N5A 6N4",
       "category": "Music",
       "price": "$25–$60",
-      "description": "Handel's Messiah, presented jointly by the Stratford Symphony Orchestra and the Stratford Concert Choir, with soloists Alana Stevenson, Celine Cascanette and Marcel van Helden.",
-      "url": "https://ontarioeventsbuzz.ca/e/messiah-8767/",
+      "description": "Handel's Messiah, presented jointly by the Stratford Symphony Orchestra and the Stratford Concert Choir, with soloists Allana Stevenson, Celine Cascanette, Marcel van Helden and Alasdair Campbell.",
+      "url": "https://www.zeffy.com/en-CA/ticketing/messiah-6",
       "image": null,
       "page": "events/messiah-20261211.html"
     },
@@ -426,6 +412,20 @@
       "page": "events/sol-nights-jamaal-cody-lauren-neilson-friday-night-sessions-20261211.html"
     },
     {
+      "title": "Friday Night Sessions: Sol Nights, Jamaal Cody, Lauren Neilson",
+      "date": "2026-12-11",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Free",
+      "description": "Friday Night Sessions with Sol Nights, Jamaal Cody and Lauren Neilson.",
+      "url": "https://www.bunkerstratford.com/event-details/sol-nights-jamaal-cody-lauren-neilson-friday-night-sessions",
+      "image": null,
+      "page": "events/friday-night-sessions-sol-nights-jamaal-cody-lauren-neilson-20261211.html"
+    },
+    {
       "title": "Stratford Farmers' Market",
       "date": "2026-12-12",
       "end_date": null,
@@ -435,7 +435,7 @@
       "category": "Market",
       "price": null,
       "description": "One of Ontario's oldest farmers' markets (est. 1855), open every Saturday 7 AM to noon with farm-fresh produce, meats, cheeses and handcrafted goods.",
-      "url": "https://ontarioeventsbuzz.ca/e/stratford-farmers-market-8787/",
+      "url": "https://www.stratfordagriculturalsociety.com/?page_id=1336",
       "image": null,
       "page": "events/stratford-farmers-market-20261212.html"
     },
@@ -524,6 +524,20 @@
       "page": "events/crafternoon-series-flower-pressed-plaques-20261212.html"
     },
     {
+      "title": "Messiah",
+      "date": "2026-12-12",
+      "end_date": null,
+      "start_time": "15:00",
+      "venue": "Avondale United Church",
+      "address": "194 Avondale Ave, Stratford, ON N5A 6N4",
+      "category": "Music",
+      "price": "$25–$60",
+      "description": "Handel's Messiah, presented jointly by the Stratford Symphony Orchestra and the Stratford Concert Choir — second performance.",
+      "url": "",
+      "image": null,
+      "page": "events/messiah-20261212.html"
+    },
+    {
       "title": "Saturday Night Live: Matt Epp with Nora Joy",
       "date": "2026-12-12",
       "end_date": null,
@@ -533,7 +547,7 @@
       "category": "Music",
       "price": "$25–$30",
       "description": "The Bunker's Saturday Night Live series presents singer-songwriter Matt Epp with Nora Joy. $25 in advance, $30 at the door, plus a $10 minimum menu purchase per person.",
-      "url": "https://ontarioeventsbuzz.ca/e/saturday-night-live-matt-epp-with-nora-joy-8763/",
+      "url": "https://www.bunkerstratford.com/event-details/matt-epp-with-special-guest-nora-joy-saturday-night-live",
       "image": null,
       "page": "events/saturday-night-live-matt-epp-with-nora-joy-20261212.html"
     },
@@ -603,23 +617,9 @@
       "category": "Workshop",
       "price": null,
       "description": "A paint night at The Imagined Canvas where you paint your own house.",
-      "url": "https://allevents.in/stratford/paint-your-house/200031043310351",
+      "url": "https://www.eventbrite.ca/e/paint-your-house-tickets-2004809870290",
       "image": null,
       "page": "events/paint-your-house-20261213.html"
-    },
-    {
-      "title": "Music Bingo at The Bunker",
-      "date": "2026-12-13",
-      "end_date": null,
-      "start_time": "19:00",
-      "venue": "The Bunker Performance Lounge & Cafe",
-      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
-      "category": "Community",
-      "price": "Free",
-      "description": "Music bingo night at The Bunker — free, drop in.",
-      "url": "https://ontarioeventsbuzz.ca/e/trivia-music-bingo-8752/",
-      "image": null,
-      "page": "events/music-bingo-at-the-bunker-20261213.html"
     },
     {
       "title": "Stratford Warriors vs. St. Marys Lincolns",
@@ -634,20 +634,6 @@
       "url": "https://www.stratfordwarriors.hockey/a-december-to-remember-celebrate-the-holiday-season-with-the-stratford-warriors",
       "image": null,
       "page": "events/stratford-warriors-vs-st-marys-lincolns-20261213.html"
-    },
-    {
-      "title": "Music Bingo at The Bunker",
-      "date": "2026-12-14",
-      "end_date": null,
-      "start_time": "19:00",
-      "venue": "The Bunker Performance Lounge & Cafe",
-      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
-      "category": "Community",
-      "price": "Free",
-      "description": "Music bingo night at The Bunker — free, drop in.",
-      "url": "https://ontarioeventsbuzz.ca/e/trivia-music-bingo-8752/",
-      "image": null,
-      "page": "events/music-bingo-at-the-bunker-20261214.html"
     },
     {
       "title": "SSYO Winter Recital",
@@ -687,7 +673,7 @@
       "category": "Community",
       "price": "Free",
       "description": "Music bingo night at The Bunker — free, drop in.",
-      "url": "https://ontarioeventsbuzz.ca/e/trivia-music-bingo-8752/",
+      "url": "https://www.bunkerstratford.com/event-details/music-bingo-at-the-bunker-2026-12-15-19-00",
       "image": null,
       "page": "events/music-bingo-at-the-bunker-20261215.html"
     },
@@ -715,7 +701,7 @@
       "category": "Music",
       "price": "Free",
       "description": "The Bunker's open mic night — bring a song, a poem, or just listen. Free, drop in.",
-      "url": "https://ontarioeventsbuzz.ca/e/open-mic-night-8753/",
+      "url": "https://www.bunkerstratford.com/event-details/the-bunker-open-mic-night-2026-12-16-20-00",
       "image": null,
       "page": "events/open-mic-night-20261216.html"
     },
@@ -732,6 +718,20 @@
       "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02Q17RLq6iqZRww4m722TabSJLhmgApKVhMBLf1LwGJyf6crL7NrBVQTq1Hf5L7xxjl&id=61581649604582",
       "image": null,
       "page": "events/ornament-decorating-drop-in-20261217.html"
+    },
+    {
+      "title": "Poetry Stratford Live!",
+      "date": "2026-12-17",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Free",
+      "description": "Poetry Stratford Live!, hosted by David Stones. No cover.",
+      "url": "https://www.bunkerstratford.com/event-details/poetry-stratford-live-19",
+      "image": null,
+      "page": "events/poetry-stratford-live-20261217.html"
     },
     {
       "title": "Glow & Throw",
@@ -757,7 +757,7 @@
       "category": "Festival",
       "price": "Free",
       "description": "The seventh annual Lights On Stratford winter festival of lights, with the 2026/27 theme 'Canada: Northern Lights'. Free luminous art and interactive light installations transform Market Square and Tom Patterson Island, Thursday to Sunday, 5–10 PM.",
-      "url": "https://ontarioeventsbuzz.ca/e/lights-on-stratford-8775/",
+      "url": "https://lightsonstratford.ca/",
       "image": null,
       "page": "events/lights-on-stratford-20261218.html"
     },
@@ -804,6 +804,20 @@
       "page": "events/josie-smith-laika-berdey-aviva-goad-songwriter-series-20261218.html"
     },
     {
+      "title": "Songwriter Series: Josie Smith, Laika Berdey, Aviva Goad",
+      "date": "2026-12-18",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": null,
+      "description": "Songwriter Series with Josie Smith, Laika Berdey and Aviva Goad.",
+      "url": "https://www.bunkerstratford.com/event-details/josie-smith-laika-berdey-aviva-goad-songwriter-series",
+      "image": null,
+      "page": "events/songwriter-series-josie-smith-laika-berdey-aviva-goad-20261218.html"
+    },
+    {
       "title": "Stratford Farmers' Market",
       "date": "2026-12-19",
       "end_date": null,
@@ -813,7 +827,7 @@
       "category": "Market",
       "price": null,
       "description": "One of Ontario's oldest farmers' markets (est. 1855), open every Saturday 7 AM to noon with farm-fresh produce, meats, cheeses and handcrafted goods.",
-      "url": "https://ontarioeventsbuzz.ca/e/stratford-farmers-market-8787/",
+      "url": "https://www.stratfordagriculturalsociety.com/?page_id=1336",
       "image": null,
       "page": "events/stratford-farmers-market-20261219.html"
     },
@@ -883,7 +897,7 @@
       "category": "Music",
       "price": "$25–$30",
       "description": "The Souvenirs perform A John Prine Christmas — a holiday night of John Prine songs. Doors 7 PM, show 8 PM.",
-      "url": "https://simpletix.com/e/saturday-night-live-a-john-prine-christmas-tickets-300245",
+      "url": "https://www.bunkerstratford.com/event-details/saturday-night-live-a-john-prine-christmas",
       "image": null,
       "page": "events/saturday-night-live-a-john-prine-christmas-20261219.html"
     },
@@ -930,34 +944,6 @@
       "page": "events/sff-hallmark-christmas-20261220.html"
     },
     {
-      "title": "Trivia Night at The Bunker",
-      "date": "2026-12-20",
-      "end_date": null,
-      "start_time": "19:00",
-      "venue": "The Bunker Performance Lounge & Cafe",
-      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
-      "category": "Community",
-      "price": "Free",
-      "description": "Trivia night at The Bunker — free, drop in.",
-      "url": "https://ontarioeventsbuzz.ca/e/trivia-music-bingo-8752/",
-      "image": null,
-      "page": "events/trivia-night-at-the-bunker-20261220.html"
-    },
-    {
-      "title": "Trivia Night at The Bunker",
-      "date": "2026-12-21",
-      "end_date": null,
-      "start_time": "19:00",
-      "venue": "The Bunker Performance Lounge & Cafe",
-      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
-      "category": "Community",
-      "price": "Free",
-      "description": "Trivia night at The Bunker — free, drop in.",
-      "url": "https://ontarioeventsbuzz.ca/e/trivia-music-bingo-8752/",
-      "image": null,
-      "page": "events/trivia-night-at-the-bunker-20261221.html"
-    },
-    {
       "title": "Social Art @ Montana's Stratford",
       "date": "2026-12-22",
       "end_date": null,
@@ -967,7 +953,7 @@
       "category": "Workshop",
       "price": null,
       "description": "A social art night at Montana's BBQ in Stratford.",
-      "url": "https://stayhappening.com/e/social-art-montanas-stratford-in-the-pumpkin-patch-E2IT03ANYKO",
+      "url": "https://www.instagram.com/reel/DgaHpyvutYc/",
       "image": null,
       "page": "events/social-art-montana-s-stratford-20261222.html"
     },
@@ -981,7 +967,7 @@
       "category": "Community",
       "price": "Free",
       "description": "Trivia night at The Bunker — free, drop in.",
-      "url": "https://ontarioeventsbuzz.ca/e/trivia-music-bingo-8752/",
+      "url": "https://www.bunkerstratford.com/event-details/trivia-night-at-the-bunker-2026-12-22-19-00",
       "image": null,
       "page": "events/trivia-night-at-the-bunker-20261222.html"
     },
@@ -1065,37 +1051,9 @@
       "category": "Music",
       "price": "Free",
       "description": "The Bunker's open mic night — bring a song, a poem, or just listen. Free, drop in.",
-      "url": "https://ontarioeventsbuzz.ca/e/open-mic-night-8753/",
+      "url": "https://www.bunkerstratford.com/event-details/the-bunker-open-mic-night-2026-12-23-20-00",
       "image": null,
       "page": "events/open-mic-night-20261223.html"
-    },
-    {
-      "title": "Open Mic Night",
-      "date": "2026-12-24",
-      "end_date": null,
-      "start_time": "20:00",
-      "venue": "The Bunker Performance Lounge & Cafe",
-      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
-      "category": "Music",
-      "price": "Free",
-      "description": "The Bunker's open mic night — bring a song, a poem, or just listen. Free, drop in.",
-      "url": "https://ontarioeventsbuzz.ca/e/open-mic-night-8753/",
-      "image": null,
-      "page": "events/open-mic-night-20261224.html"
-    },
-    {
-      "title": "Open Mic Night",
-      "date": "2026-12-25",
-      "end_date": null,
-      "start_time": "20:00",
-      "venue": "The Bunker Performance Lounge & Cafe",
-      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
-      "category": "Music",
-      "price": "Free",
-      "description": "The Bunker's open mic night — bring a song, a poem, or just listen. Free, drop in.",
-      "url": "https://ontarioeventsbuzz.ca/e/open-mic-night-8753/",
-      "image": null,
-      "page": "events/open-mic-night-20261225.html"
     },
     {
       "title": "Stratford Farmers' Market",
@@ -1107,65 +1065,9 @@
       "category": "Market",
       "price": null,
       "description": "One of Ontario's oldest farmers' markets (est. 1855), open every Saturday 7 AM to noon with farm-fresh produce, meats, cheeses and handcrafted goods.",
-      "url": "https://ontarioeventsbuzz.ca/e/stratford-farmers-market-8787/",
+      "url": "https://www.stratfordagriculturalsociety.com/?page_id=1336",
       "image": null,
       "page": "events/stratford-farmers-market-20261226.html"
-    },
-    {
-      "title": "Open Mic Night",
-      "date": "2026-12-26",
-      "end_date": null,
-      "start_time": "20:00",
-      "venue": "The Bunker Performance Lounge & Cafe",
-      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
-      "category": "Music",
-      "price": "Free",
-      "description": "The Bunker's open mic night — bring a song, a poem, or just listen. Free, drop in.",
-      "url": "https://ontarioeventsbuzz.ca/e/open-mic-night-8753/",
-      "image": null,
-      "page": "events/open-mic-night-20261226.html"
-    },
-    {
-      "title": "Open Mic Night",
-      "date": "2026-12-27",
-      "end_date": null,
-      "start_time": "20:00",
-      "venue": "The Bunker Performance Lounge & Cafe",
-      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
-      "category": "Music",
-      "price": "Free",
-      "description": "The Bunker's open mic night — bring a song, a poem, or just listen. Free, drop in.",
-      "url": "https://ontarioeventsbuzz.ca/e/open-mic-night-8753/",
-      "image": null,
-      "page": "events/open-mic-night-20261227.html"
-    },
-    {
-      "title": "Open Mic Night",
-      "date": "2026-12-28",
-      "end_date": null,
-      "start_time": "20:00",
-      "venue": "The Bunker Performance Lounge & Cafe",
-      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
-      "category": "Music",
-      "price": "Free",
-      "description": "The Bunker's open mic night — bring a song, a poem, or just listen. Free, drop in.",
-      "url": "https://ontarioeventsbuzz.ca/e/open-mic-night-8753/",
-      "image": null,
-      "page": "events/open-mic-night-20261228.html"
-    },
-    {
-      "title": "Open Mic Night",
-      "date": "2026-12-29",
-      "end_date": null,
-      "start_time": "20:00",
-      "venue": "The Bunker Performance Lounge & Cafe",
-      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
-      "category": "Music",
-      "price": "Free",
-      "description": "The Bunker's open mic night — bring a song, a poem, or just listen. Free, drop in.",
-      "url": "https://ontarioeventsbuzz.ca/e/open-mic-night-8753/",
-      "image": null,
-      "page": "events/open-mic-night-20261229.html"
     },
     {
       "title": "Open Mic Night",
@@ -1177,7 +1079,7 @@
       "category": "Music",
       "price": "Free",
       "description": "The Bunker's open mic night — bring a song, a poem, or just listen. Free, drop in.",
-      "url": "https://ontarioeventsbuzz.ca/e/open-mic-night-8753/",
+      "url": "https://www.bunkerstratford.com/event-details/the-bunker-open-mic-night-2026-12-30-20-00",
       "image": null,
       "page": "events/open-mic-night-20261230.html"
     },
@@ -1203,9 +1105,9 @@
       "venue": "The Bunker Performance Lounge & Cafe",
       "address": "104 Wellington Street, Stratford, ON N5A 2L5",
       "category": "Music",
-      "price": "$25–$30",
-      "description": "New Year's Eve with the Jack Wyndham Trio at The Bunker — an early show at 7 PM (doors 6) and a late show with the 2027 countdown at 10 PM (doors 9:30, to 12:30 AM). Each seating limited to 36; late seating includes complimentary bubbly.",
-      "url": "https://simpletix.com/e/the-bunker-new-year-s-eve-the-jack-wyndham-tickets-303283",
+      "price": null,
+      "description": "New Year's Eve at The Bunker with the Jack Wyndham Trio. Second seating at 10 PM.",
+      "url": "https://www.bunkerstratford.com/event-details/new-years-eve-ft-the-jack-wyndham-trio",
       "image": null,
       "page": "events/new-year-s-eve-ft-the-jack-wyndham-trio-20261231.html"
     },
@@ -1233,7 +1135,7 @@
       "category": "Festival",
       "price": null,
       "description": "A New Year's Eve party at Grayson Mills on Erie Street.",
-      "url": "https://allevents.in/stratford/nye-party/200031040602033",
+      "url": "https://www.eventbrite.ca/e/nye-party-tickets-2004234632739",
       "image": null,
       "page": "events/nye-party-20261231.html"
     },
@@ -1261,7 +1163,7 @@
       "category": "Market",
       "price": null,
       "description": "One of Ontario's oldest farmers' markets (est. 1855), open every Saturday 7 AM to noon with farm-fresh produce, meats, cheeses and handcrafted goods.",
-      "url": "https://ontarioeventsbuzz.ca/e/stratford-farmers-market-8787/",
+      "url": "https://www.stratfordagriculturalsociety.com/?page_id=1336",
       "image": null,
       "page": "events/stratford-farmers-market-20270102.html"
     },
@@ -1303,7 +1205,7 @@
       "category": "Market",
       "price": null,
       "description": "One of Ontario's oldest farmers' markets (est. 1855), open every Saturday 7 AM to noon with farm-fresh produce, meats, cheeses and handcrafted goods.",
-      "url": "https://ontarioeventsbuzz.ca/e/stratford-farmers-market-8787/",
+      "url": "https://www.stratfordagriculturalsociety.com/?page_id=1336",
       "image": null,
       "page": "events/stratford-farmers-market-20270109.html"
     },
@@ -1415,7 +1317,7 @@
       "category": "Market",
       "price": null,
       "description": "One of Ontario's oldest farmers' markets (est. 1855), open every Saturday 7 AM to noon with farm-fresh produce, meats, cheeses and handcrafted goods.",
-      "url": "https://ontarioeventsbuzz.ca/e/stratford-farmers-market-8787/",
+      "url": "https://www.stratfordagriculturalsociety.com/?page_id=1336",
       "image": null,
       "page": "events/stratford-farmers-market-20270116.html"
     },
@@ -1457,7 +1359,7 @@
       "category": "Market",
       "price": null,
       "description": "One of Ontario's oldest farmers' markets (est. 1855), open every Saturday 7 AM to noon with farm-fresh produce, meats, cheeses and handcrafted goods.",
-      "url": "https://ontarioeventsbuzz.ca/e/stratford-farmers-market-8787/",
+      "url": "https://www.stratfordagriculturalsociety.com/?page_id=1336",
       "image": null,
       "page": "events/stratford-farmers-market-20270123.html"
     },
@@ -1527,7 +1429,7 @@
       "category": "Market",
       "price": null,
       "description": "One of Ontario's oldest farmers' markets (est. 1855), open every Saturday 7 AM to noon with farm-fresh produce, meats, cheeses and handcrafted goods.",
-      "url": "https://ontarioeventsbuzz.ca/e/stratford-farmers-market-8787/",
+      "url": "https://www.stratfordagriculturalsociety.com/?page_id=1336",
       "image": null,
       "page": "events/stratford-farmers-market-20270130.html"
     },
@@ -1586,6 +1488,20 @@
       "url": "https://www.gillyspubhouse.online/entertainment",
       "image": null,
       "page": "events/stratford-gilly-s-trivia-night-20270202.html"
+    },
+    {
+      "title": "The Big Sing Returns!",
+      "date": "2027-02-06",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "Avondale United Church",
+      "address": "194 Avondale Ave, Stratford, ON N5A 6N4",
+      "category": "Music",
+      "price": null,
+      "description": "The Big Sing returns — a community singalong with the Stratford Concert Choir.",
+      "url": "",
+      "image": null,
+      "page": "events/the-big-sing-returns-20270206.html"
     },
     {
       "title": "Paul Anthony Gordon's Song & Dance Show",
@@ -1728,6 +1644,20 @@
       "page": "events/hotlead-2027-the-age-of-charlemagne-20270320.html"
     },
     {
+      "title": "Haydn's Creation",
+      "date": "2027-03-20",
+      "end_date": null,
+      "start_time": "14:00",
+      "venue": "Avondale United Church",
+      "address": "194 Avondale Ave, Stratford, ON N5A 6N4",
+      "category": "Music",
+      "price": null,
+      "description": "Haydn's Creation with the Stratford Concert Choir and the KW Chamber Orchestra.",
+      "url": "",
+      "image": null,
+      "page": "events/haydn-s-creation-20270320.html"
+    },
+    {
       "title": "100 Years of Harmony — KFPA celebrates its 100th!",
       "date": "2027-04-02",
       "end_date": null,
@@ -1779,7 +1709,7 @@
       "category": "Sports",
       "price": "$20–$35",
       "description": "GCW — Ontario's longest-running wrestling promotion, live in Stratford: a charity wrestling night with Ontario wrestlers, merch, and a food-bank drive. Bring non-perishable food items.",
-      "url": "https://stayhappening.com/e/gcw-stratford-april-17th-2027-live-wrestling-E118SB8LPNW05",
+      "url": "https://www.eventbrite.ca/e/gcw-stratford-april-17th-2027-live-wrestling-tickets-2005926765955",
       "image": null,
       "page": "events/gcw-stratford-live-wrestling-20270417.html"
     },
@@ -1880,6 +1810,20 @@
       "url": "https://www.stratfordfestival.ca/WhatsOn/PlaysAndEvents/Production/Chicago",
       "image": null,
       "page": "events/chicago-20270524.html"
+    },
+    {
+      "title": "A Tapestry of Canadian Folk Songs",
+      "date": "2027-05-29",
+      "end_date": null,
+      "start_time": "14:00",
+      "venue": "Holy Trinity Anglican Church",
+      "address": null,
+      "category": "Music",
+      "price": null,
+      "description": "A Tapestry of Canadian Folk Songs with the Stratford Concert Choir.",
+      "url": "",
+      "image": null,
+      "page": "events/a-tapestry-of-canadian-folk-songs-20270529.html"
     },
     {
       "title": "Wolf Hall",
@@ -2038,6 +1982,20 @@
       "page": "events/international-inspirations-david-chang-20261210.html"
     },
     {
+      "title": "Open Mic Night",
+      "date": "2026-12-09",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Free",
+      "description": "The Bunker's open mic night — bring a song, a poem, or just listen. Free, drop in.",
+      "url": "https://www.bunkerstratford.com/event-details/the-bunker-open-mic-night-2026-12-09-20-00",
+      "image": null,
+      "page": "events/open-mic-night-20261209.html"
+    },
+    {
       "title": "Winter Song and Festive Cheer Concert",
       "date": "2026-12-09",
       "end_date": null,
@@ -2050,6 +2008,20 @@
       "url": "https://stratfordtheatre.com/events",
       "image": null,
       "page": "events/winter-song-and-festive-cheer-concert-20261209.html"
+    },
+    {
+      "title": "Trivia Night at The Bunker",
+      "date": "2026-12-08",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "$5",
+      "description": "Trivia Night at The Bunker — $5 to play, presented with Gemstone Entertainment.",
+      "url": "https://www.bunkerstratford.com/event-details/trivia-night-at-the-bunker-2026-12-08-19-00",
+      "image": null,
+      "page": "events/trivia-night-at-the-bunker-20261208.html"
     },
     {
       "title": "Wine & Cheese Social",
@@ -2078,6 +2050,20 @@
       "url": "https://www.thebruce.ca/events-at-the-bruce",
       "image": null,
       "page": "events/nutcracker-afternoon-tea-20261206.html"
+    },
+    {
+      "title": "Saturday Night Live: For Joy with Evangelia Kambites, Heather McGuigan",
+      "date": "2026-12-05",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": null,
+      "description": "Saturday Night Live: For Joy with Evangelia Kambites and Heather McGuigan.",
+      "url": "https://www.bunkerstratford.com/event-details/saturday-night-live-for-joy-with-evangelia-kambites-heather-mcguigan",
+      "image": null,
+      "page": "events/saturday-night-live-for-joy-with-evangelia-kambites-heather-mcguigan-20261205.html"
     },
     {
       "title": "Santa's Coming to Cozyn's! Holiday Photos & Christmas Magic",
@@ -2122,6 +2108,62 @@
       "page": "events/belle-with-a-bow-brunch-20261205.html"
     },
     {
+      "title": "Friday Night Sessions: The Henry & Monique Folk Explosion, Luke Robertson",
+      "date": "2026-12-04",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Free",
+      "description": "Friday Night Sessions with The Henry & Monique Folk Explosion and Luke Robertson.",
+      "url": "https://www.bunkerstratford.com/event-details/the-henry-monique-folk-explosion-luke-robertson-friday-night-sessions",
+      "image": null,
+      "page": "events/friday-night-sessions-the-henry-monique-folk-explosion-luke-robertson-20261204.html"
+    },
+    {
+      "title": "Jazz Open Jam",
+      "date": "2026-12-03",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": null,
+      "description": "Jazz Open Jam, hosted by the Jack Wyndham Trio.",
+      "url": "https://www.bunkerstratford.com/event-details/jazz-open-jam-hosted-by-the-jack-wyndham-trio-2026-12-03-20-00",
+      "image": null,
+      "page": "events/jazz-open-jam-20261203.html"
+    },
+    {
+      "title": "Open Mic Night",
+      "date": "2026-12-02",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Free",
+      "description": "The Bunker's open mic night — bring a song, a poem, or just listen. Free, drop in.",
+      "url": "https://www.bunkerstratford.com/event-details/the-bunker-open-mic-night-2026-12-02-20-00",
+      "image": null,
+      "page": "events/open-mic-night-20261202.html"
+    },
+    {
+      "title": "Music Bingo at The Bunker",
+      "date": "2026-12-01",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "$5",
+      "description": "Music Bingo at The Bunker — $5 to play, presented with Gemstone Entertainment.",
+      "url": "https://www.bunkerstratford.com/event-details/music-bingo-at-the-bunker-2026-12-01-19-00",
+      "image": null,
+      "page": "events/music-bingo-at-the-bunker-20261201.html"
+    },
+    {
       "title": "Santa's Parade of Lights",
       "date": "2026-11-29",
       "end_date": null,
@@ -2159,7 +2201,7 @@
       "category": "Market",
       "price": null,
       "description": "The Stratford Sparkles Christmas Market at the Tom Patterson Theatre.",
-      "url": "https://www.summerfunguide.ca/events/stratford-sparkles-christmas-market/17216",
+      "url": "https://www.instagram.com/p/Df5CzC6PmyT/",
       "image": null,
       "page": "events/stratford-sparkles-christmas-market-20261128.html"
     },
