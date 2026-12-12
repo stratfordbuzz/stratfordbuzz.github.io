@@ -212,7 +212,9 @@ function render(){
   // filters
   if(catFilter === "Free") events = events.filter(e => (e.price||"").toLowerCase() === "free");
   else if(catFilter) events = events.filter(e => e.category === catFilter);
-  if(quickFilter === "today") events = events.filter(e => eventIsToday(e, today));
+  // "Today" only makes sense for upcoming events; never let it blank the
+  // Past Events list (defensive — the tab switch already clears it).
+  if(view === "upcoming" && quickFilter === "today") events = events.filter(e => eventIsToday(e, today));
   if(quickFilter === "weekend"){
     events = events.filter(e => {
       // include if any day of its range falls on a weekend day from today onward (upcoming) — simple: start date is Sat/Sun
@@ -326,6 +328,12 @@ document.querySelectorAll(".tab").forEach(b => b.addEventListener("click", () =>
   document.querySelectorAll(".tab").forEach(x => x.classList.remove("active"));
   b.classList.add("active");
   view = b.dataset.view;
+  // A quick filter (Today / This weekend) is about upcoming events. Leaving
+  // it on when switching to Past Events blanks the list — no past event is
+  // "today" — so clear it on every tab switch.
+  quickFilter = null;
+  $("#chip-today").classList.remove("active");
+  $("#chip-weekend").classList.remove("active");
   render();
   window.scrollTo({top: document.querySelector(".controls").offsetTop, behavior:"smooth"});
 }));
