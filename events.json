@@ -1,6 +1,6 @@
 {
-  "today": "2026-12-11",
-  "generated": "2026-12-11",
+  "today": "2026-12-12",
+  "generated": "2026-12-12",
   "upcoming": [
     {
       "title": "Christmas Trail",
@@ -183,21 +183,6 @@
       "page": "events/tech-tutor-drop-in-20261210.html"
     },
     {
-      "title": "Five Handed Pepper",
-      "date": "2026-12-10",
-      "end_date": "2026-12-11",
-      "start_time": "12:30",
-      "venue": "Stratford Agriplex",
-      "address": "357 McCarthy Road, Stratford, ON",
-      "category": "Community",
-      "price": "$5–$8",
-      "description": "A weekly card and social gathering at the Agriplex, running across two days.",
-      "url": "https://www.stratford.ca/play-here/recreation-programs/adult-recreation-55plus/",
-      "image": null,
-      "featured": false,
-      "page": "events/five-handed-pepper-20261210.html"
-    },
-    {
       "title": "Euchre/Cribbage Tournament",
       "date": "2026-12-10",
       "end_date": "2026-12-18",
@@ -241,21 +226,6 @@
       "image": null,
       "featured": false,
       "page": "events/makerspace-open-lab-20261210.html"
-    },
-    {
-      "title": "Open Gaming Sessions",
-      "date": "2026-12-10",
-      "end_date": "2026-12-11",
-      "start_time": "17:30",
-      "venue": "Stratford Agriplex",
-      "address": "357 McCarthy Road, Stratford, ON",
-      "category": "Community",
-      "price": "$4",
-      "description": "Drop-in board gaming sessions at the Agriplex; all welcome.",
-      "url": "https://www.stratford.ca/play-here/recreation-programs/",
-      "image": null,
-      "featured": false,
-      "page": "events/open-gaming-sessions-20261210.html"
     },
     {
       "title": "Dungeons & Dragons Night",
@@ -363,36 +333,6 @@
       "page": "events/open-studio-life-drawing-20261210.html"
     },
     {
-      "title": "Partner Portrait Paint Night",
-      "date": "2026-12-11",
-      "end_date": null,
-      "start_time": "18:00",
-      "venue": "The Imagined Canvas",
-      "address": "95 Frederick Street, Stratford, ON N5A 3V6",
-      "category": "Workshop",
-      "price": null,
-      "description": "A partner portrait paint night at The Imagined Canvas — paint each other, no experience needed.",
-      "url": "https://www.theimaginedcanvas.ca/booking-calendar/partner-painting",
-      "image": null,
-      "featured": false,
-      "page": "events/partner-portrait-paint-night-20261211.html"
-    },
-    {
-      "title": "Retro Music Bingo Christmas Party",
-      "date": "2026-12-11",
-      "end_date": null,
-      "start_time": "18:00",
-      "venue": "Army, Navy and Airforce Veteran's Association",
-      "address": "151 Lorne Ave East, Stratford, Ontario",
-      "category": "Community",
-      "price": "$29",
-      "description": "A Christmas music bingo party at the Army, Navy and Air Force Veterans hall.",
-      "url": "",
-      "image": null,
-      "featured": false,
-      "page": "events/retro-music-bingo-christmas-party-20261211.html"
-    },
-    {
       "title": "Paint Your Partner",
       "date": "2026-12-11",
       "end_date": "2026-12-23",
@@ -406,66 +346,6 @@
       "image": null,
       "featured": false,
       "page": "events/paint-your-partner-20261211.html"
-    },
-    {
-      "title": "Messiah",
-      "date": "2026-12-11",
-      "end_date": null,
-      "start_time": "19:30",
-      "venue": "Avondale United Church",
-      "address": "194 Avondale Ave, Stratford, ON N5A 6N4",
-      "category": "Music",
-      "price": "$25–$60",
-      "description": "Handel's Messiah, presented jointly by the Stratford Symphony Orchestra and the Stratford Concert Choir, with soloists Allana Stevenson, Celine Cascanette, Marcel van Helden and Alasdair Campbell.",
-      "url": "https://www.zeffy.com/en-CA/ticketing/messiah-6",
-      "image": null,
-      "featured": false,
-      "page": "events/messiah-20261211.html"
-    },
-    {
-      "title": "Stratford Warriors vs. LaSalle Vipers",
-      "date": "2026-12-11",
-      "end_date": null,
-      "start_time": "19:30",
-      "venue": "William Allman Memorial Arena",
-      "address": "15 Morenz Drive, Stratford, ON N5A 1A1",
-      "category": "Sports",
-      "price": null,
-      "description": "The Stratford Warriors host the LaSalle Vipers in junior hockey at the Allman Arena.",
-      "url": "https://www.stratfordwarriors.hockey/a-december-to-remember-celebrate-the-holiday-season-with-the-stratford-warriors",
-      "image": null,
-      "featured": false,
-      "page": "events/stratford-warriors-vs-lasalle-vipers-20261211.html"
-    },
-    {
-      "title": "Friday Night Sessions: Sol Nights, Jamaal Cody, Lauren Neilson",
-      "date": "2026-12-11",
-      "end_date": null,
-      "start_time": "20:00",
-      "venue": "The Bunker Performance Lounge & Cafe",
-      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
-      "category": "Music",
-      "price": "Free",
-      "description": "Friday Night Sessions with Sol Nights, Jamaal Cody and Lauren Neilson.",
-      "url": "https://www.bunkerstratford.com/event-details/sol-nights-jamaal-cody-lauren-neilson-friday-night-sessions",
-      "image": null,
-      "featured": false,
-      "page": "events/friday-night-sessions-sol-nights-jamaal-cody-lauren-neilson-20261211.html"
-    },
-    {
-      "title": "Karaoke at Chuck's Stratford",
-      "date": "2026-12-11",
-      "end_date": null,
-      "start_time": "21:00",
-      "venue": "Chuck's Roadhouse",
-      "address": "53 Downie St, Stratford, ON N5A 1W7",
-      "category": "Music",
-      "price": null,
-      "description": "Weekly Friday karaoke night at Chuck's Roadhouse, 9 PM to 1 AM, hosted by Gemstone Entertainment.",
-      "url": "",
-      "image": null,
-      "featured": false,
-      "page": "events/karaoke-at-chuck-s-stratford-20261211.html"
     },
     {
       "title": "Stratford Farmers' Market",
@@ -505,9 +385,9 @@
       "venue": "The Imagined Canvas",
       "address": "95 Frederick Street, Stratford, ON N5A 3V6",
       "category": "Workshop",
-      "price": null,
+      "price": "$75 + tax",
       "description": "A hands-on mosaic stained glass workshop at The Imagined Canvas.",
-      "url": "https://www.instagram.com/p/DfkEmDEoHZt/",
+      "url": "https://www.facebook.com/events/1694420292198104/",
       "image": null,
       "featured": false,
       "page": "events/grout-style-mosaic-stained-glass-workshop-20261212.html"
@@ -567,10 +447,25 @@
       "category": "Workshop",
       "price": null,
       "description": "A Little Gardeners workshop making Santa's little greenery pots at Cozyn's Garden Centre.",
-      "url": "",
+      "url": "https://www.facebook.com/events/2063492884335888/",
       "image": null,
       "featured": false,
       "page": "events/little-gardeners-santa-s-little-greenery-pot-workshop-20261212.html"
+    },
+    {
+      "title": "Holiday Open House at Vann's Fine Bakery",
+      "date": "2026-12-12",
+      "end_date": null,
+      "start_time": "11:00",
+      "venue": "Vann's Fine Bakery",
+      "address": "Unit 2, 215 Douro Street, Stratford, ON",
+      "category": "Food",
+      "price": null,
+      "description": "Holiday open house at Vann's Fine Bakery.",
+      "url": "https://hellostratford.ca/events/2026-12-12-holiday-open-house-manual-confirmed-vanns-holiday-open-house-2026-12-12-1tdoa64",
+      "image": null,
+      "featured": false,
+      "page": "events/holiday-open-house-at-vann-s-fine-bakery-20261212.html"
     },
     {
       "title": "Santa's Coming to Cozyn's! Holiday Photos & Christmas Magic",
@@ -582,7 +477,7 @@
       "category": "Family",
       "price": null,
       "description": "Holiday photos and Christmas magic with Santa at Cozyn's Garden Centre.",
-      "url": "https://www.facebook.com/reel/1192101503382114/",
+      "url": "https://www.facebook.com/events/1568160171785802/",
       "image": null,
       "featured": false,
       "page": "events/santa-s-coming-to-cozyn-s-holiday-photos-christmas-magic-20261212.html"
@@ -657,10 +552,40 @@
       "category": "Music",
       "price": "$25–$60",
       "description": "Handel's Messiah, presented jointly by the Stratford Symphony Orchestra and the Stratford Concert Choir — second performance.",
-      "url": "https://www.stratfordconcertchoir.org/performances",
+      "url": "https://www.zeffy.com/en-CA/ticketing/messiah-6",
       "image": null,
       "featured": false,
       "page": "events/messiah-20261212.html"
+    },
+    {
+      "title": "Local Vocals Holiday Dinner & Show",
+      "date": "2026-12-12",
+      "end_date": null,
+      "start_time": "17:00",
+      "venue": "Puddicombe House",
+      "address": "145 Peel Street, Stratford, ON",
+      "category": "Food",
+      "price": null,
+      "description": "A three-course holiday dinner with a live performance by Local Vocals at Puddicombe House.",
+      "url": "https://www.facebook.com/events/874348452312403/",
+      "image": null,
+      "featured": false,
+      "page": "events/local-vocals-holiday-dinner-show-20261212.html"
+    },
+    {
+      "title": "PCM Christmas Party",
+      "date": "2026-12-12",
+      "end_date": null,
+      "start_time": "18:00",
+      "venue": "Perth County Moto",
+      "address": "2980 Forest Road, Stratford, ON N5A 6S5",
+      "category": "Community",
+      "price": "Free",
+      "description": "Christmas party for Perth County Moto's Wednesday bike-night crowd — Christmas drink specials at The Backroom, shop open during the party.",
+      "url": "https://www.facebook.com/events/990785916984049/",
+      "image": null,
+      "featured": false,
+      "page": "events/pcm-christmas-party-20261212.html"
     },
     {
       "title": "ESCOFFIER 2026 | Student Chef Mason Dyet",
@@ -852,7 +777,7 @@
       "category": "Workshop",
       "price": null,
       "description": "A decoupage waxed amaryllis workshop at Cozyn's Garden Centre.",
-      "url": "",
+      "url": "https://www.facebook.com/events/2673832739726834/",
       "image": null,
       "featured": false,
       "page": "events/decoupage-waxed-amaryllis-workshop-20261213.html"
@@ -1038,6 +963,21 @@
       "page": "events/scarf-marionnettes-workshop-20261214.html"
     },
     {
+      "title": "Taste Testers: Holiday Edition",
+      "date": "2026-12-14",
+      "end_date": null,
+      "start_time": "16:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Food",
+      "price": "Free",
+      "description": "Try holiday-flavoured treats and vote for favourites. Grades 6–12, no registration.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/taste-testers-holiday-edition-20261214.html"
+    },
+    {
       "title": "SSYO Winter Recital",
       "date": "2026-12-14",
       "end_date": null,
@@ -1143,6 +1083,21 @@
       "page": "events/the-3-c-s-coffee-connection-and-conversation-20261216.html"
     },
     {
+      "title": "Teen/uCreate Holiday Wrap-it-Up Night",
+      "date": "2026-12-16",
+      "end_date": null,
+      "start_time": "17:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": "Free",
+      "description": "Volunteers wrap your gifts while you enjoy festive tunes and treats; Cricut gift-tag station. All ages, no registration.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/teen-ucreate-holiday-wrap-it-up-night-20261216.html"
+    },
+    {
       "title": "A Dylan Thomas Christmas",
       "date": "2026-12-16",
       "end_date": null,
@@ -1171,6 +1126,21 @@
       "image": null,
       "featured": false,
       "page": "events/open-mic-night-20261216.html"
+    },
+    {
+      "title": "Chess Club",
+      "date": "2026-12-17",
+      "end_date": null,
+      "start_time": null,
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": "Free",
+      "description": "Friendly chess with refreshments, all levels. Grades 6–12, no registration.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/chess-club-20261217.html"
     },
     {
       "title": "Stratford December Classic – Provincial Series",
@@ -1653,6 +1623,21 @@
       "page": "events/community-poetry-open-mic-event-20261219.html"
     },
     {
+      "title": "Multicultural Association Holiday Dinner Celebration",
+      "date": "2026-12-19",
+      "end_date": null,
+      "start_time": "16:00",
+      "venue": "Stratford Rotary Complex",
+      "address": "353 McCarthy Rd W, Stratford, ON N5A 7S7",
+      "category": "Community",
+      "price": "$30 adult; children 12 and under free",
+      "description": "'A Taste of the World' (4:00–9:00 PM) — international buffet featuring cuisine from 15 cultures, live entertainment and a silent auction. Proceeds support the association's Emergency Shelter Response and Emergency Mobile Food Bank. Limited seating.",
+      "url": "https://events.humanitix.com/holiday-dinner-celebration",
+      "image": null,
+      "featured": false,
+      "page": "events/multicultural-association-holiday-dinner-celebration-20261219.html"
+    },
+    {
       "title": "Christmas Public Cocktail Class",
       "date": "2026-12-19",
       "end_date": null,
@@ -1831,6 +1816,21 @@
       "image": null,
       "featured": false,
       "page": "events/small-town-strip-club-20261219.html"
+    },
+    {
+      "title": "Santa's Coming to Cozyn's! Holiday Photos & Christmas Magic",
+      "date": "2026-12-20",
+      "end_date": null,
+      "start_time": "11:00",
+      "venue": "Cozyn's Garden Centre",
+      "address": "680 Huron St, Stratford, ON N5A 6S6",
+      "category": "Family",
+      "price": null,
+      "description": "Santa and Mrs. Claus visit Cozyn's Garden Centre for holiday photos — bring your own camera; photos by donation supporting Muscular Dystrophy. Blue Leopard Face Painting joins 11 AM–2 PM.",
+      "url": "https://www.facebook.com/events/1568160171785802/",
+      "image": null,
+      "featured": false,
+      "page": "events/santa-s-coming-to-cozyn-s-holiday-photos-christmas-magic-20261220.html"
     },
     {
       "title": "Justin Bieber: Steps to Stardom- VIP Exhibit Tour",
@@ -2082,10 +2082,25 @@
       "category": "Workshop",
       "price": null,
       "description": "A social art night at Montana's BBQ in Stratford.",
-      "url": "https://www.instagram.com/reel/DgaHpyvutYc/",
+      "url": "https://stayhappening.com/e/social-art-montanas-stratford-in-the-pumpkin-patch-E2IT03ANYKO",
       "image": null,
       "featured": false,
       "page": "events/watercolour-postcards-paint-night-20261222.html"
+    },
+    {
+      "title": "Museum Lantern Tours",
+      "date": "2026-12-22",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "Stratford Perth Museum",
+      "address": "4275 Huron Road, Stratford, ON",
+      "category": "Community",
+      "price": "$10 + tax",
+      "description": "Lantern-lit tours (7:00–8:30 PM) with chilling stories from behind the scenes and the museum's artifact vault; lanterns provided, licensed, refreshments for purchase.",
+      "url": "https://www.stratfordperthmuseum.ca/lights-on-stratford-at-the-museum/",
+      "image": null,
+      "featured": false,
+      "page": "events/museum-lantern-tours-20261222.html"
     },
     {
       "title": "Trivia Night at The Bunker",
@@ -2328,6 +2343,21 @@
       "page": "events/free-community-breakfast-20261227.html"
     },
     {
+      "title": "Boxing Week Brunches – At Cafe Bouffon",
+      "date": "2026-12-27",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Café Bouffon",
+      "address": "70 Ontario St, Upper level, Stratford, ON N5A 3H2",
+      "category": "Food",
+      "price": null,
+      "description": "Special Boxing Week brunches featuring the signature Lobster Benedict and the BIG Bouffon Burger; French-inspired brunch in the heart of Stratford.",
+      "url": "https://stayhappening.com/e/boxing-week-brunches-at-cafe-bouffon-E2IT07N942H",
+      "image": null,
+      "featured": false,
+      "page": "events/boxing-week-brunches-at-cafe-bouffon-20261227.html"
+    },
+    {
       "title": "Justin Bieber: Steps to Stardom- VIP Exhibit Tour",
       "date": "2026-12-27",
       "end_date": null,
@@ -2545,8 +2575,8 @@
       "venue": "The Bunker Performance Lounge & Cafe",
       "address": "104 Wellington Street, Stratford, ON N5A 2L5",
       "category": "Music",
-      "price": null,
-      "description": "New Year's Eve at The Bunker with the Jack Wyndham Trio. Second seating at 10 PM.",
+      "price": "$25 + tax until Dec 25, then $30 + tax",
+      "description": "New Year's Eve at The Bunker with the Jack Wyndham Trio. Early show 7 PM (doors 6), late show 10 PM (doors 9:30, to 12:30 AM); each seating limited to 36, late seating includes complimentary bubbly.",
       "url": "https://www.bunkerstratford.com/event-details/new-years-eve-ft-the-jack-wyndham-trio",
       "image": null,
       "featured": false,
@@ -2778,6 +2808,21 @@
       "page": "events/lights-on-wine-dinner-at-caf-bouffon-20270108.html"
     },
     {
+      "title": "Museum Lantern Tours",
+      "date": "2027-01-08",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "Stratford Perth Museum",
+      "address": "4275 Huron Road, Stratford, ON",
+      "category": "Community",
+      "price": "$10 + tax",
+      "description": "Lantern-lit tours (7:00–8:30 PM) with chilling stories from behind the scenes and the museum's artifact vault; lanterns provided, licensed, refreshments for purchase.",
+      "url": "https://www.stratfordperthmuseum.ca/lights-on-stratford-at-the-museum/",
+      "image": null,
+      "featured": false,
+      "page": "events/museum-lantern-tours-20270108.html"
+    },
+    {
       "title": "Milabi Crafts Market",
       "date": "2027-01-09",
       "end_date": "2027-01-10",
@@ -2943,6 +2988,21 @@
       "page": "events/free-garden-talk-gardening-during-a-time-of-climate-change-20270111.html"
     },
     {
+      "title": "Just Chillin paint event",
+      "date": "2027-01-12",
+      "end_date": null,
+      "start_time": "18:30",
+      "venue": "Montana's BBQ",
+      "address": "925 Ontario St, Stratford, ON",
+      "category": "Workshop",
+      "price": null,
+      "description": "Social Art paint night at Montana's BBQ in Stratford — a great time of painting! No experience needed.",
+      "url": "https://stayhappening.com/e/just-chillin-paint-event-E2IT062K62O",
+      "image": null,
+      "featured": false,
+      "page": "events/just-chillin-paint-event-20270112.html"
+    },
+    {
       "title": "The Say More Club: A Free Introductory Experience",
       "date": "2027-01-13",
       "end_date": null,
@@ -3076,6 +3136,21 @@
       "image": null,
       "featured": false,
       "page": "events/live-music-double-take-20270116.html"
+    },
+    {
+      "title": "Beat the Winter Blues (again) with the Festival City Big Band",
+      "date": "2027-01-16",
+      "end_date": null,
+      "start_time": "19:30",
+      "venue": "Avondale United Church",
+      "address": "194 Avondale Ave, Stratford, ON N5A 6N4",
+      "category": "Music",
+      "price": null,
+      "description": "The Festival City Big Band, a 17-piece Stratford ensemble, performs its annual winter concert at Avondale United Church.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/beat-the-winter-blues-again-with-the-festival-city-big-band-20270116.html"
     },
     {
       "title": "INNERchamber: In An Alternate Universe",
@@ -3301,6 +3376,21 @@
       "image": null,
       "featured": false,
       "page": "events/wine-101-wine-grapes-and-styles-20270125.html"
+    },
+    {
+      "title": "Indigenous Arts and Cultural Learning Series - Painting",
+      "date": "2027-01-27",
+      "end_date": null,
+      "start_time": "18:00",
+      "venue": "Falstaff Family Centre",
+      "address": "35 Waterloo Street North, Stratford, ON N5A 5H6",
+      "category": "Community",
+      "price": "Free",
+      "description": "A free Indigenous arts and cultural learning workshop on painting, led by Knowledge Carrier Christin Dennis.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/indigenous-arts-and-cultural-learning-series-painting-20270127.html"
     },
     {
       "title": "Music Bingo at Jobsite Brewing",
@@ -3753,6 +3843,21 @@
       "page": "events/stratford-warriors-vs-strathroy-rockets-20270219.html"
     },
     {
+      "title": "Stage Directing: A Guide to Planning and Collaboration",
+      "date": "2027-02-20",
+      "end_date": "2027-02-21",
+      "start_time": "09:00",
+      "venue": "Factory163",
+      "address": "163 King Street, Stratford, ON N5A 4S2",
+      "category": "Workshop",
+      "price": "$350",
+      "description": "Two-day workshop (9 AM–4 PM each day) exploring the tasks and responsibilities of leading collaborative theatre, focusing on pre-production planning from the director's point of view. Instructor: Elizabeth Dahmen. Can be taken as part of the Theatre Production Arts Certificate.",
+      "url": "https://stratfordoffthewall.com/courses/theatre-directing-workshop-stratford/",
+      "image": null,
+      "featured": false,
+      "page": "events/stage-directing-a-guide-to-planning-and-collaboration-20270220.html"
+    },
+    {
       "title": "Stratford Warriors vs. St. Thomas Stars",
       "date": "2027-02-20",
       "end_date": null,
@@ -3766,6 +3871,21 @@
       "image": null,
       "featured": false,
       "page": "events/stratford-warriors-vs-st-thomas-stars-20270220.html"
+    },
+    {
+      "title": "Broadway and Beyond!",
+      "date": "2027-02-21",
+      "end_date": null,
+      "start_time": null,
+      "venue": "To be announced",
+      "address": null,
+      "category": "Music",
+      "price": null,
+      "description": "Stratford Concert Band concert featuring music from Broadway musicals.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/broadway-and-beyond-20270221.html"
     },
     {
       "title": "Battle of the Sommeliers 3.0",
@@ -4098,6 +4218,21 @@
       "page": "events/free-community-breakfast-20270328.html"
     },
     {
+      "title": "Stratford Festival 2027 Sneak Peek — A Legendary Season",
+      "date": "2027-03-31",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON",
+      "category": "Community",
+      "price": "Free",
+      "description": "Festival educators Lois Adamson and Heather Debling share facts and background on the plays scheduled for the 2027 season.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/stratford-festival-2027-sneak-peek-a-legendary-season-20270331.html"
+    },
+    {
       "title": "100 Years of Harmony — KFPA celebrates its 100th!",
       "date": "2027-04-02",
       "end_date": null,
@@ -4246,6 +4381,21 @@
       "image": null,
       "featured": false,
       "page": "events/mary-poppins-20270429.html"
+    },
+    {
+      "title": "Soundwaves",
+      "date": "2027-05-02",
+      "end_date": null,
+      "start_time": null,
+      "venue": "To be announced",
+      "address": null,
+      "category": "Music",
+      "price": null,
+      "description": "Stratford Concert Band concert showcasing the talents of musicians from within the band.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/soundwaves-20270502.html"
     },
     {
       "title": "Stratford Toys, Games, & Collectibles Show",
@@ -4441,6 +4591,21 @@
       "image": null,
       "featured": false,
       "page": "events/beyond-the-familiar-jordan-tannahill-in-conversation-20270619.html"
+    },
+    {
+      "title": "Buddies: A Queer Theatrical Revolution",
+      "date": "2027-06-20",
+      "end_date": null,
+      "start_time": null,
+      "venue": "To be announced",
+      "address": null,
+      "category": "Community",
+      "price": null,
+      "description": "A Meighen Forum Celebrated Speakers event exploring queer theatre.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/buddies-a-queer-theatrical-revolution-20270620.html"
     },
     {
       "title": "Hamlet",
@@ -5090,6 +5255,96 @@
   ],
   "past": [
     {
+      "title": "Karaoke at Chuck's Stratford",
+      "date": "2026-12-11",
+      "end_date": null,
+      "start_time": "21:00",
+      "venue": "Chuck's Roadhouse",
+      "address": "53 Downie St, Stratford, ON N5A 1W7",
+      "category": "Music",
+      "price": null,
+      "description": "Weekly Friday karaoke night at Chuck's Roadhouse, 9 PM to 1 AM, hosted by Gemstone Entertainment.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/karaoke-at-chuck-s-stratford-20261211.html"
+    },
+    {
+      "title": "Friday Night Sessions: Sol Nights, Jamaal Cody, Lauren Neilson",
+      "date": "2026-12-11",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Free",
+      "description": "Friday Night Sessions with Sol Nights, Jamaal Cody and Lauren Neilson.",
+      "url": "https://www.bunkerstratford.com/event-details/sol-nights-jamaal-cody-lauren-neilson-friday-night-sessions",
+      "image": null,
+      "featured": false,
+      "page": "events/friday-night-sessions-sol-nights-jamaal-cody-lauren-neilson-20261211.html"
+    },
+    {
+      "title": "Messiah",
+      "date": "2026-12-11",
+      "end_date": null,
+      "start_time": "19:30",
+      "venue": "Avondale United Church",
+      "address": "194 Avondale Ave, Stratford, ON N5A 6N4",
+      "category": "Music",
+      "price": "$25–$60",
+      "description": "Handel's Messiah, presented jointly by the Stratford Symphony Orchestra and the Stratford Concert Choir, with soloists Allana Stevenson, Celine Cascanette, Marcel van Helden and Alasdair Campbell.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/messiah-20261211.html"
+    },
+    {
+      "title": "Stratford Warriors vs. LaSalle Vipers",
+      "date": "2026-12-11",
+      "end_date": null,
+      "start_time": "19:30",
+      "venue": "William Allman Memorial Arena",
+      "address": "15 Morenz Drive, Stratford, ON N5A 1A1",
+      "category": "Sports",
+      "price": null,
+      "description": "The Stratford Warriors host the LaSalle Vipers in junior hockey at the Allman Arena.",
+      "url": "https://www.stratfordwarriors.hockey/a-december-to-remember-celebrate-the-holiday-season-with-the-stratford-warriors",
+      "image": null,
+      "featured": false,
+      "page": "events/stratford-warriors-vs-lasalle-vipers-20261211.html"
+    },
+    {
+      "title": "Partner Portrait Paint Night",
+      "date": "2026-12-11",
+      "end_date": null,
+      "start_time": "18:00",
+      "venue": "The Imagined Canvas",
+      "address": "95 Frederick Street, Stratford, ON N5A 3V6",
+      "category": "Workshop",
+      "price": null,
+      "description": "A partner portrait paint night at The Imagined Canvas — paint each other, no experience needed.",
+      "url": "https://www.theimaginedcanvas.ca/booking-calendar/partner-painting",
+      "image": null,
+      "featured": false,
+      "page": "events/partner-portrait-paint-night-20261211.html"
+    },
+    {
+      "title": "Retro Music Bingo Christmas Party",
+      "date": "2026-12-11",
+      "end_date": null,
+      "start_time": "18:00",
+      "venue": "Army, Navy and Airforce Veteran's Association",
+      "address": "151 Lorne Ave East, Stratford, Ontario",
+      "category": "Community",
+      "price": "$29",
+      "description": "A Christmas music bingo party at the Army, Navy and Air Force Veterans hall.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/retro-music-bingo-christmas-party-20261211.html"
+    },
+    {
       "title": "SWFF Bring Your Own Vinyl Night",
       "date": "2026-12-10",
       "end_date": null,
@@ -5118,6 +5373,36 @@
       "image": null,
       "featured": false,
       "page": "events/international-inspirations-david-chang-20261210.html"
+    },
+    {
+      "title": "Open Gaming Sessions",
+      "date": "2026-12-10",
+      "end_date": "2026-12-11",
+      "start_time": "17:30",
+      "venue": "Stratford Agriplex",
+      "address": "357 McCarthy Road, Stratford, ON",
+      "category": "Community",
+      "price": "$4",
+      "description": "Drop-in board gaming sessions at the Agriplex; all welcome.",
+      "url": "https://www.stratford.ca/play-here/recreation-programs/",
+      "image": null,
+      "featured": false,
+      "page": "events/open-gaming-sessions-20261210.html"
+    },
+    {
+      "title": "Five Handed Pepper",
+      "date": "2026-12-10",
+      "end_date": "2026-12-11",
+      "start_time": "12:30",
+      "venue": "Stratford Agriplex",
+      "address": "357 McCarthy Road, Stratford, ON",
+      "category": "Community",
+      "price": "$5–$8",
+      "description": "A weekly card and social gathering at the Agriplex, running across two days.",
+      "url": "https://www.stratford.ca/play-here/recreation-programs/adult-recreation-55plus/",
+      "image": null,
+      "featured": false,
+      "page": "events/five-handed-pepper-20261210.html"
     },
     {
       "title": "Open Mic Night",
@@ -5219,7 +5504,7 @@
       "category": "Family",
       "price": null,
       "description": "Holiday photos and Christmas magic with Santa at Cozyn's Garden Centre.",
-      "url": "https://www.facebook.com/reel/1192101503382114/",
+      "url": "https://www.facebook.com/events/1568160171785802/",
       "image": null,
       "featured": false,
       "page": "events/santa-s-coming-to-cozyn-s-holiday-photos-christmas-magic-20261205.html"
