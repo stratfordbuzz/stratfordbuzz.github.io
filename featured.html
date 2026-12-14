@@ -95,6 +95,7 @@ function fmtShort(iso){ const d = new Date(iso+"T12:00:00"); return d.toLocaleDa
 function fmtTime(t){ if(!t) return ""; const [h,m] = t.split(":").map(Number); const ap = h>=12?"PM":"AM"; const hh = ((h+11)%12)+1; return hh+":"+String(m).padStart(2,"0")+" "+ap; }
 function isWeekend(iso){ const d = new Date(iso+"T12:00:00").getDay(); return d===0 || d===6; }
 function todayISO(){ const n = new Date(); return n.getFullYear()+"-"+String(n.getMonth()+1).padStart(2,"0")+"-"+String(n.getDate()).padStart(2,"0"); }
+function effectiveToday(dataToday){ const c = todayISO(); return (dataToday && dataToday > c) ? dataToday : c; }
 function eventLive(e, today){ const end = e.end_date || e.date; return end >= today; }
 
 function cardHTML(e, today, groupDate){
@@ -126,8 +127,8 @@ function cardHTML(e, today, groupDate){
     + '</div></article>';
 }
 
-fetch("events.json").then(r => r.json()).then(data => {
-  const today = data.today || todayISO();
+fetch("events.json", {cache: "no-cache"}).then(r => r.json()).then(data => {
+  const today = effectiveToday(data.today);
   let feat = (data.upcoming || []).filter(e => e.featured && eventLive(e, today)).slice();
   const eff = e => ((e.date < today ? today : e.date) + (e.start_time || "99"));
   feat.sort((a,b)=> eff(a) < eff(b) ? -1 : 1);

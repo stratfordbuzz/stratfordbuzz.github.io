@@ -186,6 +186,11 @@ function fmtShort(iso){ const d = new Date(iso+"T12:00:00"); return d.toLocaleDa
 function fmtTime(t){ if(!t) return ""; const [h,m] = t.split(":").map(Number); const ap = h>=12?"PM":"AM"; const hh = ((h+11)%12)+1; return hh+":"+String(m).padStart(2,"0")+" "+ap; }
 function isWeekend(iso){ const d = new Date(iso+"T12:00:00").getDay(); return d===0 || d===6; }
 function todayISO(){ const n = new Date(); return n.getFullYear()+"-"+String(n.getMonth()+1).padStart(2,"0")+"-"+String(n.getDate()).padStart(2,"0"); }
+// "Today" is the later of the visitor's date and the data's generation
+// date: a cached copy of yesterday's events.json must not pin the home
+// page to yesterday (Monday's events buried under Sunday), and a visitor
+// in an earlier timezone must not be shown yesterday either.
+function effectiveToday(dataToday){ const c = todayISO(); return (dataToday && dataToday > c) ? dataToday : c; }
 
 function eventLive(e, today){
   const end = e.end_date || e.date;
@@ -198,8 +203,8 @@ function eventIsToday(e, today){
 function render(){
   const list = $("#list");
   if(!DATA){ list.innerHTML = '<div class="loading">Loading Stratford\'s calendar…</div>'; return; }
-  const today = DATA.today || todayISO();
-  let events = (view === "upcoming" ? DATA.upcoming : DATA.past).slice();
+  const today = effectiveToday(DATA.today);
+  let events = (view === "upcoming" ? DATA.upcoming.filter(e => eventLive(e, today)) : DATA.past).slice();
 
   // base ordering — sort by the date the event shows under (today for
   // already-running events), then start time
@@ -302,7 +307,7 @@ function renderCats(){
 }
 
 function updateStats(){
-  const today = DATA.today || todayISO();
+  const today = effectiveToday(DATA.today);
   const live = DATA.upcoming.filter(e => eventLive(e, today)).length;
   const todays = DATA.upcoming.filter(e => eventIsToday(e, today)).length;
   $("#stat-upcoming").textContent = live;
@@ -317,7 +322,7 @@ function updateStats(){
   $("#count-past").textContent = "("+DATA.past.length+")";
 }
 
-fetch("events.json").then(r => r.json()).then(data => {
+fetch("events.json", {cache: "no-cache"}).then(r => r.json()).then(data => {
   DATA = data;
   updateStats(); renderCats(); render();
 }).catch(() => {
