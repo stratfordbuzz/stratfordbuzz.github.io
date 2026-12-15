@@ -1,6 +1,6 @@
 {
-  "today": "2026-12-14",
-  "generated": "2026-12-14",
+  "today": "2026-12-15",
+  "generated": "2026-12-15",
   "upcoming": [
     {
       "title": "Christmas Trail",
@@ -91,111 +91,6 @@
       "image": null,
       "featured": false,
       "page": "events/common-collective-if-you-lived-here-you-d-be-home-by-now-20261210.html"
-    },
-    {
-      "title": "Open Studio with Liz Collier",
-      "date": "2026-12-14",
-      "end_date": null,
-      "start_time": "13:00",
-      "venue": "Factory 163",
-      "address": "163 King Street, Stratford, ON",
-      "category": "Workshop",
-      "price": null,
-      "description": "Open studio hours with Liz Collier at Factory 163.",
-      "url": "",
-      "image": null,
-      "featured": false,
-      "page": "events/open-studio-with-liz-collier-20261214.html"
-    },
-    {
-      "title": "Scarf Marionnettes Workshop",
-      "date": "2026-12-14",
-      "end_date": null,
-      "start_time": "13:00",
-      "venue": "Factory 163",
-      "address": "163 King Street, Stratford, ON",
-      "category": "Workshop",
-      "price": null,
-      "description": "A scarf marionette-making workshop at Factory 163 as part of SpringWorks StudioWorks.",
-      "url": "",
-      "image": null,
-      "featured": false,
-      "page": "events/scarf-marionnettes-workshop-20261214.html"
-    },
-    {
-      "title": "MakerSpace Open Lab",
-      "date": "2026-12-14",
-      "end_date": null,
-      "start_time": "13:00",
-      "venue": "Stratford Public Library",
-      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
-      "category": "Workshop",
-      "price": "Free",
-      "description": "Free open lab time in the library's MakerSpace.",
-      "url": "https://splibrary.ca/makerspace-openlab",
-      "image": null,
-      "featured": false,
-      "page": "events/makerspace-open-lab-20261214.html"
-    },
-    {
-      "title": "Taste Testers: Holiday Edition",
-      "date": "2026-12-14",
-      "end_date": null,
-      "start_time": "16:00",
-      "venue": "Stratford Public Library",
-      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
-      "category": "Food",
-      "price": "Free",
-      "description": "Try holiday-flavoured treats and vote for favourites. Grades 6–12, no registration.",
-      "url": "",
-      "image": null,
-      "featured": false,
-      "page": "events/taste-testers-holiday-edition-20261214.html"
-    },
-    {
-      "title": "Chess Knight at SPL",
-      "date": "2026-12-14",
-      "end_date": null,
-      "start_time": "18:30",
-      "venue": "Stratford Public Library",
-      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
-      "category": "Community",
-      "price": "Free",
-      "description": "A free weekly chess night at the Stratford Public Library.",
-      "url": "https://splibrary.ca/chess",
-      "image": null,
-      "featured": false,
-      "page": "events/chess-knight-at-spl-20261214.html"
-    },
-    {
-      "title": "Whale of a Tale",
-      "date": "2026-12-14",
-      "end_date": null,
-      "start_time": "18:30",
-      "venue": "Stratford Public Library",
-      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
-      "category": "Family",
-      "price": "Free",
-      "description": "A free family storytime at the Stratford Public Library.",
-      "url": "https://splibrary.ca/whale-tale",
-      "image": null,
-      "featured": false,
-      "page": "events/whale-of-a-tale-20261214.html"
-    },
-    {
-      "title": "SSYO Winter Recital",
-      "date": "2026-12-14",
-      "end_date": null,
-      "start_time": "19:30",
-      "venue": "Avondale United Church",
-      "address": "194 Avondale Ave, Stratford, ON N5A 6N4",
-      "category": "Music",
-      "price": "Pay what you wish",
-      "description": "The Stratford Symphony Youth Orchestra's 6th annual winter recital, with guest soprano Jennie Such, the Breathless Saxophone Ensemble and a collaboration with the London Youth Symphony. Tickets are pay what you wish.",
-      "url": "https://www.facebook.com/events/1380877517306572/",
-      "image": null,
-      "featured": false,
-      "page": "events/ssyo-winter-recital-20261214.html"
     },
     {
       "title": "Avon Trail Tuesday Morning Ramble",
@@ -701,7 +596,7 @@
       "address": "Market Square, Stratford, ON",
       "category": "Festival",
       "price": "Free",
-      "description": "The seventh annual Lights On Stratford winter festival of lights, with the 2026/27 theme 'Canada: Northern Lights'. Free luminous art and interactive light installations transform Market Square and Tom Patterson Island, Thursday to Sunday, 5–10 PM.",
+      "description": "The seventh annual Lights On Stratford winter festival of lights, with the 2026/27 theme 'Canada: Northern Lights'. Free luminous art and interactive light installations transform Market Square and Tom Patterson Island, Thursday to Sunday, 5–10 PM. Opening night December 18 includes free hot chocolate in Market Square from 6 PM.",
       "url": "https://lightsonstratford.ca/",
       "image": null,
       "featured": false,
@@ -903,6 +798,21 @@
       "page": "events/stratford-farmers-market-20261219.html"
     },
     {
+      "title": "Belle with a Bow | Brunch",
+      "date": "2026-12-19",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Café Bouffon",
+      "address": "70 Ontario St, Stratford, ON",
+      "category": "Food",
+      "price": null,
+      "description": "Live violin by Makenzie Bartlett (Belle with a Bow) over brunch at Café Bouffon.",
+      "url": "https://www.facebook.com/events/2158659304736676/",
+      "image": null,
+      "featured": false,
+      "page": "events/belle-with-a-bow-brunch-20261219.html"
+    },
+    {
       "title": "Driftwood Christmas Crafting",
       "date": "2026-12-19",
       "end_date": null,
@@ -1021,6 +931,21 @@
       "image": null,
       "featured": false,
       "page": "events/community-poetry-open-mic-event-20261219.html"
+    },
+    {
+      "title": "SFF Holiday Premiere",
+      "date": "2026-12-19",
+      "end_date": null,
+      "start_time": "16:00",
+      "venue": "Stratford Film Festival",
+      "address": "1 Wellington St, Stratford, ON",
+      "category": "Theatre",
+      "price": null,
+      "description": "Second screening of the Stratford Film Festival's Holiday Premiere, celebrating the Canadian Royal Family of Comedy, Saturday at 4 PM.",
+      "url": "https://www.facebook.com/events/3275373149328738/",
+      "image": null,
+      "featured": false,
+      "page": "events/sff-holiday-premiere-20261219.html"
     },
     {
       "title": "Multicultural Association Holiday Dinner Celebration",
@@ -1938,6 +1863,21 @@
       "page": "events/boxing-day-fun-day-20261226.html"
     },
     {
+      "title": "Anandit Presents: Holiday Party 2026: Bollywood through the ages",
+      "date": "2026-12-26",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "Rodeway Inn",
+      "address": null,
+      "category": "Festival",
+      "price": null,
+      "description": "A Bollywood-themed holiday party at the Rodeway Inn in Stratford.",
+      "url": "https://www.facebook.com/events/2355367308582794/",
+      "image": null,
+      "featured": false,
+      "page": "events/anandit-presents-holiday-party-2026-bollywood-through-the-ages-20261226.html"
+    },
+    {
       "title": "Lights on Stratford: Silent Disco Nights",
       "date": "2026-12-26",
       "end_date": null,
@@ -2176,6 +2116,36 @@
       "image": null,
       "featured": false,
       "page": "events/free-skating-afternoon-20261229.html"
+    },
+    {
+      "title": "Paint Night at Chuck's Roadhouse, Stratford",
+      "date": "2026-12-29",
+      "end_date": null,
+      "start_time": "18:30",
+      "venue": "Chuck's Roadhouse Bar & Grill",
+      "address": null,
+      "category": "Workshop",
+      "price": "$35",
+      "description": "Paint & Cocktails paint night painting \"Enchanted Globe\"; step-by-step instruction, all supplies included.",
+      "url": "https://www.facebook.com/events/1883296339755852/",
+      "image": null,
+      "featured": false,
+      "page": "events/paint-night-at-chuck-s-roadhouse-stratford-20261229.html"
+    },
+    {
+      "title": "Women Walking: Stratford | Holiday Leftovers Laps – December 29",
+      "date": "2026-12-29",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "Upper Queen's Park",
+      "address": "55 Queen Street, Stratford, ON N5A 4M9",
+      "category": "Community",
+      "price": "Free",
+      "description": "Relaxed 30–40 minute laps around Upper Queen's Park with the Women Walking group, 7:00–8:00 PM; meet at the parking lot beside the children's playground. Free, all ages and abilities.",
+      "url": "https://www.eventbrite.com/e/women-walking-stratford-holiday-leftovers-laps-december-29-tickets-2006732981367",
+      "image": null,
+      "featured": false,
+      "page": "events/women-walking-stratford-holiday-leftovers-laps-december-29-20261229.html"
     },
     {
       "title": "Free Skating (Evening)",
@@ -2440,8 +2410,8 @@
       "venue": "Bijou at the Church",
       "address": "70 Brunswick St, Stratford, ON N5A 3M1",
       "category": "Festival",
-      "price": null,
-      "description": "A New Year's Eve midnight gala at Bijou at the Church.",
+      "price": "$149 early dinner; $199 gala",
+      "description": "New Year's Eve at Bijou at the Church: an early four-course dinner ($149), or the five-course gala ($199) with the Paul Shilton Jazz Quartet from 8:30 PM, dancing and sparkling wine at midnight.",
       "url": "",
       "image": null,
       "featured": false,
@@ -2506,6 +2476,21 @@
       "image": null,
       "featured": false,
       "page": "events/stratford-farmers-market-20270102.html"
+    },
+    {
+      "title": "Brunch at Café Bouffon",
+      "date": "2027-01-02",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Café Bouffon",
+      "address": "70 Ontario St, Stratford, ON N5A 3H2",
+      "category": "Food",
+      "price": null,
+      "description": "Weekend brunch at Café Bouffon, 10 AM–3 PM.",
+      "url": "https://www.facebook.com/events/1422812932870076/",
+      "image": null,
+      "featured": false,
+      "page": "events/brunch-at-caf-bouffon-20270102.html"
     },
     {
       "title": "Guided Distillery Tastings",
@@ -2778,6 +2763,21 @@
       "page": "events/thursday-night-writing-club-20270107.html"
     },
     {
+      "title": "Introductory Mahjong (SLAAA 55+)",
+      "date": "2027-01-08",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Stratford Agriplex",
+      "address": "357 McCarthy Road, Stratford, ON",
+      "category": "Community",
+      "price": "Free for members; $5 non-members",
+      "description": "Introductory mahjong for SLAAA 55+ in Ritsma Hall at the Stratford Agriplex.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/introductory-mahjong-slaaa-55-20270108.html"
+    },
+    {
       "title": "Chair Yoga",
       "date": "2027-01-08",
       "end_date": null,
@@ -2966,8 +2966,8 @@
       "address": "4275 Huron Road, Stratford, ON N5A 6S6",
       "category": "Family",
       "price": "Free",
-      "description": "A free, family-friendly evening at the Stratford Perth Museum: outdoor storytelling firepit, snacks, glow-stick science, crafts, nocturnal tracking and snowshoeing.",
-      "url": "https://www.stratfordperthmuseum.ca/event/creatures-of-light-at-night/",
+      "description": "A free, family-friendly evening at the Stratford Perth Museum: outdoor storytelling firepit, snacks, glow-stick science, crafts, snowshoeing, a worm petting zoo, and a Nocturnal Tracking Tour at 6:30 PM.",
+      "url": "https://www.stratfordperthmuseum.ca/lights-on-stratford-at-the-museum/",
       "image": null,
       "featured": false,
       "page": "events/creatures-of-light-at-night-20270109.html"
@@ -3138,6 +3138,21 @@
       "page": "events/adult-evening-open-lab-18-20270112.html"
     },
     {
+      "title": "Paint Night at Chuck's Roadhouse, Stratford",
+      "date": "2027-01-12",
+      "end_date": null,
+      "start_time": "18:30",
+      "venue": "Chuck's Roadhouse Bar & Grill",
+      "address": null,
+      "category": "Workshop",
+      "price": "$39",
+      "description": "Paint & Cocktails paint night painting \"Bright Beginnings\"; step-by-step instruction, all supplies included.",
+      "url": "https://paintandcocktails.com/shop/pc-paint-nights/paint-night-at-chucks-roadhouse-stratford-jan-12-2027/",
+      "image": null,
+      "featured": false,
+      "page": "events/paint-night-at-chuck-s-roadhouse-stratford-20270112.html"
+    },
+    {
       "title": "Just Chillin paint event",
       "date": "2027-01-12",
       "end_date": null,
@@ -3241,6 +3256,36 @@
       "image": null,
       "featured": false,
       "page": "events/thursday-night-writing-club-20270114.html"
+    },
+    {
+      "title": "Introductory Mahjong (SLAAA 55+)",
+      "date": "2027-01-15",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Stratford Agriplex",
+      "address": "357 McCarthy Road, Stratford, ON",
+      "category": "Community",
+      "price": "Free for members; $5 non-members",
+      "description": "Introductory mahjong for SLAAA 55+ in Ritsma Hall at the Stratford Agriplex.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/introductory-mahjong-slaaa-55-20270115.html"
+    },
+    {
+      "title": "KatFight Keys",
+      "date": "2027-01-15",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "85 Downie Street",
+      "address": "85 Downie Street, Stratford, ON N5A 1W8",
+      "category": "Music",
+      "price": "$25",
+      "description": "Chuckee Zehr and Gail Selkirk at two pianos.",
+      "url": "https://www.facebook.com/events/1169584655960867/",
+      "image": null,
+      "featured": false,
+      "page": "events/katfight-keys-20270115.html"
     },
     {
       "title": "Running Blues",
@@ -3363,6 +3408,21 @@
       "page": "events/beat-the-winter-blues-again-with-the-festival-city-big-band-20270116.html"
     },
     {
+      "title": "Songs & Stories: Brad Woods with The Rag & Bones Collective",
+      "date": "2027-01-16",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "PWYC ($15 recommended)",
+      "description": "Songs and stories with Brad Woods and The Rag & Bones Collective at The Bunker; pay what you can, $15 recommended.",
+      "url": "https://www.simpletix.com/e/songs-stories-brad-woods-with-the-rag-bone-tickets-305589",
+      "image": null,
+      "featured": false,
+      "page": "events/songs-stories-brad-woods-with-the-rag-bones-collective-20270116.html"
+    },
+    {
       "title": "Free Skating",
       "date": "2027-01-17",
       "end_date": null,
@@ -3393,6 +3453,21 @@
       "page": "events/innerchamber-in-an-alternate-universe-20270117.html"
     },
     {
+      "title": "Blue Kazoo",
+      "date": "2027-01-18",
+      "end_date": null,
+      "start_time": "12:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": null,
+      "description": "Blue Kazoo self-care series drop-in at the Stratford Public Library; kazoos provided.",
+      "url": "https://splibrary.ca/kazoo",
+      "image": null,
+      "featured": false,
+      "page": "events/blue-kazoo-20270118.html"
+    },
+    {
       "title": "Wine 101: Wine Tasting",
       "date": "2027-01-18",
       "end_date": null,
@@ -3421,6 +3496,21 @@
       "image": null,
       "featured": false,
       "page": "events/tech-tutor-drop-in-20270119.html"
+    },
+    {
+      "title": "Teas & Titles",
+      "date": "2027-01-19",
+      "end_date": null,
+      "start_time": "14:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": null,
+      "description": "Teas & Titles, the daytime book club at the Stratford Public Library; registration required.",
+      "url": "https://splibrary.ca/teas-titles",
+      "image": null,
+      "featured": false,
+      "page": "events/teas-titles-20270119.html"
     },
     {
       "title": "3D Design",
@@ -3466,6 +3556,21 @@
       "image": null,
       "featured": false,
       "page": "events/pints-pages-20270119.html"
+    },
+    {
+      "title": "Montana's Stratford Trivia Night",
+      "date": "2027-01-19",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "Montana's BBQ",
+      "address": "925 Ontario St, Stratford, ON",
+      "category": "Community",
+      "price": "Free",
+      "description": "Trivia night at Montana's BBQ in Stratford.",
+      "url": "https://www.facebook.com/events/1044333472006851/",
+      "image": null,
+      "featured": false,
+      "page": "events/montana-s-stratford-trivia-night-20270119.html"
     },
     {
       "title": "Tech Tutor Drop-In",
@@ -3528,6 +3633,21 @@
       "page": "events/indigenous-arts-and-cultural-learning-series-bone-chokers-20270120.html"
     },
     {
+      "title": "AI for Everyday",
+      "date": "2027-01-20",
+      "end_date": null,
+      "start_time": "18:30",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Workshop",
+      "price": null,
+      "description": "AI for Everyday at the Stratford Public Library.",
+      "url": "https://splibrary.ca/ai-everyday",
+      "image": null,
+      "featured": false,
+      "page": "events/ai-for-everyday-20270120.html"
+    },
+    {
       "title": "BiblioMake",
       "date": "2027-01-20",
       "end_date": null,
@@ -3566,7 +3686,7 @@
       "address": "30 Ontario Street, Stratford, ON",
       "category": "Food",
       "price": null,
-      "description": "A Syrian dinner of food, personal stories and cultural discovery, co-presented by the Provocation Ideas Festival and Bluebird Restaurant; seating is limited and tickets were not yet on sale.",
+      "description": "A Syrian dinner of food, personal stories and cultural discovery, co-presented by the Provocation Ideas Festival and Bluebird Restaurant; 6:00–9:00 PM; seating is limited and tickets were not yet on sale.",
       "url": "https://www.provocation.ca/2027-events-stratford",
       "image": null,
       "featured": true,
@@ -3588,6 +3708,21 @@
       "page": "events/yuk-yuk-s-dinner-and-show-20270122.html"
     },
     {
+      "title": "Introductory Mahjong (SLAAA 55+)",
+      "date": "2027-01-22",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Stratford Agriplex",
+      "address": "357 McCarthy Road, Stratford, ON",
+      "category": "Community",
+      "price": "Free for members; $5 non-members",
+      "description": "Introductory mahjong for SLAAA 55+ in Ritsma Hall at the Stratford Agriplex.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/introductory-mahjong-slaaa-55-20270122.html"
+    },
+    {
       "title": "Live Music - Unheard Of",
       "date": "2027-01-22",
       "end_date": null,
@@ -3601,6 +3736,21 @@
       "image": null,
       "featured": false,
       "page": "events/live-music-unheard-of-20270122.html"
+    },
+    {
+      "title": "Jacob Shay, Nico Valeriote, Thurston Tynkkynen — Friday Night Sessions",
+      "date": "2027-01-22",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Free",
+      "description": "Friday Night Sessions at The Bunker with Jacob Shay, Nico Valeriote and Thurston Tynkkynen; no cover, tips and merch welcome.",
+      "url": "https://www.facebook.com/events/2057079054978322/",
+      "image": null,
+      "featured": false,
+      "page": "events/jacob-shay-nico-valeriote-thurston-tynkkynen-friday-night-sessions-20270122.html"
     },
     {
       "title": "Stratford Farmers' Market",
@@ -3723,21 +3873,6 @@
       "page": "events/family-bingo-at-jobsite-20270124.html"
     },
     {
-      "title": "Free Skate at Dufferin Arena",
-      "date": "2027-01-24",
-      "end_date": null,
-      "start_time": "14:30",
-      "venue": "Dufferin Arena",
-      "address": "8 Oak Street, Stratford, ON",
-      "category": "Sports",
-      "price": "Free",
-      "description": "A free public skate sponsored by Sinclair Pharmacy as part of the Stratford Winterfest weekend, with treats from McDonald's.",
-      "url": "",
-      "image": null,
-      "featured": false,
-      "page": "events/free-skate-at-dufferin-arena-20270124.html"
-    },
-    {
       "title": "Free Skating",
       "date": "2027-01-24",
       "end_date": null,
@@ -3746,7 +3881,7 @@
       "address": "8 Oak Street, Stratford, ON",
       "category": "Sports",
       "price": "Free",
-      "description": "Free public skating at Dufferin Arena.",
+      "description": "Free public skating at Dufferin Arena during the Stratford Winterfest weekend.",
       "url": "https://www.stratford.ca/play-here/facility-rentals/arenas/public-skating/",
       "image": null,
       "featured": false,
@@ -3798,6 +3933,21 @@
       "page": "events/tech-tutor-drop-in-20270126.html"
     },
     {
+      "title": "Introduction to Brain Health Kits",
+      "date": "2027-01-26",
+      "end_date": null,
+      "start_time": "14:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Workshop",
+      "price": null,
+      "description": "An introduction to the library's Brain Health Kits.",
+      "url": "https://splibrary.ca/brain-health-kits-intro",
+      "image": null,
+      "featured": false,
+      "page": "events/introduction-to-brain-health-kits-20270126.html"
+    },
+    {
       "title": "Adult Evening Open Lab 18+",
       "date": "2027-01-26",
       "end_date": null,
@@ -3811,6 +3961,36 @@
       "image": null,
       "featured": false,
       "page": "events/adult-evening-open-lab-18-20270126.html"
+    },
+    {
+      "title": "Paint Night at Chuck's Roadhouse, Stratford",
+      "date": "2027-01-26",
+      "end_date": null,
+      "start_time": "18:30",
+      "venue": "Chuck's Roadhouse Bar & Grill",
+      "address": null,
+      "category": "Workshop",
+      "price": "$39",
+      "description": "Paint & Cocktails paint night painting \"Winter Forest\"; step-by-step instruction, all supplies included.",
+      "url": "https://paintandcocktails.com/shop/pc-paint-nights/paint-night-at-chucks-roadhouse-stratford-jan-26-2027/",
+      "image": null,
+      "featured": false,
+      "page": "events/paint-night-at-chuck-s-roadhouse-stratford-20270126.html"
+    },
+    {
+      "title": "Community Safety Session (SLAAA 55+)",
+      "date": "2027-01-27",
+      "end_date": null,
+      "start_time": "08:30",
+      "venue": "Stratford Agriplex",
+      "address": "357 McCarthy Road, Stratford, ON",
+      "category": "Community",
+      "price": "Free for members; $5 non-members",
+      "description": "Community safety session for SLAAA 55+ in Community Hall at the Stratford Agriplex.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/community-safety-session-slaaa-55-20270127.html"
     },
     {
       "title": "Tech Tutor Drop-In",
@@ -3901,6 +4081,21 @@
       "image": null,
       "featured": false,
       "page": "events/candlelight-vivaldi-s-four-seasons-20270129.html"
+    },
+    {
+      "title": "Winter Songwriter Series: Second Round",
+      "date": "2027-01-29",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "PWYC ($15 recommended)",
+      "description": "Winter Songwriter Series second round at The Bunker with Justine Chantale, Carly Thomas and John Powers; pay what you can, $15 recommended.",
+      "url": "https://www.simpletix.com/e/winter-songwriter-series-second-round-tickets-305579",
+      "image": null,
+      "featured": false,
+      "page": "events/winter-songwriter-series-second-round-20270129.html"
     },
     {
       "title": "Candlelight: Coldplay vs. Imagine Dragons",
@@ -4128,6 +4323,21 @@
       "page": "events/bibliomake-20270203.html"
     },
     {
+      "title": "Working with an Editor",
+      "date": "2027-02-03",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Workshop",
+      "price": null,
+      "description": "Working with an Editor, with Julie Kay-Wallace, at the Stratford Public Library.",
+      "url": "https://splibrary.ca/editor",
+      "image": null,
+      "featured": false,
+      "page": "events/working-with-an-editor-20270203.html"
+    },
+    {
       "title": "Reading Buddies",
       "date": "2027-02-04",
       "end_date": null,
@@ -4156,6 +4366,21 @@
       "image": null,
       "featured": false,
       "page": "events/galentine-s-glitter-glam-dance-20270205.html"
+    },
+    {
+      "title": "Love Your Library Happy Hour",
+      "date": "2027-02-05",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": null,
+      "description": "Love Your Library Happy Hour (18+) on the library's main floor, with live music by Rick Francis; registration required.",
+      "url": "https://splibrary.ca/happyhour-love",
+      "image": null,
+      "featured": false,
+      "page": "events/love-your-library-happy-hour-20270205.html"
     },
     {
       "title": "Stratford Warriors vs. Woodstock Navy Vets",
@@ -4233,6 +4458,21 @@
       "page": "events/alex-bird-the-jazz-mavericks-the-bunker-jazz-nights-20270207.html"
     },
     {
+      "title": "Seed Starting",
+      "date": "2027-02-09",
+      "end_date": null,
+      "start_time": "14:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Workshop",
+      "price": null,
+      "description": "Seed Starting with Garden Stratford at the Stratford Public Library; registration required.",
+      "url": "https://splibrary.ca/seed-starting",
+      "image": null,
+      "featured": false,
+      "page": "events/seed-starting-20270209.html"
+    },
+    {
       "title": "Adult Evening Open Lab 18+",
       "date": "2027-02-09",
       "end_date": null,
@@ -4246,6 +4486,51 @@
       "image": null,
       "featured": false,
       "page": "events/adult-evening-open-lab-18-20270209.html"
+    },
+    {
+      "title": "Opting Out of AI",
+      "date": "2027-02-10",
+      "end_date": null,
+      "start_time": "18:30",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Workshop",
+      "price": null,
+      "description": "Opting Out of AI at the Stratford Public Library, 6:30–8:00 PM.",
+      "url": "https://splibrary.ca/opting-out-ai",
+      "image": null,
+      "featured": false,
+      "page": "events/opting-out-of-ai-20270210.html"
+    },
+    {
+      "title": "Embroidery 101",
+      "date": "2027-02-11",
+      "end_date": null,
+      "start_time": "18:30",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Workshop",
+      "price": null,
+      "description": "Embroidery 101 (16+) at the Stratford Public Library; registration required.",
+      "url": "https://splibrary.ca/embroidery-101",
+      "image": null,
+      "featured": false,
+      "page": "events/embroidery-101-20270211.html"
+    },
+    {
+      "title": "Music of the Movies",
+      "date": "2027-02-12",
+      "end_date": null,
+      "start_time": "14:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": null,
+      "description": "Music of the Movies with Charles Smith at the Stratford Public Library: Casablanca.",
+      "url": "https://splibrary.ca/music-movies",
+      "image": null,
+      "featured": false,
+      "page": "events/music-of-the-movies-20270212.html"
     },
     {
       "title": "Paul Anthony Gordon's Song & Dance Show",
@@ -4458,6 +4743,21 @@
       "page": "events/stratford-warriors-vs-st-marys-lincolns-20270215.html"
     },
     {
+      "title": "Teas & Titles",
+      "date": "2027-02-16",
+      "end_date": null,
+      "start_time": "14:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": null,
+      "description": "Teas & Titles, the daytime book club at the Stratford Public Library; registration required.",
+      "url": "https://splibrary.ca/teas-titles",
+      "image": null,
+      "featured": false,
+      "page": "events/teas-titles-20270216.html"
+    },
+    {
       "title": "Pints & Pages",
       "date": "2027-02-16",
       "end_date": null,
@@ -4501,6 +4801,21 @@
       "image": null,
       "featured": false,
       "page": "events/slow-stitch-journal-workshop-20270217.html"
+    },
+    {
+      "title": "Music of the Movies",
+      "date": "2027-02-19",
+      "end_date": null,
+      "start_time": "14:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": null,
+      "description": "Music of the Movies with Charles Smith at the Stratford Public Library: The Wizard of Oz.",
+      "url": "https://splibrary.ca/music-movies",
+      "image": null,
+      "featured": false,
+      "page": "events/music-of-the-movies-20270219.html"
     },
     {
       "title": "Stratford Warriors vs. Strathroy Rockets",
@@ -4636,6 +4951,21 @@
       "image": null,
       "featured": false,
       "page": "events/wine-dinner-series-with-sommelier-rob-miller-20270225.html"
+    },
+    {
+      "title": "Music of the Movies",
+      "date": "2027-02-26",
+      "end_date": null,
+      "start_time": "14:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": null,
+      "description": "Music of the Movies with Charles Smith at the Stratford Public Library: Top Hat.",
+      "url": "https://splibrary.ca/music-movies",
+      "image": null,
+      "featured": false,
+      "page": "events/music-of-the-movies-20270226.html"
     },
     {
       "title": "Stratford Warriors vs. London Nationals",
@@ -4818,6 +5148,21 @@
       "page": "events/bibliomake-20270303.html"
     },
     {
+      "title": "Legacy of Rose McQueen",
+      "date": "2027-03-05",
+      "end_date": null,
+      "start_time": "14:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": null,
+      "description": "The Legacy of Rose McQueen at the Stratford Public Library.",
+      "url": "https://splibrary.ca/rose-mcqueen",
+      "image": null,
+      "featured": false,
+      "page": "events/legacy-of-rose-mcqueen-20270305.html"
+    },
+    {
       "title": "Girls Just Wanna Have Fun Music Bingo",
       "date": "2027-03-05",
       "end_date": null,
@@ -4863,6 +5208,21 @@
       "page": "events/the-mike-t-kerr-trio-the-bunker-jazz-nights-20270307.html"
     },
     {
+      "title": "Musical Appreciation with Ann Reynolds",
+      "date": "2027-03-12",
+      "end_date": null,
+      "start_time": "14:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": null,
+      "description": "Musical Appreciation with Ann Reynolds at the Stratford Public Library.",
+      "url": "https://splibrary.ca/musical-appreciation",
+      "image": null,
+      "featured": false,
+      "page": "events/musical-appreciation-with-ann-reynolds-20270312.html"
+    },
+    {
       "title": "STK — Master of the Ring Martial Arts Tournament 2027",
       "date": "2027-03-13",
       "end_date": null,
@@ -4876,6 +5236,21 @@
       "image": null,
       "featured": false,
       "page": "events/stk-master-of-the-ring-martial-arts-tournament-2027-20270313.html"
+    },
+    {
+      "title": "Puzzle & Game Drop-n-Swap",
+      "date": "2027-03-13",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": null,
+      "description": "Puzzle and game drop-and-swap at the Stratford Public Library: drop off 10–11 AM, early bird 11 AM, open swap 11:30 AM–1 PM.",
+      "url": "https://splibrary.ca/puzzle-dropswap",
+      "image": null,
+      "featured": false,
+      "page": "events/puzzle-game-drop-n-swap-20270313.html"
     },
     {
       "title": "BattleBots",
@@ -5013,6 +5388,21 @@
       "page": "events/free-skating-20270316.html"
     },
     {
+      "title": "Teas & Titles",
+      "date": "2027-03-16",
+      "end_date": null,
+      "start_time": "14:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": null,
+      "description": "Teas & Titles, the daytime book club at the Stratford Public Library; registration required.",
+      "url": "https://splibrary.ca/teas-titles",
+      "image": null,
+      "featured": false,
+      "page": "events/teas-titles-20270316.html"
+    },
+    {
       "title": "Pints & Pages",
       "date": "2027-03-16",
       "end_date": null,
@@ -5118,6 +5508,21 @@
       "page": "events/free-skating-20270319.html"
     },
     {
+      "title": "Musical Appreciation with Ann Reynolds",
+      "date": "2027-03-19",
+      "end_date": null,
+      "start_time": "14:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": null,
+      "description": "Musical Appreciation with Ann Reynolds at the Stratford Public Library.",
+      "url": "https://splibrary.ca/musical-appreciation",
+      "image": null,
+      "featured": false,
+      "page": "events/musical-appreciation-with-ann-reynolds-20270319.html"
+    },
+    {
       "title": "Hotlead 2027 — The Age of Charlemagne",
       "date": "2027-03-20",
       "end_date": null,
@@ -5208,6 +5613,21 @@
       "page": "events/bibliomake-20270324.html"
     },
     {
+      "title": "Blyth Festival Sneak Peek",
+      "date": "2027-03-25",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Theatre",
+      "price": null,
+      "description": "A sneak peek at the Blyth Festival season at the Stratford Public Library.",
+      "url": "https://splibrary.ca/blythfest-2027",
+      "image": null,
+      "featured": false,
+      "page": "events/blyth-festival-sneak-peek-20270325.html"
+    },
+    {
       "title": "Free Community Breakfast",
       "date": "2027-03-28",
       "end_date": null,
@@ -5247,10 +5667,25 @@
       "category": "Community",
       "price": "Free",
       "description": "Festival educators Lois Adamson and Heather Debling share facts and background on the plays scheduled for the 2027 season.",
-      "url": "",
+      "url": "https://splibrary.ca/stratfest2027",
       "image": null,
       "featured": false,
       "page": "events/stratford-festival-2027-sneak-peek-a-legendary-season-20270331.html"
+    },
+    {
+      "title": "Musical Appreciation with Ann Reynolds",
+      "date": "2027-04-02",
+      "end_date": null,
+      "start_time": "14:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": null,
+      "description": "Musical Appreciation with Ann Reynolds at the Stratford Public Library.",
+      "url": "https://splibrary.ca/musical-appreciation",
+      "image": null,
+      "featured": false,
+      "page": "events/musical-appreciation-with-ann-reynolds-20270402.html"
     },
     {
       "title": "100 Years of Harmony — KFPA celebrates its 100th!",
@@ -5283,6 +5718,21 @@
       "page": "events/totally-80s-dance-20270402.html"
     },
     {
+      "title": "Here For Now Theatre Sneak Peek",
+      "date": "2027-04-06",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Theatre",
+      "price": null,
+      "description": "A Here For Now Theatre sneak peek with Fiona Mongillo at the Stratford Public Library.",
+      "url": "https://splibrary.ca/herefornow-2027",
+      "image": null,
+      "featured": false,
+      "page": "events/here-for-now-theatre-sneak-peek-20270406.html"
+    },
+    {
       "title": "Canadian Dairy XPO",
       "date": "2027-04-07",
       "end_date": "2027-04-08",
@@ -5296,6 +5746,21 @@
       "image": null,
       "featured": false,
       "page": "events/canadian-dairy-xpo-20270407.html"
+    },
+    {
+      "title": "Musical Appreciation with Ann Reynolds",
+      "date": "2027-04-09",
+      "end_date": null,
+      "start_time": "14:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": null,
+      "description": "Musical Appreciation with Ann Reynolds at the Stratford Public Library.",
+      "url": "https://splibrary.ca/musical-appreciation",
+      "image": null,
+      "featured": false,
+      "page": "events/musical-appreciation-with-ann-reynolds-20270409.html"
     },
     {
       "title": "Cyanotype Workshop",
@@ -5371,6 +5836,21 @@
       "image": null,
       "featured": false,
       "page": "events/gcw-stratford-live-wrestling-20270417.html"
+    },
+    {
+      "title": "Teas & Titles",
+      "date": "2027-04-20",
+      "end_date": null,
+      "start_time": "14:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": null,
+      "description": "Teas & Titles, the daytime book club at the Stratford Public Library; registration required.",
+      "url": "https://splibrary.ca/teas-titles",
+      "image": null,
+      "featured": false,
+      "page": "events/teas-titles-20270420.html"
     },
     {
       "title": "3D Design",
@@ -5613,6 +6093,21 @@
       "page": "events/abbamania-in-stratford-20270514.html"
     },
     {
+      "title": "Teas & Titles",
+      "date": "2027-05-18",
+      "end_date": null,
+      "start_time": "14:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": null,
+      "description": "Teas & Titles, the daytime book club at the Stratford Public Library; registration required.",
+      "url": "https://splibrary.ca/teas-titles",
+      "image": null,
+      "featured": false,
+      "page": "events/teas-titles-20270518.html"
+    },
+    {
       "title": "Pints & Pages",
       "date": "2027-05-18",
       "end_date": null,
@@ -5776,6 +6271,36 @@
       "image": null,
       "featured": false,
       "page": "events/the-vibe-is-on-20270611.html"
+    },
+    {
+      "title": "Words & Wonders Stratford, Ontario",
+      "date": "2027-06-12",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Grayson Mills Wedding and Events",
+      "address": "114 Erie St, Stratford, ON N5A 2M4",
+      "category": "Market",
+      "price": "Free general admission; VIP early entry $30",
+      "description": "A free, all-ages Canadian book market with 47 indie authors and bookish creators at Grayson Mills. VIP early entry 10–11 AM ($30); general admission 11 AM–3 PM free.",
+      "url": "https://wordsandwondersbookmarket.ca/events/stratford",
+      "image": null,
+      "featured": false,
+      "page": "events/words-wonders-stratford-ontario-20270612.html"
+    },
+    {
+      "title": "Teas & Titles",
+      "date": "2027-06-15",
+      "end_date": null,
+      "start_time": "14:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": null,
+      "description": "Teas & Titles, the daytime book club at the Stratford Public Library; registration required.",
+      "url": "https://splibrary.ca/teas-titles",
+      "image": null,
+      "featured": false,
+      "page": "events/teas-titles-20270615.html"
     },
     {
       "title": "Pints & Pages",
@@ -6078,6 +6603,21 @@
       "page": "events/allison-lynch-and-michael-mcclennan-20270719.html"
     },
     {
+      "title": "Teas & Titles",
+      "date": "2027-07-20",
+      "end_date": null,
+      "start_time": "14:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": null,
+      "description": "Teas & Titles, the daytime book club at the Stratford Public Library; registration required.",
+      "url": "https://splibrary.ca/teas-titles",
+      "image": null,
+      "featured": false,
+      "page": "events/teas-titles-20270720.html"
+    },
+    {
       "title": "Pints & Pages",
       "date": "2027-07-20",
       "end_date": null,
@@ -6288,6 +6828,21 @@
       "page": "events/dayna-manning-sounds-like-canada-20270816.html"
     },
     {
+      "title": "Teas & Titles",
+      "date": "2027-08-17",
+      "end_date": null,
+      "start_time": "14:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": null,
+      "description": "Teas & Titles, the daytime book club at the Stratford Public Library; registration required.",
+      "url": "https://splibrary.ca/teas-titles",
+      "image": null,
+      "featured": false,
+      "page": "events/teas-titles-20270817.html"
+    },
+    {
       "title": "Pints & Pages",
       "date": "2027-08-17",
       "end_date": null,
@@ -6453,6 +7008,21 @@
       "page": "events/forum-talk-the-taming-of-the-shrew-20270917.html"
     },
     {
+      "title": "Teas & Titles",
+      "date": "2027-09-21",
+      "end_date": null,
+      "start_time": "14:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": null,
+      "description": "Teas & Titles, the daytime book club at the Stratford Public Library; registration required.",
+      "url": "https://splibrary.ca/teas-titles",
+      "image": null,
+      "featured": false,
+      "page": "events/teas-titles-20270921.html"
+    },
+    {
       "title": "Pints & Pages",
       "date": "2027-09-21",
       "end_date": null,
@@ -6528,6 +7098,21 @@
       "page": "events/present-laughter-20271009.html"
     },
     {
+      "title": "Teas & Titles",
+      "date": "2027-10-19",
+      "end_date": null,
+      "start_time": "14:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": null,
+      "description": "Teas & Titles, the daytime book club at the Stratford Public Library; registration required.",
+      "url": "https://splibrary.ca/teas-titles",
+      "image": null,
+      "featured": false,
+      "page": "events/teas-titles-20271019.html"
+    },
+    {
       "title": "Pints & Pages",
       "date": "2027-10-19",
       "end_date": null,
@@ -6541,6 +7126,21 @@
       "image": null,
       "featured": false,
       "page": "events/pints-pages-20271019.html"
+    },
+    {
+      "title": "Teas & Titles",
+      "date": "2027-11-16",
+      "end_date": null,
+      "start_time": "14:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": null,
+      "description": "Teas & Titles, the daytime book club at the Stratford Public Library; registration required.",
+      "url": "https://splibrary.ca/teas-titles",
+      "image": null,
+      "featured": false,
+      "page": "events/teas-titles-20271116.html"
     },
     {
       "title": "Pints & Pages",
@@ -6559,6 +7159,111 @@
     }
   ],
   "past": [
+    {
+      "title": "SSYO Winter Recital",
+      "date": "2026-12-14",
+      "end_date": null,
+      "start_time": "19:30",
+      "venue": "Avondale United Church",
+      "address": "194 Avondale Ave, Stratford, ON N5A 6N4",
+      "category": "Music",
+      "price": "Pay what you wish",
+      "description": "The Stratford Symphony Youth Orchestra's 6th annual winter recital, with guest soprano Jennie Such, the Breathless Saxophone Ensemble and a collaboration with the London Youth Symphony. Tickets are pay what you wish.",
+      "url": "https://www.facebook.com/events/1380877517306572/",
+      "image": null,
+      "featured": false,
+      "page": "events/ssyo-winter-recital-20261214.html"
+    },
+    {
+      "title": "Chess Knight at SPL",
+      "date": "2026-12-14",
+      "end_date": null,
+      "start_time": "18:30",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": "Free",
+      "description": "A free weekly chess night at the Stratford Public Library.",
+      "url": "https://splibrary.ca/chess",
+      "image": null,
+      "featured": false,
+      "page": "events/chess-knight-at-spl-20261214.html"
+    },
+    {
+      "title": "Whale of a Tale",
+      "date": "2026-12-14",
+      "end_date": null,
+      "start_time": "18:30",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Family",
+      "price": "Free",
+      "description": "A free family storytime at the Stratford Public Library.",
+      "url": "https://splibrary.ca/whale-tale",
+      "image": null,
+      "featured": false,
+      "page": "events/whale-of-a-tale-20261214.html"
+    },
+    {
+      "title": "Taste Testers: Holiday Edition",
+      "date": "2026-12-14",
+      "end_date": null,
+      "start_time": "16:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Food",
+      "price": "Free",
+      "description": "Try holiday-flavoured treats and vote for favourites. Grades 6–12, no registration.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/taste-testers-holiday-edition-20261214.html"
+    },
+    {
+      "title": "Open Studio with Liz Collier",
+      "date": "2026-12-14",
+      "end_date": null,
+      "start_time": "13:00",
+      "venue": "Factory 163",
+      "address": "163 King Street, Stratford, ON",
+      "category": "Workshop",
+      "price": null,
+      "description": "Open studio hours with Liz Collier at Factory 163.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/open-studio-with-liz-collier-20261214.html"
+    },
+    {
+      "title": "Scarf Marionnettes Workshop",
+      "date": "2026-12-14",
+      "end_date": null,
+      "start_time": "13:00",
+      "venue": "Factory 163",
+      "address": "163 King Street, Stratford, ON",
+      "category": "Workshop",
+      "price": null,
+      "description": "A scarf marionette-making workshop at Factory 163 as part of SpringWorks StudioWorks.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/scarf-marionnettes-workshop-20261214.html"
+    },
+    {
+      "title": "MakerSpace Open Lab",
+      "date": "2026-12-14",
+      "end_date": null,
+      "start_time": "13:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Workshop",
+      "price": "Free",
+      "description": "Free open lab time in the library's MakerSpace.",
+      "url": "https://splibrary.ca/makerspace-openlab",
+      "image": null,
+      "featured": false,
+      "page": "events/makerspace-open-lab-20261214.html"
+    },
     {
       "title": "Christmas Trivia Night",
       "date": "2026-12-13",
