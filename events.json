@@ -1,6 +1,6 @@
 {
-  "today": "2026-12-17",
-  "generated": "2026-12-17",
+  "today": "2026-12-18",
+  "generated": "2026-12-18",
   "upcoming": [
     {
       "title": "COMMON COLLECTIVE: if you lived here, you'd be home by now",
@@ -93,21 +93,6 @@
       "page": "events/the-gift-exchange-20261209.html"
     },
     {
-      "title": "Chess Club",
-      "date": "2026-12-17",
-      "end_date": null,
-      "start_time": null,
-      "venue": "Stratford Public Library",
-      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
-      "category": "Community",
-      "price": "Free",
-      "description": "Friendly chess with refreshments, all levels. Grades 6–12, no registration.",
-      "url": "",
-      "image": null,
-      "featured": false,
-      "page": "events/chess-club-20261217.html"
-    },
-    {
       "title": "Stratford December Classic – Provincial Series",
       "date": "2026-12-17",
       "end_date": "2026-12-20",
@@ -136,141 +121,6 @@
       "image": null,
       "featured": false,
       "page": "events/ornament-decorating-drop-in-20261217.html"
-    },
-    {
-      "title": "Justin Bieber: Steps to Stardom- VIP Exhibit Tour",
-      "date": "2026-12-17",
-      "end_date": null,
-      "start_time": "13:00",
-      "venue": "Stratford Perth Museum",
-      "address": "4275 Huron Road, Stratford, ON N5A 6S6",
-      "category": "Community",
-      "price": "$36",
-      "description": "A VIP guided tour of the Justin Bieber: Steps to Stardom exhibit at the Stratford Perth Museum.",
-      "url": "https://www.stratfordperthmuseum.ca/steps-to-stardom-exhibit/",
-      "image": null,
-      "featured": false,
-      "page": "events/justin-bieber-steps-to-stardom-vip-exhibit-tour-20261217.html"
-    },
-    {
-      "title": "Plus Model Casting Call",
-      "date": "2026-12-17",
-      "end_date": null,
-      "start_time": "17:00",
-      "venue": "1067 Ontario Street",
-      "address": "1067 Ontario Street, Space F-1, Stratford, ON",
-      "category": "Community",
-      "price": null,
-      "description": "Plus-size model casting call for local fashion styles, 5:00–8:00 PM; no experience needed, social-media waiver required.",
-      "url": "https://www.facebook.com/events/1038510771883620/",
-      "image": null,
-      "featured": false,
-      "page": "events/plus-model-casting-call-20261217.html"
-    },
-    {
-      "title": "Thursday Night Writing Club",
-      "date": "2026-12-17",
-      "end_date": null,
-      "start_time": "17:00",
-      "venue": "Stratford Public Library",
-      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
-      "category": "Community",
-      "price": "Free",
-      "description": "A free weekly writing club at the Stratford Public Library.",
-      "url": "https://splibrary.ca/writers-club",
-      "image": null,
-      "featured": false,
-      "page": "events/thursday-night-writing-club-20261217.html"
-    },
-    {
-      "title": "MakerSpace Open Lab",
-      "date": "2026-12-17",
-      "end_date": null,
-      "start_time": "17:30",
-      "venue": "Stratford Public Library",
-      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
-      "category": "Workshop",
-      "price": "Free",
-      "description": "Free open lab time in the library's MakerSpace.",
-      "url": "https://splibrary.ca/makerspace-openlab",
-      "image": null,
-      "featured": false,
-      "page": "events/makerspace-open-lab-20261217.html"
-    },
-    {
-      "title": "Open Mic Night at Jobsite",
-      "date": "2026-12-17",
-      "end_date": null,
-      "start_time": "17:45",
-      "venue": "Jobsite Brewing Company",
-      "address": "45 Cambria Street, Stratford, ON",
-      "category": "Music",
-      "price": "Free",
-      "description": "The Jobsite Brewing Co. open mic night, running from 5:45 to 8 p.m.",
-      "url": "https://www.jobsitebrewing.ca/open-mic",
-      "image": null,
-      "featured": false,
-      "page": "events/open-mic-night-at-jobsite-20261217.html"
-    },
-    {
-      "title": "Poetry Stratford Live!",
-      "date": "2026-12-17",
-      "end_date": null,
-      "start_time": "19:00",
-      "venue": "The Bunker Performance Lounge & Cafe",
-      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
-      "category": "Music",
-      "price": "Free",
-      "description": "Poetry Stratford Live!, hosted by David Stones. No cover.",
-      "url": "https://www.bunkerstratford.com/event-details/poetry-stratford-live-19",
-      "image": null,
-      "featured": false,
-      "page": "events/poetry-stratford-live-20261217.html"
-    },
-    {
-      "title": "Black Swan Running Co. Thursday Run",
-      "date": "2026-12-17",
-      "end_date": null,
-      "start_time": "19:00",
-      "venue": "Black Swan Brewing Company",
-      "address": "144 Downie Street, Stratford, ON",
-      "category": "Sports",
-      "price": "Free",
-      "description": "The Black Swan Running Co. Thursday evening run group, meeting at Black Swan Brewing Company.",
-      "url": "",
-      "image": null,
-      "featured": false,
-      "page": "events/black-swan-running-co-thursday-run-20261217.html"
-    },
-    {
-      "title": "SJ + Lauren: A Holiday Cabaret",
-      "date": "2026-12-17",
-      "end_date": null,
-      "start_time": "19:00",
-      "venue": "The Leonor",
-      "address": null,
-      "category": "Music",
-      "price": null,
-      "description": "A holiday cabaret with SJ and Lauren at The Leonor.",
-      "url": "",
-      "image": null,
-      "featured": false,
-      "page": "events/sj-lauren-a-holiday-cabaret-20261217.html"
-    },
-    {
-      "title": "Trivia Night at Brch & Wyn",
-      "date": "2026-12-17",
-      "end_date": null,
-      "start_time": "19:00",
-      "venue": "Brch & Wyn",
-      "address": "245 Downie Street, Stratford, ON, Canada",
-      "category": "Community",
-      "price": "Free",
-      "description": "Thursday trivia night at Brch & Wyn, with pre-drinks and flatbreads before gameplay.",
-      "url": "https://visitstratford.ca/events/trivia-night-6/?occurrence=2026-12-17",
-      "image": null,
-      "featured": false,
-      "page": "events/trivia-night-at-brch-wyn-20261217.html"
     },
     {
       "title": "Glow & Throw",
@@ -1405,8 +1255,8 @@
       "venue": "The Bunker Performance Lounge & Cafe",
       "address": "104 Wellington Street, Stratford, ON N5A 2L5",
       "category": "Community",
-      "price": "Free",
-      "description": "Trivia night at The Bunker — free, drop in.",
+      "price": "$5",
+      "description": "Trivia Night at The Bunker — $5 to play, no door cover.",
       "url": "https://www.bunkerstratford.com/event-details/trivia-night-at-the-bunker-2026-12-22-19-00",
       "image": null,
       "featured": false,
@@ -1608,6 +1458,21 @@
       "page": "events/free-skating-20261224.html"
     },
     {
+      "title": "Public Skating",
+      "date": "2026-12-24",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Rotary Complex (Rink A)",
+      "address": "353 McCarthy Road, Stratford, ON",
+      "category": "Sports",
+      "price": "$4.25",
+      "description": "Public skating at the Rotary Complex, Rink A, Tuesdays and Thursdays 10:00–10:50 AM.",
+      "url": "https://ontarioeventsbuzz.ca/e/public-skating-8720/",
+      "image": null,
+      "featured": false,
+      "page": "events/public-skating-20261224.html"
+    },
+    {
       "title": "Christmas Eve at Knox Stratford",
       "date": "2026-12-24",
       "end_date": null,
@@ -1756,6 +1621,21 @@
       "image": null,
       "featured": false,
       "page": "events/boxing-week-brunches-at-cafe-bouffon-20261227.html"
+    },
+    {
+      "title": "Bradshaws Holiday Boxing Day Sale",
+      "date": "2026-12-27",
+      "end_date": null,
+      "start_time": "11:00",
+      "venue": "Bradshaws",
+      "address": "129 Ontario Street, Stratford, ON N5A 3H1",
+      "category": "Market",
+      "price": "Free",
+      "description": "Bradshaws' holiday Boxing Day sale starts the day after Boxing Day, Sunday December 27, 11:00 AM–5:00 PM, with 50% off select seasonal merchandise.",
+      "url": "https://www.facebook.com/events/1215209150861223/",
+      "image": null,
+      "featured": false,
+      "page": "events/bradshaws-holiday-boxing-day-sale-20261227.html"
     },
     {
       "title": "Justin Bieber: Steps to Stardom- VIP Exhibit Tour",
@@ -2448,6 +2328,21 @@
       "page": "events/chess-knight-at-spl-20270104.html"
     },
     {
+      "title": "Public Skating",
+      "date": "2027-01-05",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Rotary Complex (Rink A)",
+      "address": "353 McCarthy Road, Stratford, ON",
+      "category": "Sports",
+      "price": "$4.25",
+      "description": "Public skating at the Rotary Complex, Rink A, Tuesdays and Thursdays 10:00–10:50 AM.",
+      "url": "https://ontarioeventsbuzz.ca/e/public-skating-8720/",
+      "image": null,
+      "featured": false,
+      "page": "events/public-skating-20270105.html"
+    },
+    {
       "title": "Tech Tutor Drop-In",
       "date": "2027-01-05",
       "end_date": null,
@@ -2568,6 +2463,21 @@
       "page": "events/bibliomake-20270106.html"
     },
     {
+      "title": "Public Skating",
+      "date": "2027-01-07",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Rotary Complex (Rink A)",
+      "address": "353 McCarthy Road, Stratford, ON",
+      "category": "Sports",
+      "price": "$4.25",
+      "description": "Public skating at the Rotary Complex, Rink A, Tuesdays and Thursdays 10:00–10:50 AM.",
+      "url": "https://ontarioeventsbuzz.ca/e/public-skating-8720/",
+      "image": null,
+      "featured": false,
+      "page": "events/public-skating-20270107.html"
+    },
+    {
       "title": "Reading Buddies",
       "date": "2027-01-07",
       "end_date": null,
@@ -2596,6 +2506,21 @@
       "image": null,
       "featured": false,
       "page": "events/thursday-night-writing-club-20270107.html"
+    },
+    {
+      "title": "Bradshaws January Sale",
+      "date": "2027-01-08",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Bradshaws",
+      "address": "129 Ontario Street, Stratford, ON N5A 3H1",
+      "category": "Market",
+      "price": "Free",
+      "description": "Bradshaws' January sale starts January 8 and runs through the month, with 20–75% off select merchandise.",
+      "url": "https://www.facebook.com/events/1184145867421156/",
+      "image": null,
+      "featured": false,
+      "page": "events/bradshaws-january-sale-20270108.html"
     },
     {
       "title": "Introductory Mahjong (SLAAA 55+)",
@@ -2913,6 +2838,21 @@
       "page": "events/chess-knight-at-spl-20270111.html"
     },
     {
+      "title": "Public Skating",
+      "date": "2027-01-12",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Rotary Complex (Rink A)",
+      "address": "353 McCarthy Road, Stratford, ON",
+      "category": "Sports",
+      "price": "$4.25",
+      "description": "Public skating at the Rotary Complex, Rink A, Tuesdays and Thursdays 10:00–10:50 AM.",
+      "url": "https://ontarioeventsbuzz.ca/e/public-skating-8720/",
+      "image": null,
+      "featured": false,
+      "page": "events/public-skating-20270112.html"
+    },
+    {
       "title": "Tech Tutor Drop-In",
       "date": "2027-01-12",
       "end_date": null,
@@ -3076,6 +3016,21 @@
       "image": null,
       "featured": false,
       "page": "events/rotaract-trivia-night-20270113.html"
+    },
+    {
+      "title": "Public Skating",
+      "date": "2027-01-14",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Rotary Complex (Rink A)",
+      "address": "353 McCarthy Road, Stratford, ON",
+      "category": "Sports",
+      "price": "$4.25",
+      "description": "Public skating at the Rotary Complex, Rink A, Tuesdays and Thursdays 10:00–10:50 AM.",
+      "url": "https://ontarioeventsbuzz.ca/e/public-skating-8720/",
+      "image": null,
+      "featured": false,
+      "page": "events/public-skating-20270114.html"
     },
     {
       "title": "Reading Buddies",
@@ -3348,6 +3303,21 @@
       "page": "events/wine-101-wine-tasting-20270118.html"
     },
     {
+      "title": "Public Skating",
+      "date": "2027-01-19",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Rotary Complex (Rink A)",
+      "address": "353 McCarthy Road, Stratford, ON",
+      "category": "Sports",
+      "price": "$4.25",
+      "description": "Public skating at the Rotary Complex, Rink A, Tuesdays and Thursdays 10:00–10:50 AM.",
+      "url": "https://ontarioeventsbuzz.ca/e/public-skating-8720/",
+      "image": null,
+      "featured": false,
+      "page": "events/public-skating-20270119.html"
+    },
+    {
       "title": "Tech Tutor Drop-In",
       "date": "2027-01-19",
       "end_date": null,
@@ -3438,6 +3408,21 @@
       "page": "events/montana-s-stratford-trivia-night-20270119.html"
     },
     {
+      "title": "Six-Week Book Club for Seniors",
+      "date": "2027-01-20",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "The Local Community Food Centre",
+      "address": "612 Erie Street, Stratford, ON N5A 2P1",
+      "category": "Community",
+      "price": "Free",
+      "description": "Free six-week short-story book club for seniors at The Local Community Food Centre, Wednesdays 10:00 AM–12:00 PM from January 20 to February 24, 2027, discussing stories about mental health, aging and seniors' lives. Registration for January 20 covers all six sessions.",
+      "url": "https://www.eventbrite.ca/e/six-week-book-club-for-seniors-tickets-2007016877508",
+      "image": null,
+      "featured": false,
+      "page": "events/six-week-book-club-for-seniors-20270120.html"
+    },
+    {
       "title": "Kid's Kitchen Connection Senior (ages 11 - 13)",
       "date": "2027-01-20",
       "end_date": null,
@@ -3466,21 +3451,6 @@
       "image": null,
       "featured": false,
       "page": "events/tech-tutor-drop-in-20270120.html"
-    },
-    {
-      "title": "Stratford-Frozen Theme Dot-Painting Workshop",
-      "date": "2027-01-20",
-      "end_date": null,
-      "start_time": "18:00",
-      "venue": "Jobsite Brewing Company",
-      "address": "45 Cambria St, Stratford, ON N5A 1G8",
-      "category": "Workshop",
-      "price": null,
-      "description": "A Frozen-themed dot-painting workshop (rock, candle holder or mug) at Jobsite Brewing Company.",
-      "url": "https://www.jobsitebrewing.ca/new-events-1",
-      "image": null,
-      "featured": false,
-      "page": "events/stratford-frozen-theme-dot-painting-workshop-20270120.html"
     },
     {
       "title": "Dotable Mandalas",
@@ -3541,6 +3511,21 @@
       "image": null,
       "featured": false,
       "page": "events/bibliomake-20270120.html"
+    },
+    {
+      "title": "Public Skating",
+      "date": "2027-01-21",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Rotary Complex (Rink A)",
+      "address": "353 McCarthy Road, Stratford, ON",
+      "category": "Sports",
+      "price": "$4.25",
+      "description": "Public skating at the Rotary Complex, Rink A, Tuesdays and Thursdays 10:00–10:50 AM.",
+      "url": "https://ontarioeventsbuzz.ca/e/public-skating-8720/",
+      "image": null,
+      "featured": false,
+      "page": "events/public-skating-20270121.html"
     },
     {
       "title": "Reading Buddies",
@@ -3798,6 +3783,21 @@
       "page": "events/wine-101-wine-grapes-and-styles-20270125.html"
     },
     {
+      "title": "Public Skating",
+      "date": "2027-01-26",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Rotary Complex (Rink A)",
+      "address": "353 McCarthy Road, Stratford, ON",
+      "category": "Sports",
+      "price": "$4.25",
+      "description": "Public skating at the Rotary Complex, Rink A, Tuesdays and Thursdays 10:00–10:50 AM.",
+      "url": "https://ontarioeventsbuzz.ca/e/public-skating-8720/",
+      "image": null,
+      "featured": false,
+      "page": "events/public-skating-20270126.html"
+    },
+    {
       "title": "Tech Tutor Drop-In",
       "date": "2027-01-26",
       "end_date": null,
@@ -3873,6 +3873,21 @@
       "page": "events/community-safety-session-slaaa-55-20270127.html"
     },
     {
+      "title": "Six-Week Book Club for Seniors",
+      "date": "2027-01-27",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "The Local Community Food Centre",
+      "address": "612 Erie Street, Stratford, ON N5A 2P1",
+      "category": "Community",
+      "price": "Free",
+      "description": "Free six-week short-story book club for seniors at The Local Community Food Centre, Wednesdays 10:00 AM–12:00 PM from January 20 to February 24, 2027, discussing stories about mental health, aging and seniors' lives. Registration for January 20 covers all six sessions.",
+      "url": "https://www.eventbrite.ca/e/six-week-book-club-for-seniors-tickets-2007016877508",
+      "image": null,
+      "featured": false,
+      "page": "events/six-week-book-club-for-seniors-20270127.html"
+    },
+    {
       "title": "Kid's Kitchen Connection Senior (ages 11 - 13)",
       "date": "2027-01-27",
       "end_date": null,
@@ -3946,6 +3961,21 @@
       "image": null,
       "featured": false,
       "page": "events/bia-coffee-club-20270128.html"
+    },
+    {
+      "title": "Public Skating",
+      "date": "2027-01-28",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Rotary Complex (Rink A)",
+      "address": "353 McCarthy Road, Stratford, ON",
+      "category": "Sports",
+      "price": "$4.25",
+      "description": "Public skating at the Rotary Complex, Rink A, Tuesdays and Thursdays 10:00–10:50 AM.",
+      "url": "https://ontarioeventsbuzz.ca/e/public-skating-8720/",
+      "image": null,
+      "featured": false,
+      "page": "events/public-skating-20270128.html"
     },
     {
       "title": "Reading Buddies",
@@ -4143,6 +4173,21 @@
       "page": "events/free-garden-talk-culinary-gardening-at-langdon-hall-20270201.html"
     },
     {
+      "title": "Public Skating",
+      "date": "2027-02-02",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Rotary Complex (Rink A)",
+      "address": "353 McCarthy Road, Stratford, ON",
+      "category": "Sports",
+      "price": "$4.25",
+      "description": "Public skating at the Rotary Complex, Rink A, Tuesdays and Thursdays 10:00–10:50 AM.",
+      "url": "https://ontarioeventsbuzz.ca/e/public-skating-8720/",
+      "image": null,
+      "featured": false,
+      "page": "events/public-skating-20270202.html"
+    },
+    {
       "title": "Adult Evening Open Lab 18+",
       "date": "2027-02-02",
       "end_date": null,
@@ -4186,6 +4231,21 @@
       "image": null,
       "featured": false,
       "page": "events/pa-day-camp-creative-explorers-20270203.html"
+    },
+    {
+      "title": "Six-Week Book Club for Seniors",
+      "date": "2027-02-03",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "The Local Community Food Centre",
+      "address": "612 Erie Street, Stratford, ON N5A 2P1",
+      "category": "Community",
+      "price": "Free",
+      "description": "Free six-week short-story book club for seniors at The Local Community Food Centre, Wednesdays 10:00 AM–12:00 PM from January 20 to February 24, 2027, discussing stories about mental health, aging and seniors' lives. Registration for January 20 covers all six sessions.",
+      "url": "https://www.eventbrite.ca/e/six-week-book-club-for-seniors-tickets-2007016877508",
+      "image": null,
+      "featured": false,
+      "page": "events/six-week-book-club-for-seniors-20270203.html"
     },
     {
       "title": "Free Skating",
@@ -4263,6 +4323,21 @@
       "page": "events/working-with-an-editor-20270203.html"
     },
     {
+      "title": "Public Skating",
+      "date": "2027-02-04",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Rotary Complex (Rink A)",
+      "address": "353 McCarthy Road, Stratford, ON",
+      "category": "Sports",
+      "price": "$4.25",
+      "description": "Public skating at the Rotary Complex, Rink A, Tuesdays and Thursdays 10:00–10:50 AM.",
+      "url": "https://ontarioeventsbuzz.ca/e/public-skating-8720/",
+      "image": null,
+      "featured": false,
+      "page": "events/public-skating-20270204.html"
+    },
+    {
       "title": "Reading Buddies",
       "date": "2027-02-04",
       "end_date": null,
@@ -4276,6 +4351,21 @@
       "image": null,
       "featured": false,
       "page": "events/reading-buddies-20270204.html"
+    },
+    {
+      "title": "Galentines Glitter and Glam — A Women's Dance Night",
+      "date": "2027-02-05",
+      "end_date": null,
+      "start_time": "18:00",
+      "venue": "Stratford Army Navy",
+      "address": "151 Lorne Avenue East, Stratford, ON",
+      "category": "Community",
+      "price": "$30 advance / $35 door",
+      "description": "A women's dance night, 6:00–10:00 PM at Stratford Army Navy.",
+      "url": "https://www.facebook.com/events/1147404455011604/",
+      "image": null,
+      "featured": false,
+      "page": "events/galentines-glitter-and-glam-a-women-s-dance-night-20270205.html"
     },
     {
       "title": "Galentine's Glitter & Glam Dance",
@@ -4383,6 +4473,21 @@
       "page": "events/alex-bird-the-jazz-mavericks-the-bunker-jazz-nights-20270207.html"
     },
     {
+      "title": "Public Skating",
+      "date": "2027-02-09",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Rotary Complex (Rink A)",
+      "address": "353 McCarthy Road, Stratford, ON",
+      "category": "Sports",
+      "price": "$4.25",
+      "description": "Public skating at the Rotary Complex, Rink A, Tuesdays and Thursdays 10:00–10:50 AM.",
+      "url": "https://ontarioeventsbuzz.ca/e/public-skating-8720/",
+      "image": null,
+      "featured": false,
+      "page": "events/public-skating-20270209.html"
+    },
+    {
       "title": "Seed Starting",
       "date": "2027-02-09",
       "end_date": null,
@@ -4413,6 +4518,21 @@
       "page": "events/adult-evening-open-lab-18-20270209.html"
     },
     {
+      "title": "Six-Week Book Club for Seniors",
+      "date": "2027-02-10",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "The Local Community Food Centre",
+      "address": "612 Erie Street, Stratford, ON N5A 2P1",
+      "category": "Community",
+      "price": "Free",
+      "description": "Free six-week short-story book club for seniors at The Local Community Food Centre, Wednesdays 10:00 AM–12:00 PM from January 20 to February 24, 2027, discussing stories about mental health, aging and seniors' lives. Registration for January 20 covers all six sessions.",
+      "url": "https://www.eventbrite.ca/e/six-week-book-club-for-seniors-tickets-2007016877508",
+      "image": null,
+      "featured": false,
+      "page": "events/six-week-book-club-for-seniors-20270210.html"
+    },
+    {
       "title": "Kid's Kitchen Connection Senior (ages 11 - 13)",
       "date": "2027-02-10",
       "end_date": null,
@@ -4441,6 +4561,21 @@
       "image": null,
       "featured": false,
       "page": "events/opting-out-of-ai-20270210.html"
+    },
+    {
+      "title": "Public Skating",
+      "date": "2027-02-11",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Rotary Complex (Rink A)",
+      "address": "353 McCarthy Road, Stratford, ON",
+      "category": "Sports",
+      "price": "$4.25",
+      "description": "Public skating at the Rotary Complex, Rink A, Tuesdays and Thursdays 10:00–10:50 AM.",
+      "url": "https://ontarioeventsbuzz.ca/e/public-skating-8720/",
+      "image": null,
+      "featured": false,
+      "page": "events/public-skating-20270211.html"
     },
     {
       "title": "Embroidery 101",
@@ -4698,6 +4833,21 @@
       "page": "events/stratford-warriors-vs-st-marys-lincolns-20270215.html"
     },
     {
+      "title": "Public Skating",
+      "date": "2027-02-16",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Rotary Complex (Rink A)",
+      "address": "353 McCarthy Road, Stratford, ON",
+      "category": "Sports",
+      "price": "$4.25",
+      "description": "Public skating at the Rotary Complex, Rink A, Tuesdays and Thursdays 10:00–10:50 AM.",
+      "url": "https://ontarioeventsbuzz.ca/e/public-skating-8720/",
+      "image": null,
+      "featured": false,
+      "page": "events/public-skating-20270216.html"
+    },
+    {
       "title": "Teas & Titles",
       "date": "2027-02-16",
       "end_date": null,
@@ -4743,6 +4893,21 @@
       "page": "events/montana-s-stratford-trivia-night-20270216.html"
     },
     {
+      "title": "Six-Week Book Club for Seniors",
+      "date": "2027-02-17",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "The Local Community Food Centre",
+      "address": "612 Erie Street, Stratford, ON N5A 2P1",
+      "category": "Community",
+      "price": "Free",
+      "description": "Free six-week short-story book club for seniors at The Local Community Food Centre, Wednesdays 10:00 AM–12:00 PM from January 20 to February 24, 2027, discussing stories about mental health, aging and seniors' lives. Registration for January 20 covers all six sessions.",
+      "url": "https://www.eventbrite.ca/e/six-week-book-club-for-seniors-tickets-2007016877508",
+      "image": null,
+      "featured": false,
+      "page": "events/six-week-book-club-for-seniors-20270217.html"
+    },
+    {
       "title": "Kid's Kitchen Connection Senior (ages 11 - 13)",
       "date": "2027-02-17",
       "end_date": null,
@@ -4786,6 +4951,21 @@
       "image": null,
       "featured": false,
       "page": "events/slow-stitch-journal-workshop-20270217.html"
+    },
+    {
+      "title": "Public Skating",
+      "date": "2027-02-18",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Rotary Complex (Rink A)",
+      "address": "353 McCarthy Road, Stratford, ON",
+      "category": "Sports",
+      "price": "$4.25",
+      "description": "Public skating at the Rotary Complex, Rink A, Tuesdays and Thursdays 10:00–10:50 AM.",
+      "url": "https://ontarioeventsbuzz.ca/e/public-skating-8720/",
+      "image": null,
+      "featured": false,
+      "page": "events/public-skating-20270218.html"
     },
     {
       "title": "Music of the Movies",
@@ -4878,6 +5058,21 @@
       "page": "events/free-skating-20270221.html"
     },
     {
+      "title": "Public Skating",
+      "date": "2027-02-23",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Rotary Complex (Rink A)",
+      "address": "353 McCarthy Road, Stratford, ON",
+      "category": "Sports",
+      "price": "$4.25",
+      "description": "Public skating at the Rotary Complex, Rink A, Tuesdays and Thursdays 10:00–10:50 AM.",
+      "url": "https://ontarioeventsbuzz.ca/e/public-skating-8720/",
+      "image": null,
+      "featured": false,
+      "page": "events/public-skating-20270223.html"
+    },
+    {
       "title": "Dungeons & Dragons Night",
       "date": "2027-02-23",
       "end_date": null,
@@ -4908,6 +5103,21 @@
       "page": "events/3d-design-20270223.html"
     },
     {
+      "title": "Six-Week Book Club for Seniors",
+      "date": "2027-02-24",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "The Local Community Food Centre",
+      "address": "612 Erie Street, Stratford, ON N5A 2P1",
+      "category": "Community",
+      "price": "Free",
+      "description": "Free six-week short-story book club for seniors at The Local Community Food Centre, Wednesdays 10:00 AM–12:00 PM from January 20 to February 24, 2027, discussing stories about mental health, aging and seniors' lives. Registration for January 20 covers all six sessions.",
+      "url": "https://www.eventbrite.ca/e/six-week-book-club-for-seniors-tickets-2007016877508",
+      "image": null,
+      "featured": false,
+      "page": "events/six-week-book-club-for-seniors-20270224.html"
+    },
+    {
       "title": "Battle of the Sommeliers 3.0",
       "date": "2027-02-25",
       "end_date": null,
@@ -4921,6 +5131,21 @@
       "image": null,
       "featured": false,
       "page": "events/battle-of-the-sommeliers-3-0-20270225.html"
+    },
+    {
+      "title": "Public Skating",
+      "date": "2027-02-25",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Rotary Complex (Rink A)",
+      "address": "353 McCarthy Road, Stratford, ON",
+      "category": "Sports",
+      "price": "$4.25",
+      "description": "Public skating at the Rotary Complex, Rink A, Tuesdays and Thursdays 10:00–10:50 AM.",
+      "url": "https://ontarioeventsbuzz.ca/e/public-skating-8720/",
+      "image": null,
+      "featured": false,
+      "page": "events/public-skating-20270225.html"
     },
     {
       "title": "Wine Dinner Series with Sommelier Rob Miller",
@@ -5118,6 +5343,21 @@
       "page": "events/free-garden-talk-iris-division-and-care-20270301.html"
     },
     {
+      "title": "Public Skating",
+      "date": "2027-03-02",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Rotary Complex (Rink A)",
+      "address": "353 McCarthy Road, Stratford, ON",
+      "category": "Sports",
+      "price": "$4.25",
+      "description": "Public skating at the Rotary Complex, Rink A, Tuesdays and Thursdays 10:00–10:50 AM.",
+      "url": "https://ontarioeventsbuzz.ca/e/public-skating-8720/",
+      "image": null,
+      "featured": false,
+      "page": "events/public-skating-20270302.html"
+    },
+    {
       "title": "Stratford Gilly's Trivia Night",
       "date": "2027-03-02",
       "end_date": null,
@@ -5161,6 +5401,21 @@
       "image": null,
       "featured": false,
       "page": "events/bibliomake-20270303.html"
+    },
+    {
+      "title": "Public Skating",
+      "date": "2027-03-04",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Rotary Complex (Rink A)",
+      "address": "353 McCarthy Road, Stratford, ON",
+      "category": "Sports",
+      "price": "$4.25",
+      "description": "Public skating at the Rotary Complex, Rink A, Tuesdays and Thursdays 10:00–10:50 AM.",
+      "url": "https://ontarioeventsbuzz.ca/e/public-skating-8720/",
+      "image": null,
+      "featured": false,
+      "page": "events/public-skating-20270304.html"
     },
     {
       "title": "Legacy of Rose McQueen",
@@ -5221,6 +5476,36 @@
       "image": null,
       "featured": false,
       "page": "events/the-mike-t-kerr-trio-the-bunker-jazz-nights-20270307.html"
+    },
+    {
+      "title": "Public Skating",
+      "date": "2027-03-09",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Rotary Complex (Rink A)",
+      "address": "353 McCarthy Road, Stratford, ON",
+      "category": "Sports",
+      "price": "$4.25",
+      "description": "Public skating at the Rotary Complex, Rink A, Tuesdays and Thursdays 10:00–10:50 AM.",
+      "url": "https://ontarioeventsbuzz.ca/e/public-skating-8720/",
+      "image": null,
+      "featured": false,
+      "page": "events/public-skating-20270309.html"
+    },
+    {
+      "title": "Public Skating",
+      "date": "2027-03-11",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Rotary Complex (Rink A)",
+      "address": "353 McCarthy Road, Stratford, ON",
+      "category": "Sports",
+      "price": "$4.25",
+      "description": "Public skating at the Rotary Complex, Rink A, Tuesdays and Thursdays 10:00–10:50 AM.",
+      "url": "https://ontarioeventsbuzz.ca/e/public-skating-8720/",
+      "image": null,
+      "featured": false,
+      "page": "events/public-skating-20270311.html"
     },
     {
       "title": "Musical Appreciation with Ann Reynolds",
@@ -5388,6 +5673,21 @@
       "page": "events/march-break-day-camp-march-madness-20270316.html"
     },
     {
+      "title": "Public Skating",
+      "date": "2027-03-16",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Rotary Complex (Rink A)",
+      "address": "353 McCarthy Road, Stratford, ON",
+      "category": "Sports",
+      "price": "$4.25",
+      "description": "Public skating at the Rotary Complex, Rink A, Tuesdays and Thursdays 10:00–10:50 AM.",
+      "url": "https://ontarioeventsbuzz.ca/e/public-skating-8720/",
+      "image": null,
+      "featured": false,
+      "page": "events/public-skating-20270316.html"
+    },
+    {
       "title": "Free Skating",
       "date": "2027-03-16",
       "end_date": null,
@@ -5478,6 +5778,21 @@
       "page": "events/march-break-day-camp-space-adventure-20270318.html"
     },
     {
+      "title": "Public Skating",
+      "date": "2027-03-18",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Rotary Complex (Rink A)",
+      "address": "353 McCarthy Road, Stratford, ON",
+      "category": "Sports",
+      "price": "$4.25",
+      "description": "Public skating at the Rotary Complex, Rink A, Tuesdays and Thursdays 10:00–10:50 AM.",
+      "url": "https://ontarioeventsbuzz.ca/e/public-skating-8720/",
+      "image": null,
+      "featured": false,
+      "page": "events/public-skating-20270318.html"
+    },
+    {
       "title": "Free Skating",
       "date": "2027-03-18",
       "end_date": null,
@@ -5536,6 +5851,21 @@
       "image": null,
       "featured": false,
       "page": "events/musical-appreciation-with-ann-reynolds-20270319.html"
+    },
+    {
+      "title": "Eve of Equinox — A Witchy Night Market",
+      "date": "2027-03-19",
+      "end_date": null,
+      "start_time": "17:00",
+      "venue": "Stratford Army Navy",
+      "address": "151 Lorne Avenue East, Stratford, ON",
+      "category": "Market",
+      "price": "$5 / $10 / $45 / $75",
+      "description": "A witchy night market, 5:00–9:00 PM at Stratford Army Navy.",
+      "url": "https://www.facebook.com/events/2212962092766990/",
+      "image": null,
+      "featured": false,
+      "page": "events/eve-of-equinox-a-witchy-night-market-20270319.html"
     },
     {
       "title": "Hotlead 2027 — The Age of Charlemagne",
@@ -5613,6 +5943,21 @@
       "page": "events/the-patrick-smith-quartet-the-bunker-jazz-nights-20270321.html"
     },
     {
+      "title": "Public Skating",
+      "date": "2027-03-23",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Rotary Complex (Rink A)",
+      "address": "353 McCarthy Road, Stratford, ON",
+      "category": "Sports",
+      "price": "$4.25",
+      "description": "Public skating at the Rotary Complex, Rink A, Tuesdays and Thursdays 10:00–10:50 AM.",
+      "url": "https://ontarioeventsbuzz.ca/e/public-skating-8720/",
+      "image": null,
+      "featured": false,
+      "page": "events/public-skating-20270323.html"
+    },
+    {
       "title": "Dungeons & Dragons Night",
       "date": "2027-03-23",
       "end_date": null,
@@ -5656,6 +6001,21 @@
       "image": null,
       "featured": false,
       "page": "events/bibliomake-20270324.html"
+    },
+    {
+      "title": "Public Skating",
+      "date": "2027-03-25",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Rotary Complex (Rink A)",
+      "address": "353 McCarthy Road, Stratford, ON",
+      "category": "Sports",
+      "price": "$4.25",
+      "description": "Public skating at the Rotary Complex, Rink A, Tuesdays and Thursdays 10:00–10:50 AM.",
+      "url": "https://ontarioeventsbuzz.ca/e/public-skating-8720/",
+      "image": null,
+      "featured": false,
+      "page": "events/public-skating-20270325.html"
     },
     {
       "title": "Blyth Festival Sneak Peek",
@@ -5716,6 +6076,21 @@
       "image": null,
       "featured": false,
       "page": "events/stratford-festival-2027-sneak-peek-a-legendary-season-20270331.html"
+    },
+    {
+      "title": "Wine Dinner Series | Joel Robuchon",
+      "date": "2027-04-01",
+      "end_date": null,
+      "start_time": "17:00",
+      "venue": "Café Bouffon",
+      "address": "70 Ontario St, Upper level, Stratford, ON",
+      "category": "Food",
+      "price": null,
+      "description": "Café Bouffon's Wine Dinner Series honours Joël Robuchon, 5:00–10:00 PM.",
+      "url": "https://www.facebook.com/events/962828746604759/",
+      "image": null,
+      "featured": false,
+      "page": "events/wine-dinner-series-joel-robuchon-20270401.html"
     },
     {
       "title": "Musical Appreciation with Ann Reynolds",
@@ -5941,6 +6316,36 @@
       "image": null,
       "featured": false,
       "page": "events/pints-pages-20270420.html"
+    },
+    {
+      "title": "Wine Dinner Series | Surprise Guest Chef",
+      "date": "2027-04-22",
+      "end_date": null,
+      "start_time": "17:00",
+      "venue": "Café Bouffon",
+      "address": "70 Ontario St, Upper level, Stratford, ON",
+      "category": "Food",
+      "price": null,
+      "description": "Café Bouffon's Wine Dinner Series with a surprise guest chef, 5:00–10:00 PM.",
+      "url": "https://www.facebook.com/events/2105856043384565/",
+      "image": null,
+      "featured": false,
+      "page": "events/wine-dinner-series-surprise-guest-chef-20270422.html"
+    },
+    {
+      "title": "PA Day Camp: Around the World",
+      "date": "2027-04-23",
+      "end_date": null,
+      "start_time": "08:00",
+      "venue": "City of Stratford",
+      "address": null,
+      "category": "Family",
+      "price": "$38/day",
+      "description": "City of Stratford PA Day camp, Around the World theme, 8:00 AM–5:00 PM.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/pa-day-camp-around-the-world-20270423.html"
     },
     {
       "title": "BattleBots",
@@ -6256,6 +6661,21 @@
       "image": null,
       "featured": false,
       "page": "events/wolf-hall-20270604.html"
+    },
+    {
+      "title": "PA Day Camp: Sports & Games",
+      "date": "2027-06-04",
+      "end_date": null,
+      "start_time": "08:00",
+      "venue": "City of Stratford",
+      "address": null,
+      "category": "Family",
+      "price": "$38/day",
+      "description": "City of Stratford PA Day camp, Sports & Games theme, 8:00 AM–5:00 PM.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/pa-day-camp-sports-games-20270604.html"
     },
     {
       "title": "George Takei: Courage, Creativity and a Life in the Spotlight",
@@ -7332,7 +7752,7 @@
       "category": "Community",
       "price": null,
       "description": "A Peer into the Playbill panel on the secret lives of shrewish wives.",
-      "url": "",
+      "url": "https://www.stratfordfestival.ca/WhatsOn/PlaysAndEvents/TheForum/Shrewish-Wives",
       "image": null,
       "featured": false,
       "page": "events/secret-lives-of-shrewish-wives-20270916.html"
@@ -7624,6 +8044,156 @@
     }
   ],
   "past": [
+    {
+      "title": "Poetry Stratford Live!",
+      "date": "2026-12-17",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Free",
+      "description": "Poetry Stratford Live!, hosted by David Stones. No cover.",
+      "url": "https://www.bunkerstratford.com/event-details/poetry-stratford-live-19",
+      "image": null,
+      "featured": false,
+      "page": "events/poetry-stratford-live-20261217.html"
+    },
+    {
+      "title": "Black Swan Running Co. Thursday Run",
+      "date": "2026-12-17",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "Black Swan Brewing Company",
+      "address": "144 Downie Street, Stratford, ON",
+      "category": "Sports",
+      "price": "Free",
+      "description": "The Black Swan Running Co. Thursday evening run group, meeting at Black Swan Brewing Company.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/black-swan-running-co-thursday-run-20261217.html"
+    },
+    {
+      "title": "SJ + Lauren: A Holiday Cabaret",
+      "date": "2026-12-17",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "The Leonor",
+      "address": null,
+      "category": "Music",
+      "price": null,
+      "description": "A holiday cabaret with SJ and Lauren at The Leonor.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/sj-lauren-a-holiday-cabaret-20261217.html"
+    },
+    {
+      "title": "Trivia Night at Brch & Wyn",
+      "date": "2026-12-17",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "Brch & Wyn",
+      "address": "245 Downie Street, Stratford, ON, Canada",
+      "category": "Community",
+      "price": "Free",
+      "description": "Thursday trivia night at Brch & Wyn, with pre-drinks and flatbreads before gameplay.",
+      "url": "https://visitstratford.ca/events/trivia-night-6/?occurrence=2026-12-17",
+      "image": null,
+      "featured": false,
+      "page": "events/trivia-night-at-brch-wyn-20261217.html"
+    },
+    {
+      "title": "Open Mic Night at Jobsite",
+      "date": "2026-12-17",
+      "end_date": null,
+      "start_time": "17:45",
+      "venue": "Jobsite Brewing Company",
+      "address": "45 Cambria Street, Stratford, ON",
+      "category": "Music",
+      "price": "Free",
+      "description": "The Jobsite Brewing Co. open mic night, running from 5:45 to 8 p.m.",
+      "url": "https://www.jobsitebrewing.ca/open-mic",
+      "image": null,
+      "featured": false,
+      "page": "events/open-mic-night-at-jobsite-20261217.html"
+    },
+    {
+      "title": "MakerSpace Open Lab",
+      "date": "2026-12-17",
+      "end_date": null,
+      "start_time": "17:30",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Workshop",
+      "price": "Free",
+      "description": "Free open lab time in the library's MakerSpace.",
+      "url": "https://splibrary.ca/makerspace-openlab",
+      "image": null,
+      "featured": false,
+      "page": "events/makerspace-open-lab-20261217.html"
+    },
+    {
+      "title": "Plus Model Casting Call",
+      "date": "2026-12-17",
+      "end_date": null,
+      "start_time": "17:00",
+      "venue": "1067 Ontario Street",
+      "address": "1067 Ontario Street, Space F-1, Stratford, ON",
+      "category": "Community",
+      "price": null,
+      "description": "Plus-size model casting call for local fashion styles, 5:00–8:00 PM; no experience needed, social-media waiver required.",
+      "url": "https://www.facebook.com/events/1038510771883620/",
+      "image": null,
+      "featured": false,
+      "page": "events/plus-model-casting-call-20261217.html"
+    },
+    {
+      "title": "Thursday Night Writing Club",
+      "date": "2026-12-17",
+      "end_date": null,
+      "start_time": "17:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": "Free",
+      "description": "A free weekly writing club at the Stratford Public Library.",
+      "url": "https://splibrary.ca/writers-club",
+      "image": null,
+      "featured": false,
+      "page": "events/thursday-night-writing-club-20261217.html"
+    },
+    {
+      "title": "Justin Bieber: Steps to Stardom- VIP Exhibit Tour",
+      "date": "2026-12-17",
+      "end_date": null,
+      "start_time": "13:00",
+      "venue": "Stratford Perth Museum",
+      "address": "4275 Huron Road, Stratford, ON N5A 6S6",
+      "category": "Community",
+      "price": "$36",
+      "description": "A VIP guided tour of the Justin Bieber: Steps to Stardom exhibit at the Stratford Perth Museum.",
+      "url": "https://www.stratfordperthmuseum.ca/steps-to-stardom-exhibit/",
+      "image": null,
+      "featured": false,
+      "page": "events/justin-bieber-steps-to-stardom-vip-exhibit-tour-20261217.html"
+    },
+    {
+      "title": "Chess Club",
+      "date": "2026-12-17",
+      "end_date": null,
+      "start_time": null,
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": "Free",
+      "description": "Friendly chess with refreshments, all levels. Grades 6–12, no registration.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/chess-club-20261217.html"
+    },
     {
       "title": "Open Mic Night",
       "date": "2026-12-16",
