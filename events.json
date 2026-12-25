@@ -1,6 +1,6 @@
 {
-  "today": "2026-12-24",
-  "generated": "2026-12-24",
+  "today": "2026-12-25",
+  "generated": "2026-12-25",
   "upcoming": [
     {
       "title": "COMMON COLLECTIVE: if you lived here, you'd be home by now",
@@ -93,66 +93,6 @@
       "page": "events/lights-on-stratford-20261218.html"
     },
     {
-      "title": "Free Skating",
-      "date": "2026-12-24",
-      "end_date": null,
-      "start_time": "09:00",
-      "venue": "Rotary Complex",
-      "address": "353 McCarthy Road, Stratford, ON",
-      "category": "Sports",
-      "price": "Free",
-      "description": "Free public skating at the Rotary Complex (Rink A).",
-      "url": "https://www.stratford.ca/play-here/facility-rentals/arenas/public-skating/",
-      "image": null,
-      "featured": false,
-      "page": "events/free-skating-20261224.html"
-    },
-    {
-      "title": "Public Skating",
-      "date": "2026-12-24",
-      "end_date": null,
-      "start_time": "10:00",
-      "venue": "Rotary Complex (Rink A)",
-      "address": "353 McCarthy Road, Stratford, ON",
-      "category": "Sports",
-      "price": "$4.25",
-      "description": "Public skating at the Rotary Complex, Rink A, Tuesdays and Thursdays 10:00–10:50 AM.",
-      "url": "https://ontarioeventsbuzz.ca/e/public-skating-8720/",
-      "image": null,
-      "featured": false,
-      "page": "events/public-skating-20261224.html"
-    },
-    {
-      "title": "Christmas Eve at Knox Stratford",
-      "date": "2026-12-24",
-      "end_date": null,
-      "start_time": "19:00",
-      "venue": "Knox Presbyterian Church",
-      "address": "142 Ontario Street, Stratford, ON",
-      "category": "Community",
-      "price": null,
-      "description": "Christmas Eve service at Knox Stratford, led by Pastor Heather Robinson, with festive music from Choral Director and Organist Suzanne Strahan.",
-      "url": "https://www.facebook.com/events/3304899723043416/",
-      "image": null,
-      "featured": false,
-      "page": "events/christmas-eve-at-knox-stratford-20261224.html"
-    },
-    {
-      "title": "Black Swan Running Co. Thursday Run",
-      "date": "2026-12-24",
-      "end_date": null,
-      "start_time": "19:00",
-      "venue": "Black Swan Brewing Company",
-      "address": "144 Downie Street, Stratford, ON",
-      "category": "Sports",
-      "price": "Free",
-      "description": "The Black Swan Running Co. Thursday evening run group, meeting at Black Swan Brewing Company.",
-      "url": "",
-      "image": null,
-      "featured": false,
-      "page": "events/black-swan-running-co-thursday-run-20261224.html"
-    },
-    {
       "title": "FRIDAY NIGHT PIZZA - $9 PIZZA $9 PINTS",
       "date": "2026-12-25",
       "end_date": null,
@@ -226,6 +166,21 @@
       "image": null,
       "featured": false,
       "page": "events/boxing-day-fun-day-20261226.html"
+    },
+    {
+      "title": "Brunch at Café Bouffon",
+      "date": "2026-12-26",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Café Bouffon",
+      "address": "70 Ontario St, Upper level, Stratford, ON",
+      "category": "Food",
+      "price": null,
+      "description": "Weekend brunch at Café Bouffon, Saturday and Sunday 10 AM-3 PM: Eggs Benedict, French onion soup, fresh-squeezed orange juice, mimosas and classic French pastries. Reservations recommended.",
+      "url": "https://www.facebook.com/events/1422812926203410/",
+      "image": null,
+      "featured": false,
+      "page": "events/brunch-at-caf-bouffon-20261226.html"
     },
     {
       "title": "Anandit Presents: Holiday Party 2026: Bollywood through the ages",
@@ -466,6 +421,21 @@
       "image": null,
       "featured": false,
       "page": "events/avon-trail-tuesday-morning-ramble-20261229.html"
+    },
+    {
+      "title": "Holiday Game On",
+      "date": "2026-12-29",
+      "end_date": null,
+      "start_time": "13:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Family",
+      "price": "Free",
+      "description": "An afternoon of board games, card games and BINGO at the Stratford Public Library, 1:00-3:00 PM. Geared to JK/SK through grade 4, but all welcome; drop in.",
+      "url": "https://splibrary.ca/holiday-game-on",
+      "image": null,
+      "featured": false,
+      "page": "events/holiday-game-on-20261229.html"
     },
     {
       "title": "Game On",
@@ -1608,6 +1578,21 @@
       "page": "events/chess-knight-at-spl-20270111.html"
     },
     {
+      "title": "ACOTAR Book #7 Midnight Release Party",
+      "date": "2027-01-11",
+      "end_date": null,
+      "start_time": "22:00",
+      "venue": "Matilda Gallery & Art Bar",
+      "address": "85 Downie Street, Stratford, ON",
+      "category": "Community",
+      "price": "$68",
+      "description": "Midnight release party for ACOTAR Book #7, A Court of Forgotten Melody by Sarah J. Maas, Monday January 11, 10 PM to 12:30 AM at Matilda Gallery & Art Bar, with themed trivia, contests and drinks. Ticket includes a hardcover copy of the book at midnight and a special cocktail.",
+      "url": "https://www.stratfordartsandlectures.com/product-page/acotar-book-7-midnight-release-party-a-court-of-forgotten-melody",
+      "image": null,
+      "featured": false,
+      "page": "events/acotar-book-7-midnight-release-party-20270111.html"
+    },
+    {
       "title": "Public Skating",
       "date": "2027-01-12",
       "end_date": null,
@@ -2266,6 +2251,21 @@
       "image": null,
       "featured": false,
       "page": "events/tech-tutor-drop-in-20270120.html"
+    },
+    {
+      "title": "Stratford-Frozen Theme Dot-Painting Workshop",
+      "date": "2027-01-20",
+      "end_date": null,
+      "start_time": "18:00",
+      "venue": "Jobsite Brewing Company",
+      "address": "45 Cambria St, Stratford, ON N5A 1G8",
+      "category": "Workshop",
+      "price": "From $40",
+      "description": "Dotable Mandalas Frozen-themed dot-painting workshop at Jobsite Brewing, 6:00-8:00 PM: paint a 4-inch rock, 4-inch candle holder or 20 oz mug in icy winter colours, step by step, no experience needed. Supplies included.",
+      "url": "https://stayhappening.com/e/stratford-frozen-theme-dot-painting-workshop-for-rock-candle-holder-or-a-mug-E2IT03PAAE4",
+      "image": null,
+      "featured": false,
+      "page": "events/stratford-frozen-theme-dot-painting-workshop-20270120.html"
     },
     {
       "title": "Dotable Mandalas",
@@ -5493,6 +5493,21 @@
       "page": "events/the-merchant-of-venice-20270508.html"
     },
     {
+      "title": "Stratford International Literary Festival",
+      "date": "2027-05-14",
+      "end_date": "2027-05-16",
+      "start_time": null,
+      "venue": "The Bruce Hotel",
+      "address": "89 Parkview Drive, Stratford, ON",
+      "category": "Festival",
+      "price": null,
+      "description": "The inaugural Stratford International Literary Festival, May 14-16, 2027, on the grounds of The Bruce Hotel with partner events across Stratford: author talks, discussions, live music and writing workshops, presented by Stratford Arts & Lectures with The Bruce Hotel. Confirmed author Shari Lapena; tickets on sale January 2027.",
+      "url": "https://www.stratfordartsandlectures.com/coming-soon-03",
+      "image": null,
+      "featured": false,
+      "page": "events/stratford-international-literary-festival-20270514.html"
+    },
+    {
       "title": "Abbamania in Stratford",
       "date": "2027-05-14",
       "end_date": null,
@@ -7024,6 +7039,66 @@
     }
   ],
   "past": [
+    {
+      "title": "Christmas Eve at Knox Stratford",
+      "date": "2026-12-24",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "Knox Presbyterian Church",
+      "address": "142 Ontario Street, Stratford, ON",
+      "category": "Community",
+      "price": null,
+      "description": "Christmas Eve service at Knox Stratford, led by Pastor Heather Robinson, with festive music from Choral Director and Organist Suzanne Strahan.",
+      "url": "https://www.facebook.com/events/3304899723043416/",
+      "image": null,
+      "featured": false,
+      "page": "events/christmas-eve-at-knox-stratford-20261224.html"
+    },
+    {
+      "title": "Black Swan Running Co. Thursday Run",
+      "date": "2026-12-24",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "Black Swan Brewing Company",
+      "address": "144 Downie Street, Stratford, ON",
+      "category": "Sports",
+      "price": "Free",
+      "description": "The Black Swan Running Co. Thursday evening run group, meeting at Black Swan Brewing Company.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/black-swan-running-co-thursday-run-20261224.html"
+    },
+    {
+      "title": "Public Skating",
+      "date": "2026-12-24",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "Rotary Complex (Rink A)",
+      "address": "353 McCarthy Road, Stratford, ON",
+      "category": "Sports",
+      "price": "$4.25",
+      "description": "Public skating at the Rotary Complex, Rink A, Tuesdays and Thursdays 10:00–10:50 AM.",
+      "url": "https://ontarioeventsbuzz.ca/e/public-skating-8720/",
+      "image": null,
+      "featured": false,
+      "page": "events/public-skating-20261224.html"
+    },
+    {
+      "title": "Free Skating",
+      "date": "2026-12-24",
+      "end_date": null,
+      "start_time": "09:00",
+      "venue": "Rotary Complex",
+      "address": "353 McCarthy Road, Stratford, ON",
+      "category": "Sports",
+      "price": "Free",
+      "description": "Free public skating at the Rotary Complex (Rink A).",
+      "url": "https://www.stratford.ca/play-here/facility-rentals/arenas/public-skating/",
+      "image": null,
+      "featured": false,
+      "page": "events/free-skating-20261224.html"
+    },
     {
       "title": "Open Mic Night",
       "date": "2026-12-23",
