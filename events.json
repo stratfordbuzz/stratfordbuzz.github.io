@@ -1,6 +1,6 @@
 {
-  "today": "2026-12-25",
-  "generated": "2026-12-25",
+  "today": "2026-12-26",
+  "generated": "2026-12-26",
   "upcoming": [
     {
       "title": "COMMON COLLECTIVE: if you lived here, you'd be home by now",
@@ -91,51 +91,6 @@
       "image": null,
       "featured": false,
       "page": "events/lights-on-stratford-20261218.html"
-    },
-    {
-      "title": "FRIDAY NIGHT PIZZA - $9 PIZZA $9 PINTS",
-      "date": "2026-12-25",
-      "end_date": null,
-      "start_time": "11:30",
-      "venue": "70 Ontario Street",
-      "address": "70 Ontario St, Stratford, ON N5A 3H2",
-      "category": "Food",
-      "price": "$9 pizza; $9 pints",
-      "description": "Friday night pizza special at Pazzo Pizzeria, 70 Ontario Street: $9 Margherita pizza and $9 pints, 11:30 AM-10 PM.",
-      "url": "https://www.facebook.com/events/1705232510949911/",
-      "image": null,
-      "featured": false,
-      "page": "events/friday-night-pizza-9-pizza-9-pints-20261225.html"
-    },
-    {
-      "title": "Lights on Stratford: Silent Disco Nights",
-      "date": "2026-12-25",
-      "end_date": null,
-      "start_time": "20:00",
-      "venue": "Market Square",
-      "address": "Market Square, Stratford, ON",
-      "category": "Music",
-      "price": null,
-      "description": "A silent disco under the Lights On Stratford installations in Market Square.",
-      "url": "",
-      "image": null,
-      "featured": false,
-      "page": "events/lights-on-stratford-silent-disco-nights-20261225.html"
-    },
-    {
-      "title": "Karaoke at Chuck's Stratford",
-      "date": "2026-12-25",
-      "end_date": null,
-      "start_time": "21:00",
-      "venue": "Chuck's Roadhouse",
-      "address": "53 Downie St, Stratford, ON N5A 1W7",
-      "category": "Music",
-      "price": null,
-      "description": "Weekly Friday karaoke night at Chuck's Roadhouse, 9 PM to 1 AM, hosted by Gemstone Entertainment.",
-      "url": "https://www.facebook.com/events/2273646480125203/",
-      "image": null,
-      "featured": false,
-      "page": "events/karaoke-at-chuck-s-stratford-20261225.html"
     },
     {
       "title": "Stratford Farmers' Market",
@@ -882,7 +837,7 @@
       "category": "Music",
       "price": null,
       "description": "Friday karaoke at Chuck's Roadhouse in Stratford.",
-      "url": "",
+      "url": "https://www.facebook.com/events/2273646516791866/",
       "image": null,
       "featured": false,
       "page": "events/friday-karaoke-show-20270101.html"
@@ -1122,7 +1077,7 @@
       "category": "Community",
       "price": "$5 per person",
       "description": "Trivia night at Gilly's Pubhouse hosted by Noah Tall Trivia Co. — teams of 4–6, prizes for first place and for one team that doesn't finish first.",
-      "url": "https://stayhappening.com/e/stratford-gillys-trivia-night-E2IT062K5BT",
+      "url": "https://www.facebook.com/events/1317856347069258/",
       "image": null,
       "featured": false,
       "page": "events/stratford-gilly-s-trivia-night-20270105.html"
@@ -1218,6 +1173,21 @@
       "page": "events/public-skating-20270107.html"
     },
     {
+      "title": "Settlement Worker Drop-In Hours",
+      "date": "2027-01-07",
+      "end_date": null,
+      "start_time": "13:30",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": "Free",
+      "description": "YMCA of Three Rivers library settlement workers provide newcomer information (citizenship, housing, education, language assessment, community resources), in person or by phone. Weekly Thursdays 1:30-4:30 PM, drop in.",
+      "url": "https://splibrary.ca/supports",
+      "image": null,
+      "featured": false,
+      "page": "events/settlement-worker-drop-in-hours-20270107.html"
+    },
+    {
       "title": "Reading Buddies",
       "date": "2027-01-07",
       "end_date": null,
@@ -1306,6 +1276,21 @@
       "image": null,
       "featured": false,
       "page": "events/lights-on-wine-dinner-at-caf-bouffon-20270108.html"
+    },
+    {
+      "title": "Paint Your Partner",
+      "date": "2027-01-08",
+      "end_date": null,
+      "start_time": "18:00",
+      "venue": "The Imagined Canvas",
+      "address": "95 Frederick Street front, Stratford, ON N5A 2C5",
+      "category": "Workshop",
+      "price": "$81.73",
+      "description": "Pair up and paint your partner at a fun in-person night of laughs and creativity at The Imagined Canvas, 6:00-8:00 PM, with Cheryl @ The Imagined Canvas.",
+      "url": "https://www.eventbrite.ca/e/paint-your-partner-tickets-2007906604706",
+      "image": null,
+      "featured": false,
+      "page": "events/paint-your-partner-20270108.html"
     },
     {
       "title": "Museum Lantern Tours",
@@ -1443,6 +1428,21 @@
       "page": "events/makerspace-open-lab-20270109.html"
     },
     {
+      "title": "Driftwood Crafternoon",
+      "date": "2027-01-09",
+      "end_date": null,
+      "start_time": "14:00",
+      "venue": "The Imagined Canvas",
+      "address": "95 Frederick Street, Stratford, ON N5A 3V6",
+      "category": "Workshop",
+      "price": "$54.99",
+      "description": "Relaxed afternoon crafting with driftwood at The Imagined Canvas, 2:00-5:00 PM: choose a driftwood wreath, framed mirror, or planter box.",
+      "url": "https://www.eventbrite.ca/e/driftwood-crafternoon-tickets-2007905957771",
+      "image": null,
+      "featured": false,
+      "page": "events/driftwood-crafternoon-20270109.html"
+    },
+    {
       "title": "What Makes a House a Home · Wooden Model Workshop in Stratford (2 PM)",
       "date": "2027-01-09",
       "end_date": null,
@@ -1473,6 +1473,21 @@
       "page": "events/creatures-of-light-at-night-20270109.html"
     },
     {
+      "title": "Pet Portrait Paint Night",
+      "date": "2027-01-09",
+      "end_date": null,
+      "start_time": "18:00",
+      "venue": "The Imagined Canvas",
+      "address": "95 Frederick Street front, Stratford, ON N5A 2C5",
+      "category": "Workshop",
+      "price": "$54.99",
+      "description": "Paint a portrait of your pet at The Imagined Canvas, 6:00-9:00 PM; send the studio a photo beforehand to have the painting prepped.",
+      "url": "https://www.eventbrite.ca/e/pet-portrait-paint-night-tickets-2007906767192",
+      "image": null,
+      "featured": false,
+      "page": "events/pet-portrait-paint-night-20270109.html"
+    },
+    {
       "title": "Stratford Toys, Games, & Collectibles Show",
       "date": "2027-01-10",
       "end_date": null,
@@ -1488,6 +1503,21 @@
       "page": "events/stratford-toys-games-collectibles-show-20270110.html"
     },
     {
+      "title": "Nostalgic Landscapes",
+      "date": "2027-01-10",
+      "end_date": null,
+      "start_time": "13:00",
+      "venue": "The Imagined Canvas",
+      "address": "95 Frederick Street front, Stratford, ON N5A 2C5",
+      "category": "Workshop",
+      "price": "$50.00",
+      "description": "Guided step-by-step through one of Bob's inspirational landscape paintings at The Imagined Canvas, 1:00-3:00 PM, in Bob lingo and techniques.",
+      "url": "https://www.eventbrite.ca/e/nostalgic-landscapes-tickets-2007906104209",
+      "image": null,
+      "featured": false,
+      "page": "events/nostalgic-landscapes-20270110.html"
+    },
+    {
       "title": "Free Skating",
       "date": "2027-01-10",
       "end_date": null,
@@ -1501,6 +1531,21 @@
       "image": null,
       "featured": false,
       "page": "events/free-skating-20270110.html"
+    },
+    {
+      "title": "Paint Your House",
+      "date": "2027-01-10",
+      "end_date": null,
+      "start_time": "16:00",
+      "venue": "The Imagined Canvas",
+      "address": "95 Frederick Street front, Stratford, ON N5A 2C5",
+      "category": "Workshop",
+      "price": "$54.99",
+      "description": "Beginner step-by-step paint night at The Imagined Canvas, 4:00-7:00 PM: paint your home from a photo sent to the studio in advance, learning watercolour techniques.",
+      "url": "https://www.eventbrite.ca/e/paint-your-house-tickets-2007906501397",
+      "image": null,
+      "featured": false,
+      "page": "events/paint-your-house-20270110.html"
     },
     {
       "title": "MakerSpace Open Lab",
@@ -1801,6 +1846,21 @@
       "image": null,
       "featured": false,
       "page": "events/public-skating-20270114.html"
+    },
+    {
+      "title": "Settlement Worker Drop-In Hours",
+      "date": "2027-01-14",
+      "end_date": null,
+      "start_time": "13:30",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": "Free",
+      "description": "YMCA of Three Rivers library settlement workers provide newcomer information (citizenship, housing, education, language assessment, community resources), in person or by phone. Weekly Thursdays 1:30-4:30 PM, drop in.",
+      "url": "https://splibrary.ca/supports",
+      "image": null,
+      "featured": false,
+      "page": "events/settlement-worker-drop-in-hours-20270114.html"
     },
     {
       "title": "Reading Buddies",
@@ -2343,6 +2403,21 @@
       "page": "events/public-skating-20270121.html"
     },
     {
+      "title": "Settlement Worker Drop-In Hours",
+      "date": "2027-01-21",
+      "end_date": null,
+      "start_time": "13:30",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": "Free",
+      "description": "YMCA of Three Rivers library settlement workers provide newcomer information (citizenship, housing, education, language assessment, community resources), in person or by phone. Weekly Thursdays 1:30-4:30 PM, drop in.",
+      "url": "https://splibrary.ca/supports",
+      "image": null,
+      "featured": false,
+      "page": "events/settlement-worker-drop-in-hours-20270121.html"
+    },
+    {
       "title": "Reading Buddies",
       "date": "2027-01-21",
       "end_date": null,
@@ -2448,6 +2523,21 @@
       "page": "events/stratford-farmers-market-20270123.html"
     },
     {
+      "title": "Barn Quilt Workshop",
+      "date": "2027-01-23",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "The Imagined Canvas",
+      "address": "95 Frederick Street, Stratford, ON N5A 3V6",
+      "category": "Workshop",
+      "price": "$81.73",
+      "description": "Beginner-friendly, step-by-step painting of a barn quilt for home or garden at The Imagined Canvas, 10:00 AM-2:00 PM.",
+      "url": "https://www.eventbrite.ca/e/barn-quilt-workshop-tickets-2007904642838",
+      "image": null,
+      "featured": false,
+      "page": "events/barn-quilt-workshop-20270123.html"
+    },
+    {
       "title": "Stratford Winterfest",
       "date": "2027-01-23",
       "end_date": null,
@@ -2538,6 +2628,21 @@
       "page": "events/stratford-area-summer-camp-info-fair-20270124.html"
     },
     {
+      "title": "Intro to Texture Painting",
+      "date": "2027-01-24",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "The Imagined Canvas",
+      "address": "95 Frederick Street front, Stratford, ON N5A 2C5",
+      "category": "Workshop",
+      "price": "$65.68",
+      "description": "Explore texture painting and experiment with tools and techniques at The Imagined Canvas, 10:00 AM-1:00 PM.",
+      "url": "https://www.eventbrite.ca/e/intro-to-texture-painting-tickets-2007906999888",
+      "image": null,
+      "featured": false,
+      "page": "events/intro-to-texture-painting-20270124.html"
+    },
+    {
       "title": "Family Bingo at Jobsite",
       "date": "2027-01-24",
       "end_date": null,
@@ -2551,6 +2656,21 @@
       "image": null,
       "featured": false,
       "page": "events/family-bingo-at-jobsite-20270124.html"
+    },
+    {
+      "title": "Flower Powered Crafternoon",
+      "date": "2027-01-24",
+      "end_date": null,
+      "start_time": "14:00",
+      "venue": "The Imagined Canvas",
+      "address": "95 Frederick Street, Stratford, ON N5A 3V6",
+      "category": "Workshop",
+      "price": "$54.99",
+      "description": "Flower-pressing crafts afternoon at The Imagined Canvas, 2:00-5:00 PM: choose a flower-pressed decoupage lantern or plaster cast plaque.",
+      "url": "https://www.eventbrite.ca/e/flower-powered-crafternoon-tickets-2007905119263",
+      "image": null,
+      "featured": false,
+      "page": "events/flower-powered-crafternoon-20270124.html"
     },
     {
       "title": "Free Skating",
@@ -2808,6 +2928,21 @@
       "page": "events/public-skating-20270128.html"
     },
     {
+      "title": "Settlement Worker Drop-In Hours",
+      "date": "2027-01-28",
+      "end_date": null,
+      "start_time": "13:30",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": "Free",
+      "description": "YMCA of Three Rivers library settlement workers provide newcomer information (citizenship, housing, education, language assessment, community resources), in person or by phone. Weekly Thursdays 1:30-4:30 PM, drop in.",
+      "url": "https://splibrary.ca/supports",
+      "image": null,
+      "featured": false,
+      "page": "events/settlement-worker-drop-in-hours-20270128.html"
+    },
+    {
       "title": "Reading Buddies",
       "date": "2027-01-28",
       "end_date": null,
@@ -2832,7 +2967,7 @@
       "category": "Community",
       "price": "Free",
       "description": "Poetry Stratford Live returns to The Bunker, hosted by Mark Hertzberger: bring a poem to share or come to listen, 7-11 PM, no cover.",
-      "url": "https://stayhappening.com/e/poetry-stratford-live-E2IT091L7GY",
+      "url": "https://www.facebook.com/events/1174768942191158/",
       "image": null,
       "featured": false,
       "page": "events/poetry-stratford-live-20270128.html"
@@ -3198,6 +3333,21 @@
       "page": "events/public-skating-20270204.html"
     },
     {
+      "title": "Settlement Worker Drop-In Hours",
+      "date": "2027-02-04",
+      "end_date": null,
+      "start_time": "13:30",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": "Free",
+      "description": "YMCA of Three Rivers library settlement workers provide newcomer information (citizenship, housing, education, language assessment, community resources), in person or by phone. Weekly Thursdays 1:30-4:30 PM, drop in.",
+      "url": "https://splibrary.ca/supports",
+      "image": null,
+      "featured": false,
+      "page": "events/settlement-worker-drop-in-hours-20270204.html"
+    },
+    {
       "title": "Reading Buddies",
       "date": "2027-02-04",
       "end_date": null,
@@ -3273,6 +3423,21 @@
       "page": "events/stratford-warriors-vs-woodstock-navy-vets-20270205.html"
     },
     {
+      "title": "'Big Night' Dinner",
+      "date": "2027-02-06",
+      "end_date": null,
+      "start_time": null,
+      "venue": "Stratford Chefs School",
+      "address": "136 Ontario Street, Stratford, ON",
+      "category": "Food",
+      "price": "$130 + HST",
+      "description": "Italian-American dinner inspired by the film Big Night at the Stratford Chefs School, with Chef Instructor Randi Rudner and Level 2 student chefs; sommelier Alexandra Evans. Prix fixe $130 + HST, wine pairings +$30 + HST.",
+      "url": "https://us14.campaign-archive.com/?u=f781c4577864b33952d8e66fb&id=236fb980a2",
+      "image": null,
+      "featured": false,
+      "page": "events/big-night-dinner-20270206.html"
+    },
+    {
       "title": "Stratford Farmers' Market",
       "date": "2027-02-06",
       "end_date": null,
@@ -3301,6 +3466,21 @@
       "image": null,
       "featured": false,
       "page": "events/the-big-sing-returns-20270206.html"
+    },
+    {
+      "title": "Intro to Fluid Art",
+      "date": "2027-02-07",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "The Imagined Canvas",
+      "address": "95 Frederick Street front, Stratford, ON N5A 2C5",
+      "category": "Workshop",
+      "price": "$65.68",
+      "description": "Basics of fluid art at The Imagined Canvas, 10:00 AM-1:00 PM; create a colourful one-of-a-kind piece.",
+      "url": "https://www.eventbrite.ca/e/intro-to-fluid-art-tickets-2007907098182",
+      "image": null,
+      "featured": false,
+      "page": "events/intro-to-fluid-art-20270207.html"
     },
     {
       "title": "Free Skating",
@@ -3451,6 +3631,21 @@
       "image": null,
       "featured": false,
       "page": "events/public-skating-20270211.html"
+    },
+    {
+      "title": "Settlement Worker Drop-In Hours",
+      "date": "2027-02-11",
+      "end_date": null,
+      "start_time": "13:30",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": "Free",
+      "description": "YMCA of Three Rivers library settlement workers provide newcomer information (citizenship, housing, education, language assessment, community resources), in person or by phone. Weekly Thursdays 1:30-4:30 PM, drop in.",
+      "url": "https://splibrary.ca/supports",
+      "image": null,
+      "featured": false,
+      "page": "events/settlement-worker-drop-in-hours-20270211.html"
     },
     {
       "title": "Embroidery 101",
@@ -3888,6 +4083,21 @@
       "page": "events/public-skating-20270218.html"
     },
     {
+      "title": "Settlement Worker Drop-In Hours",
+      "date": "2027-02-18",
+      "end_date": null,
+      "start_time": "13:30",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": "Free",
+      "description": "YMCA of Three Rivers library settlement workers provide newcomer information (citizenship, housing, education, language assessment, community resources), in person or by phone. Weekly Thursdays 1:30-4:30 PM, drop in.",
+      "url": "https://splibrary.ca/supports",
+      "image": null,
+      "featured": false,
+      "page": "events/settlement-worker-drop-in-hours-20270218.html"
+    },
+    {
       "title": "Music of the Movies",
       "date": "2027-02-19",
       "end_date": null,
@@ -4083,6 +4293,21 @@
       "page": "events/public-skating-20270225.html"
     },
     {
+      "title": "Settlement Worker Drop-In Hours",
+      "date": "2027-02-25",
+      "end_date": null,
+      "start_time": "13:30",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": "Free",
+      "description": "YMCA of Three Rivers library settlement workers provide newcomer information (citizenship, housing, education, language assessment, community resources), in person or by phone. Weekly Thursdays 1:30-4:30 PM, drop in.",
+      "url": "https://splibrary.ca/supports",
+      "image": null,
+      "featured": false,
+      "page": "events/settlement-worker-drop-in-hours-20270225.html"
+    },
+    {
       "title": "Wine Dinner Series with Sommelier Rob Miller",
       "date": "2027-02-25",
       "end_date": null,
@@ -4107,7 +4332,7 @@
       "category": "Community",
       "price": "Free",
       "description": "Poetry Stratford Live at The Bunker, hosted by Mark Hertzberger: bring a poem to share or come to listen, 7-11 PM, no cover.",
-      "url": "https://stayhappening.com/e/poetry-stratford-live-E2IT091L7GY",
+      "url": "https://www.facebook.com/events/1606176761553559/",
       "image": null,
       "featured": false,
       "page": "events/poetry-stratford-live-20270225.html"
@@ -4443,6 +4668,21 @@
       "page": "events/the-mike-t-kerr-trio-the-bunker-jazz-nights-20270307.html"
     },
     {
+      "title": "Open Kitchen | Spring Explorer Course",
+      "date": "2027-03-08",
+      "end_date": "2027-03-12",
+      "start_time": "10:00",
+      "venue": "Stratford Chefs School",
+      "address": "136 Ontario Street, Stratford, ON",
+      "category": "Workshop",
+      "price": "$600 + HST",
+      "description": "Five-day intensive taste of the Stratford Chefs School professional culinary program, March 8-12, 10 AM-2 PM daily, with Chef Instructor Eli Silverthorne, for experienced home cooks and career explorers.",
+      "url": "https://us14.campaign-archive.com/?u=f781c4577864b33952d8e66fb&id=236fb980a2",
+      "image": null,
+      "featured": false,
+      "page": "events/open-kitchen-spring-explorer-course-20270308.html"
+    },
+    {
       "title": "Public Skating",
       "date": "2027-03-09",
       "end_date": null,
@@ -4546,21 +4786,6 @@
       "image": null,
       "featured": false,
       "page": "events/pop-up-makerspace-20270313.html"
-    },
-    {
-      "title": "GLOW RIOT: Teen Rave // Stratford",
-      "date": "2027-03-13",
-      "end_date": null,
-      "start_time": "20:00",
-      "venue": "151 Lorne Ave E",
-      "address": "151 Lorne Avenue East, Stratford, ON N5A 7X2",
-      "category": "Music",
-      "price": "$10–$12.50",
-      "description": "A teen-only rave (ages 14–18, alcohol-free) with heavy bass and kandi trading.",
-      "url": "https://www.eventbrite.com/e/glow-riot-teen-rave-stratford-tickets-2004067141769",
-      "image": null,
-      "featured": false,
-      "page": "events/glow-riot-teen-rave-stratford-20270313.html"
     },
     {
       "title": "Stratford Toys, Games, & Collectibles Show",
@@ -4878,6 +5103,21 @@
       "page": "events/haydn-s-creation-20270320.html"
     },
     {
+      "title": "Intro to Watercolour",
+      "date": "2027-03-21",
+      "end_date": null,
+      "start_time": "10:00",
+      "venue": "The Imagined Canvas",
+      "address": "95 Frederick Street front, Stratford, ON N5A 2C5",
+      "category": "Workshop",
+      "price": "$65.68",
+      "description": "Relaxed no-experience-needed watercolour intro at The Imagined Canvas, 10:00 AM-1:00 PM; learn basics and trendy techniques and create two paintings.",
+      "url": "https://www.eventbrite.ca/e/intro-to-watercolour-tickets-2007906915636",
+      "image": null,
+      "featured": false,
+      "page": "events/intro-to-watercolour-20270321.html"
+    },
+    {
       "title": "Free Skating",
       "date": "2027-03-21",
       "end_date": null,
@@ -4981,6 +5221,21 @@
       "image": null,
       "featured": false,
       "page": "events/public-skating-20270325.html"
+    },
+    {
+      "title": "Poetry Stratford Live",
+      "date": "2027-03-25",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Community",
+      "price": null,
+      "description": "Monthly Poetry Stratford Live night at The Bunker: bring a poem to share or come to listen.",
+      "url": "https://www.facebook.com/events/2271504887115868/",
+      "image": null,
+      "featured": false,
+      "page": "events/poetry-stratford-live-20270325.html"
     },
     {
       "title": "Blyth Festival Sneak Peek",
@@ -5146,6 +5401,21 @@
       "image": null,
       "featured": false,
       "page": "events/musical-appreciation-with-ann-reynolds-20270409.html"
+    },
+    {
+      "title": "The Nashville Takeover - Stratford, ON",
+      "date": "2027-04-09",
+      "end_date": "2027-04-11",
+      "start_time": "16:00",
+      "venue": "Multiple venues across Stratford",
+      "address": null,
+      "category": "Festival",
+      "price": "$55.37",
+      "description": "Three-day town-wide songwriter takeover, April 9-11, 2027: 30+ surprise songwriters from Nashville, Canada and the UK in intimate writers' rounds across Stratford venues including Grayson Mills, The Bunker and Chuck's Roadhouse.",
+      "url": "https://luma.com/903c9fvp",
+      "image": null,
+      "featured": false,
+      "page": "events/the-nashville-takeover-stratford-on-20270409.html"
     },
     {
       "title": "Cyanotype Workshop",
@@ -5341,6 +5611,21 @@
       "image": null,
       "featured": false,
       "page": "events/pop-up-makerspace-20270424.html"
+    },
+    {
+      "title": "GLOW RIOT: Teen Rave // Stratford",
+      "date": "2027-04-24",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "151 Lorne Ave E",
+      "address": "151 Lorne Avenue East, Stratford, ON N5A 7X2",
+      "category": "Music",
+      "price": "$12–$15",
+      "description": "A teen-only rave (ages 14–18, alcohol-free) with heavy bass and kandi trading.",
+      "url": "https://www.eventbrite.com/e/glow-riot-teen-rave-stratford-tickets-2004067141769",
+      "image": null,
+      "featured": false,
+      "page": "events/glow-riot-teen-rave-stratford-20270424.html"
     },
     {
       "title": "INNERchamber: The Music of Talk with Tom Allen (Matinée)",
@@ -7039,6 +7324,51 @@
     }
   ],
   "past": [
+    {
+      "title": "Karaoke at Chuck's Stratford",
+      "date": "2026-12-25",
+      "end_date": null,
+      "start_time": "21:00",
+      "venue": "Chuck's Roadhouse",
+      "address": "53 Downie St, Stratford, ON N5A 1W7",
+      "category": "Music",
+      "price": null,
+      "description": "Weekly Friday karaoke night at Chuck's Roadhouse, 9 PM to 1 AM, hosted by Gemstone Entertainment.",
+      "url": "https://www.facebook.com/events/2273646480125203/",
+      "image": null,
+      "featured": false,
+      "page": "events/karaoke-at-chuck-s-stratford-20261225.html"
+    },
+    {
+      "title": "Lights on Stratford: Silent Disco Nights",
+      "date": "2026-12-25",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "Market Square",
+      "address": "Market Square, Stratford, ON",
+      "category": "Music",
+      "price": null,
+      "description": "A silent disco under the Lights On Stratford installations in Market Square.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/lights-on-stratford-silent-disco-nights-20261225.html"
+    },
+    {
+      "title": "FRIDAY NIGHT PIZZA - $9 PIZZA $9 PINTS",
+      "date": "2026-12-25",
+      "end_date": null,
+      "start_time": "11:30",
+      "venue": "70 Ontario Street",
+      "address": "70 Ontario St, Stratford, ON N5A 3H2",
+      "category": "Food",
+      "price": "$9 pizza; $9 pints",
+      "description": "Friday night pizza special at Pazzo Pizzeria, 70 Ontario Street: $9 Margherita pizza and $9 pints, 11:30 AM-10 PM.",
+      "url": "https://www.facebook.com/events/1705232510949911/",
+      "image": null,
+      "featured": false,
+      "page": "events/friday-night-pizza-9-pizza-9-pints-20261225.html"
+    },
     {
       "title": "Christmas Eve at Knox Stratford",
       "date": "2026-12-24",
