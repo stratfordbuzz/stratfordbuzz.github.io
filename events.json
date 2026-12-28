@@ -228,6 +228,21 @@
       "page": "events/free-skating-20261228.html"
     },
     {
+      "title": "Staff Meal Mondays - An All Night Happy Hour",
+      "date": "2026-12-28",
+      "end_date": null,
+      "start_time": "17:00",
+      "venue": "The Starlight",
+      "address": "64 Wellington Street, Stratford, ON",
+      "category": "Food",
+      "price": "Free",
+      "description": "Staff Meal Mondays at The Starlight: an all-night happy hour from 5 PM with hourly food and drink deals and a soundtrack that moves through the decades.",
+      "url": "https://www.thestarlightstratford.com/live-music/staff-meal-mondays-nznyz-c5ns3-zt7gt",
+      "image": null,
+      "featured": false,
+      "page": "events/staff-meal-mondays-an-all-night-happy-hour-20261228.html"
+    },
+    {
       "title": "Chess Knight at SPL",
       "date": "2026-12-28",
       "end_date": null,
@@ -693,6 +708,21 @@
       "page": "events/lights-on-stratford-silent-disco-nights-20270101.html"
     },
     {
+      "title": "The Gams",
+      "date": "2027-01-01",
+      "end_date": null,
+      "start_time": "21:00",
+      "venue": "Gilly's Pubhouse",
+      "address": "92 Downie Street, Stratford, ON",
+      "category": "Music",
+      "price": "Free",
+      "description": "The Gams play covers at Gilly's Pubhouse, 9 PM to midnight.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/the-gams-20270101.html"
+    },
+    {
       "title": "Friday Karaoke Show",
       "date": "2027-01-01",
       "end_date": null,
@@ -738,6 +768,21 @@
       "page": "events/guided-distillery-tastings-20270102.html"
     },
     {
+      "title": "Justin Bieber: Steps to Stardom- VIP Exhibit Tour",
+      "date": "2027-01-02",
+      "end_date": null,
+      "start_time": "13:00",
+      "venue": "Stratford Perth Museum",
+      "address": "4275 Huron Road, Stratford, ON N5A 6S6",
+      "category": "Community",
+      "price": "$36",
+      "description": "A VIP guided tour of the Justin Bieber: Steps to Stardom exhibit at the Stratford Perth Museum.",
+      "url": "https://www.stratfordperthmuseum.ca/steps-to-stardom-exhibit/",
+      "image": null,
+      "featured": false,
+      "page": "events/justin-bieber-steps-to-stardom-vip-exhibit-tour-20270102.html"
+    },
+    {
       "title": "Free Skating",
       "date": "2027-01-02",
       "end_date": null,
@@ -766,6 +811,21 @@
       "image": null,
       "featured": false,
       "page": "events/comics-of-the-519-paul-mccallum-mc-brandon-macintosh-featuring-lilianna-nauta-and-pat-tiffin-20270102.html"
+    },
+    {
+      "title": "Meredith Mae",
+      "date": "2027-01-02",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Starlight",
+      "address": "64 Wellington Street, Stratford, ON",
+      "category": "Music",
+      "price": "Free",
+      "description": "Stratford singer-songwriter Meredith Mae blends storytelling with melodic pop, folk and indie at The Starlight, with sing-along favourites from across the decades.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/meredith-mae-20270102.html"
     },
     {
       "title": "Lights on Stratford: Silent Disco Nights",
@@ -798,6 +858,21 @@
       "page": "events/live-music-saturdays-at-the-starlight-20270102.html"
     },
     {
+      "title": "Justin Bieber: Steps to Stardom- VIP Exhibit Tour",
+      "date": "2027-01-03",
+      "end_date": null,
+      "start_time": "13:00",
+      "venue": "Stratford Perth Museum",
+      "address": "4275 Huron Road, Stratford, ON N5A 6S6",
+      "category": "Community",
+      "price": "$36",
+      "description": "A VIP guided tour of the Justin Bieber: Steps to Stardom exhibit at the Stratford Perth Museum.",
+      "url": "https://www.stratfordperthmuseum.ca/steps-to-stardom-exhibit/",
+      "image": null,
+      "featured": false,
+      "page": "events/justin-bieber-steps-to-stardom-vip-exhibit-tour-20270103.html"
+    },
+    {
       "title": "Free Skating",
       "date": "2027-01-03",
       "end_date": null,
@@ -813,6 +888,36 @@
       "page": "events/free-skating-20270103.html"
     },
     {
+      "title": "Dave Campion Trio",
+      "date": "2027-01-03",
+      "end_date": null,
+      "start_time": "17:00",
+      "venue": "The Starlight",
+      "address": "64 Wellington Street, Stratford, ON",
+      "category": "Music",
+      "price": "Free",
+      "description": "The Dave Campion Trio plays classic jazz, swing and soulful standards in The Starlight's Sunday jazz series.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/dave-campion-trio-20270103.html"
+    },
+    {
+      "title": "Justin Bieber: Steps to Stardom- VIP Exhibit Tour",
+      "date": "2027-01-04",
+      "end_date": null,
+      "start_time": "13:00",
+      "venue": "Stratford Perth Museum",
+      "address": "4275 Huron Road, Stratford, ON N5A 6S6",
+      "category": "Community",
+      "price": "$36",
+      "description": "A VIP guided tour of the Justin Bieber: Steps to Stardom exhibit at the Stratford Perth Museum.",
+      "url": "https://www.stratfordperthmuseum.ca/steps-to-stardom-exhibit/",
+      "image": null,
+      "featured": false,
+      "page": "events/justin-bieber-steps-to-stardom-vip-exhibit-tour-20270104.html"
+    },
+    {
       "title": "MakerSpace Open Lab",
       "date": "2027-01-04",
       "end_date": null,
@@ -826,6 +931,21 @@
       "image": null,
       "featured": false,
       "page": "events/makerspace-open-lab-20270104.html"
+    },
+    {
+      "title": "Staff Meal Mondays",
+      "date": "2027-01-04",
+      "end_date": null,
+      "start_time": "17:00",
+      "venue": "The Starlight",
+      "address": "64 Wellington Street, Stratford, ON",
+      "category": "Food",
+      "price": null,
+      "description": "Staff Meal Mondays at The Starlight: an all-night happy hour from 5 PM with hourly food and drink deals and a soundtrack that moves through the decades.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/staff-meal-mondays-20270104.html"
     },
     {
       "title": "Chess Knight at SPL",
@@ -1008,6 +1128,21 @@
       "page": "events/public-skating-20270107.html"
     },
     {
+      "title": "Justin Bieber: Steps to Stardom- VIP Exhibit Tour",
+      "date": "2027-01-07",
+      "end_date": null,
+      "start_time": "13:00",
+      "venue": "Stratford Perth Museum",
+      "address": "4275 Huron Road, Stratford, ON N5A 6S6",
+      "category": "Community",
+      "price": "$36",
+      "description": "A VIP guided tour of the Justin Bieber: Steps to Stardom exhibit at the Stratford Perth Museum.",
+      "url": "https://www.stratfordperthmuseum.ca/steps-to-stardom-exhibit/",
+      "image": null,
+      "featured": false,
+      "page": "events/justin-bieber-steps-to-stardom-vip-exhibit-tour-20270107.html"
+    },
+    {
       "title": "Settlement Worker Drop-In Hours",
       "date": "2027-01-07",
       "end_date": null,
@@ -1098,6 +1233,21 @@
       "page": "events/chair-yoga-20270108.html"
     },
     {
+      "title": "Justin Bieber: Steps to Stardom- VIP Exhibit Tour",
+      "date": "2027-01-08",
+      "end_date": null,
+      "start_time": "13:00",
+      "venue": "Stratford Perth Museum",
+      "address": "4275 Huron Road, Stratford, ON N5A 6S6",
+      "category": "Community",
+      "price": "$36",
+      "description": "A VIP guided tour of the Justin Bieber: Steps to Stardom exhibit at the Stratford Perth Museum.",
+      "url": "https://www.stratfordperthmuseum.ca/steps-to-stardom-exhibit/",
+      "image": null,
+      "featured": false,
+      "page": "events/justin-bieber-steps-to-stardom-vip-exhibit-tour-20270108.html"
+    },
+    {
       "title": "Paint Your Partner",
       "date": "2027-01-08",
       "end_date": null,
@@ -1126,6 +1276,21 @@
       "image": null,
       "featured": false,
       "page": "events/museum-lantern-tours-20270108.html"
+    },
+    {
+      "title": "New Music Fridays: Cai Watson",
+      "date": "2027-01-08",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Starlight",
+      "address": "64 Wellington Street, Stratford, ON",
+      "category": "Music",
+      "price": "Free",
+      "description": "New Music Fridays at The Starlight with Stratford singer-songwriter and multi-instrumentalist Cai Watson, blending country, blues and contemporary folk, joined by Shane and Angela Wiebe and Troy Watson.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/new-music-fridays-cai-watson-20270108.html"
     },
     {
       "title": "Stratford Farmers' Market",
@@ -1218,6 +1383,21 @@
       "page": "events/tell-others-a-literary-brunch-pen-canada-fundraiser-20270109.html"
     },
     {
+      "title": "Justin Bieber: Steps to Stardom- VIP Exhibit Tour",
+      "date": "2027-01-09",
+      "end_date": null,
+      "start_time": "13:00",
+      "venue": "Stratford Perth Museum",
+      "address": "4275 Huron Road, Stratford, ON N5A 6S6",
+      "category": "Community",
+      "price": "$36",
+      "description": "A VIP guided tour of the Justin Bieber: Steps to Stardom exhibit at the Stratford Perth Museum.",
+      "url": "https://www.stratfordperthmuseum.ca/steps-to-stardom-exhibit/",
+      "image": null,
+      "featured": false,
+      "page": "events/justin-bieber-steps-to-stardom-vip-exhibit-tour-20270109.html"
+    },
+    {
       "title": "Vision Board Workshop",
       "date": "2027-01-09",
       "end_date": null,
@@ -1308,6 +1488,21 @@
       "page": "events/pet-portrait-paint-night-20270109.html"
     },
     {
+      "title": "Rachel Reynolds",
+      "date": "2027-01-09",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Starlight",
+      "address": "64 Wellington Street, Stratford, ON",
+      "category": "Music",
+      "price": "Free",
+      "description": "Stratford musician Rachel Reynolds puts an acoustic spin on one-hit wonders, current hits and timeless classics at The Starlight.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/rachel-reynolds-20270109.html"
+    },
+    {
       "title": "Stratford Toys, Games, & Collectibles Show",
       "date": "2027-01-10",
       "end_date": null,
@@ -1323,6 +1518,21 @@
       "page": "events/stratford-toys-games-collectibles-show-20270110.html"
     },
     {
+      "title": "Justin Bieber: Steps to Stardom- VIP Exhibit Tour",
+      "date": "2027-01-10",
+      "end_date": null,
+      "start_time": "13:00",
+      "venue": "Stratford Perth Museum",
+      "address": "4275 Huron Road, Stratford, ON N5A 6S6",
+      "category": "Community",
+      "price": "$36",
+      "description": "A VIP guided tour of the Justin Bieber: Steps to Stardom exhibit at the Stratford Perth Museum.",
+      "url": "https://www.stratfordperthmuseum.ca/steps-to-stardom-exhibit/",
+      "image": null,
+      "featured": false,
+      "page": "events/justin-bieber-steps-to-stardom-vip-exhibit-tour-20270110.html"
+    },
+    {
       "title": "Nostalgic Landscapes",
       "date": "2027-01-10",
       "end_date": null,
@@ -1336,6 +1546,21 @@
       "image": null,
       "featured": false,
       "page": "events/nostalgic-landscapes-20270110.html"
+    },
+    {
+      "title": "Music Bingo",
+      "date": "2027-01-10",
+      "end_date": null,
+      "start_time": "14:00",
+      "venue": "Gilly's Pubhouse",
+      "address": "92 Downie Street, Stratford, ON",
+      "category": "Community",
+      "price": "Free",
+      "description": "Music Bingo at Gilly's Pubhouse.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/music-bingo-20270110.html"
     },
     {
       "title": "Free Skating",
@@ -1368,6 +1593,36 @@
       "page": "events/paint-your-house-20270110.html"
     },
     {
+      "title": "Jesse Grandmont's Hot Club Jazz",
+      "date": "2027-01-10",
+      "end_date": null,
+      "start_time": "17:00",
+      "venue": "The Starlight",
+      "address": "64 Wellington Street, Stratford, ON",
+      "category": "Music",
+      "price": "Free",
+      "description": "Jesse Grandmont's Hot Club Jazz combo plays gypsy jazz, western swing and contemporary favourites in the spirit of Grappelli and Reinhardt at The Starlight.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/jesse-grandmont-s-hot-club-jazz-20270110.html"
+    },
+    {
+      "title": "Justin Bieber: Steps to Stardom- VIP Exhibit Tour",
+      "date": "2027-01-11",
+      "end_date": null,
+      "start_time": "13:00",
+      "venue": "Stratford Perth Museum",
+      "address": "4275 Huron Road, Stratford, ON N5A 6S6",
+      "category": "Community",
+      "price": "$36",
+      "description": "A VIP guided tour of the Justin Bieber: Steps to Stardom exhibit at the Stratford Perth Museum.",
+      "url": "https://www.stratfordperthmuseum.ca/steps-to-stardom-exhibit/",
+      "image": null,
+      "featured": false,
+      "page": "events/justin-bieber-steps-to-stardom-vip-exhibit-tour-20270111.html"
+    },
+    {
       "title": "MakerSpace Open Lab",
       "date": "2027-01-11",
       "end_date": null,
@@ -1381,6 +1636,21 @@
       "image": null,
       "featured": false,
       "page": "events/makerspace-open-lab-20270111.html"
+    },
+    {
+      "title": "Staff Meal Mondays",
+      "date": "2027-01-11",
+      "end_date": null,
+      "start_time": "17:00",
+      "venue": "The Starlight",
+      "address": "64 Wellington Street, Stratford, ON",
+      "category": "Food",
+      "price": null,
+      "description": "Staff Meal Mondays at The Starlight: an all-night happy hour from 5 PM with hourly food and drink deals and a soundtrack that moves through the decades.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/staff-meal-mondays-20270111.html"
     },
     {
       "title": "Wine 101: Wine Basics",
@@ -1516,6 +1786,21 @@
       "image": null,
       "featured": false,
       "page": "events/brain-health-workshop-for-50-afternoon-session-20270112.html"
+    },
+    {
+      "title": "Opera: Faust (pt 1) Charles Gounod",
+      "date": "2027-01-12",
+      "end_date": null,
+      "start_time": "13:30",
+      "venue": "53 North Restaurant/Stratford Country Club",
+      "address": "53 Romeo Street North, Stratford, ON",
+      "category": "Music",
+      "price": null,
+      "description": "Opera: Faust (pt 1) Charles Gounod — an afternoon opera session at 53 North Restaurant at the Stratford Country Club.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/opera-faust-pt-1-charles-gounod-20270112.html"
     },
     {
       "title": "Adult Evening Open Lab 18+",
@@ -1758,6 +2043,21 @@
       "page": "events/jamaal-cody-katarina-g-k-jonny-sax-friday-night-sessions-20270115.html"
     },
     {
+      "title": "Jim Overboard",
+      "date": "2027-01-15",
+      "end_date": null,
+      "start_time": "21:00",
+      "venue": "Gilly's Pubhouse",
+      "address": "92 Downie Street, Stratford, ON",
+      "category": "Music",
+      "price": "Free",
+      "description": "Jim Overboard plays covers at Gilly's Pubhouse, 9 PM to midnight.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/jim-overboard-20270115.html"
+    },
+    {
       "title": "Hawaiian Themed Winterfest Dance",
       "date": "2027-01-16",
       "end_date": null,
@@ -1818,6 +2118,21 @@
       "page": "events/tech-tutor-drop-in-20270116.html"
     },
     {
+      "title": "Ontario Printmakers Exhibition Opening",
+      "date": "2027-01-16",
+      "end_date": null,
+      "start_time": "16:00",
+      "venue": "Locus Gallery",
+      "address": "71 Wellington Street, Stratford, ON",
+      "category": "Community",
+      "price": "Free",
+      "description": "Opening reception for the Ontario Printmakers Exhibition at Locus Gallery, 4-6 PM. Free and open to the public.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/ontario-printmakers-exhibition-opening-20270116.html"
+    },
+    {
       "title": "Indigenous Arts and Cultural Learning Series - Men's Talking Circle (18+)",
       "date": "2027-01-16",
       "end_date": null,
@@ -1863,6 +2178,21 @@
       "page": "events/beat-the-winter-blues-again-with-the-festival-city-big-band-20270116.html"
     },
     {
+      "title": "Chandler Berardi",
+      "date": "2027-01-16",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Starlight",
+      "address": "64 Wellington Street, Stratford, ON",
+      "category": "Music",
+      "price": "Free",
+      "description": "Chandler Berardi reworks today's biggest songs and indie-pop throwbacks as intimate acoustic covers at The Starlight.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/chandler-berardi-20270116.html"
+    },
+    {
       "title": "Songs & Stories: Brad Woods with The Rag & Bones Collective",
       "date": "2027-01-16",
       "end_date": null,
@@ -1878,6 +2208,36 @@
       "page": "events/songs-stories-brad-woods-with-the-rag-bones-collective-20270116.html"
     },
     {
+      "title": "Rob Cromwell",
+      "date": "2027-01-17",
+      "end_date": null,
+      "start_time": "14:00",
+      "venue": "Gilly's Pubhouse",
+      "address": "92 Downie Street, Stratford, ON",
+      "category": "Music",
+      "price": "Free",
+      "description": "Rob Cromwell at Gilly's Pubhouse, Sunday afternoon 2-5 PM.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/rob-cromwell-20270117.html"
+    },
+    {
+      "title": "SDSS & St. Michael's High School Student Exhibition Opening",
+      "date": "2027-01-17",
+      "end_date": null,
+      "start_time": "14:00",
+      "venue": "Gallery Stratford",
+      "address": "54 Romeo Street South, Stratford, ON N5A 4S9",
+      "category": "Community",
+      "price": "Free",
+      "description": "Opening of the SDSS and St. Michael's High School student exhibition at Gallery Stratford, 2-5 PM.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/sdss-st-michael-s-high-school-student-exhibition-opening-20270117.html"
+    },
+    {
       "title": "Free Skating",
       "date": "2027-01-17",
       "end_date": null,
@@ -1891,6 +2251,21 @@
       "image": null,
       "featured": false,
       "page": "events/free-skating-20270117.html"
+    },
+    {
+      "title": "The Railway Trio",
+      "date": "2027-01-17",
+      "end_date": null,
+      "start_time": "17:00",
+      "venue": "The Starlight",
+      "address": "64 Wellington Street, Stratford, ON",
+      "category": "Music",
+      "price": "Free",
+      "description": "The Railway Trio plays classic jazz standards at The Starlight, mixing traditional playing with hip-hop and funk elements.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/the-railway-trio-20270117.html"
     },
     {
       "title": "INNERchamber: In An Alternate Universe",
@@ -1938,6 +2313,21 @@
       "page": "events/blue-kazoo-20270118.html"
     },
     {
+      "title": "Staff Meal Mondays",
+      "date": "2027-01-18",
+      "end_date": null,
+      "start_time": "17:00",
+      "venue": "The Starlight",
+      "address": "64 Wellington Street, Stratford, ON",
+      "category": "Food",
+      "price": null,
+      "description": "Staff Meal Mondays at The Starlight: an all-night happy hour from 5 PM with hourly food and drink deals and a soundtrack that moves through the decades.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/staff-meal-mondays-20270118.html"
+    },
+    {
       "title": "Wine 101: Wine Tasting",
       "date": "2027-01-18",
       "end_date": null,
@@ -1981,6 +2371,21 @@
       "image": null,
       "featured": false,
       "page": "events/tech-tutor-drop-in-20270119.html"
+    },
+    {
+      "title": "Opera: Faust (pt 2) Charles Gounod",
+      "date": "2027-01-19",
+      "end_date": null,
+      "start_time": "13:30",
+      "venue": "53 North Restaurant/Stratford Country Club",
+      "address": "53 Romeo Street North, Stratford, ON",
+      "category": "Music",
+      "price": null,
+      "description": "Opera: Faust (pt 2) Charles Gounod — an afternoon opera session at 53 North Restaurant at the Stratford Country Club.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/opera-faust-pt-2-charles-gounod-20270119.html"
     },
     {
       "title": "Teas & Titles",
@@ -2178,6 +2583,21 @@
       "page": "events/bibliomake-20270120.html"
     },
     {
+      "title": "The Bunker Open Mic Night",
+      "date": "2027-01-20",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Free",
+      "description": "The Bunker's open mic night — bring a song or a poem, or just listen. Free, drop in.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/the-bunker-open-mic-night-20270120.html"
+    },
+    {
       "title": "Public Skating",
       "date": "2027-01-21",
       "end_date": null,
@@ -2238,6 +2658,21 @@
       "page": "events/flavours-of-home-syria-a-shared-table-a-journey-a-new-home-20270121.html"
     },
     {
+      "title": "Stratford Writes - Writers’ Meeting",
+      "date": "2027-01-21",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Community",
+      "price": "Free",
+      "description": "Stratford Writes writers' meeting at The Bunker, 7-11 PM.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/stratford-writes-writers-meeting-20270121.html"
+    },
+    {
       "title": "Yuk Yuk's Dinner and Show",
       "date": "2027-01-22",
       "end_date": null,
@@ -2296,6 +2731,21 @@
       "image": null,
       "featured": false,
       "page": "events/jacob-shay-nico-valeriote-thurston-tynkkynen-friday-night-sessions-20270122.html"
+    },
+    {
+      "title": "Stelle and Carter",
+      "date": "2027-01-22",
+      "end_date": null,
+      "start_time": "21:00",
+      "venue": "Gilly's Pubhouse",
+      "address": "92 Downie Street, Stratford, ON",
+      "category": "Music",
+      "price": "Free",
+      "description": "Stelle and Carter play covers at Gilly's Pubhouse, 9 PM to midnight.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/stelle-and-carter-20270122.html"
     },
     {
       "title": "Stratford Farmers' Market",
@@ -2388,6 +2838,51 @@
       "page": "events/pop-up-makerspace-20270123.html"
     },
     {
+      "title": "The Ripple Effect - The Wider Implications of Intimate Partner Violence",
+      "date": "2027-01-23",
+      "end_date": null,
+      "start_time": "14:00",
+      "venue": "Avondale United Church",
+      "address": "194 Avondale Avenue, Stratford, ON",
+      "category": "Community",
+      "price": null,
+      "description": "CFUW Stratford hosts a panel on the wider community effects of intimate partner violence, with Dr. Miriam Klassen, Nicole Ferreira, Dr. Jen Olenewa and Deborah Logue, hosted by Lisa Wilde.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/the-ripple-effect-the-wider-implications-of-intimate-partner-violence-20270123.html"
+    },
+    {
+      "title": "John Powers",
+      "date": "2027-01-23",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Starlight",
+      "address": "64 Wellington Street, Stratford, ON",
+      "category": "Music",
+      "price": "Free",
+      "description": "Singer-songwriter John Powers blends folk, roots and global influences at The Starlight.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/john-powers-20270123.html"
+    },
+    {
+      "title": "Jazz & Cocktails",
+      "date": "2027-01-23",
+      "end_date": null,
+      "start_time": "21:00",
+      "venue": "The Lost Key",
+      "address": "6 Ontario Street, Stratford, ON",
+      "category": "Music",
+      "price": null,
+      "description": "Jazz & Cocktails at The Lost Key, 9 PM to midnight.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/jazz-cocktails-20270123.html"
+    },
+    {
       "title": "Free Community Breakfast",
       "date": "2027-01-24",
       "end_date": null,
@@ -2448,6 +2943,21 @@
       "page": "events/family-bingo-at-jobsite-20270124.html"
     },
     {
+      "title": "Learn2Shine Performance Club: \"Be Our Guest\"",
+      "date": "2027-01-24",
+      "end_date": null,
+      "start_time": "14:00",
+      "venue": "Infinity Dance Studio",
+      "address": "451 Erie Street, Stratford, ON",
+      "category": "Family",
+      "price": null,
+      "description": "Learn2Shine Performance Club presents \"Be Our Guest\" at Infinity Dance Studio, 2-4 PM.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/learn2shine-performance-club-be-our-guest-20270124.html"
+    },
+    {
       "title": "Flower Powered Crafternoon",
       "date": "2027-01-24",
       "end_date": null,
@@ -2476,6 +2986,21 @@
       "image": null,
       "featured": false,
       "page": "events/free-skating-20270124.html"
+    },
+    {
+      "title": "Michael Johnson Trio",
+      "date": "2027-01-24",
+      "end_date": null,
+      "start_time": "17:00",
+      "venue": "The Starlight",
+      "address": "64 Wellington Street, Stratford, ON",
+      "category": "Music",
+      "price": "Free",
+      "description": "The Michael Johnson Trio plays smooth, soulful jazz standards at The Starlight, with trumpet and vocals from Michael Johnson.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/michael-johnson-trio-20270124.html"
     },
     {
       "title": "The Holy Men - The Bunker Jazz Nights",
@@ -2536,6 +3061,21 @@
       "image": null,
       "featured": false,
       "page": "events/tech-tutor-drop-in-20270126.html"
+    },
+    {
+      "title": "Opera: Mignon (pt 1) Ambroise Thomas",
+      "date": "2027-01-26",
+      "end_date": null,
+      "start_time": "13:30",
+      "venue": "53 North Restaurant/Stratford Country Club",
+      "address": "53 Romeo Street North, Stratford, ON",
+      "category": "Music",
+      "price": null,
+      "description": "Opera: Mignon (pt 1) Ambroise Thomas — an afternoon opera session at 53 North Restaurant at the Stratford Country Club.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/opera-mignon-pt-1-ambroise-thomas-20270126.html"
     },
     {
       "title": "Introduction to Brain Health Kits",
@@ -2673,6 +3213,21 @@
       "page": "events/music-bingo-at-jobsite-brewing-20270127.html"
     },
     {
+      "title": "The Bunker Open Mic Night",
+      "date": "2027-01-27",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Free",
+      "description": "The Bunker's open mic night — bring a song or a poem, or just listen. Free, drop in.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/the-bunker-open-mic-night-20270127.html"
+    },
+    {
       "title": "BIA Coffee Club",
       "date": "2027-01-28",
       "end_date": null,
@@ -2793,19 +3348,19 @@
       "page": "events/candlelight-coldplay-vs-imagine-dragons-20270129.html"
     },
     {
-      "title": "A Celtic Celebration",
-      "date": "2027-01-30",
+      "title": "Jason Mercer",
+      "date": "2027-01-29",
       "end_date": null,
-      "start_time": null,
-      "venue": "Avondale United Church",
-      "address": "194 Avondale Avenue, Stratford, ON",
+      "start_time": "21:00",
+      "venue": "Gilly's Pubhouse",
+      "address": "92 Downie Street, Stratford, ON",
       "category": "Music",
-      "price": null,
-      "description": "A Celtic Celebration with the Allison Lupton Band, presented by the Stratford Symphony Orchestra at Avondale United Church. No start time posted yet.",
-      "url": "https://www.stratfordsymphony.ca/Season_22/",
+      "price": "Free",
+      "description": "Jason Mercer plays covers at Gilly's Pubhouse, 9 PM to midnight.",
+      "url": "",
       "image": null,
       "featured": false,
-      "page": "events/a-celtic-celebration-20270130.html"
+      "page": "events/jason-mercer-20270129.html"
     },
     {
       "title": "Stratford Farmers' Market",
@@ -2853,6 +3408,21 @@
       "page": "events/stratford-wedding-expo-winter-2027-20270130.html"
     },
     {
+      "title": "A Celtic Celebration",
+      "date": "2027-01-30",
+      "end_date": null,
+      "start_time": "15:00",
+      "venue": "Avondale United Church",
+      "address": "194 Avondale Avenue, Stratford, ON",
+      "category": "Music",
+      "price": null,
+      "description": "Matinée performance: A Celtic Celebration with the Allison Lupton Band, presented by the Stratford Symphony Orchestra at Avondale United Church (also a 7:30 PM evening show).",
+      "url": "https://stratfordsymphonyorchestra.app.neoncrm.com/nx/portal/neonevents/events?path=%2Fportal%2Fevents%2F43353",
+      "image": null,
+      "featured": false,
+      "page": "events/a-celtic-celebration-20270130.html"
+    },
+    {
       "title": "Bites & Banter — The Snowy Edit",
       "date": "2027-01-30",
       "end_date": null,
@@ -2868,6 +3438,21 @@
       "page": "events/bites-banter-the-snowy-edit-20270130.html"
     },
     {
+      "title": "A Celtic Celebration (Evening)",
+      "date": "2027-01-30",
+      "end_date": null,
+      "start_time": "19:30",
+      "venue": "Avondale United Church",
+      "address": "194 Avondale Avenue, Stratford, ON",
+      "category": "Music",
+      "price": null,
+      "description": "Evening performance: A Celtic Celebration with the Allison Lupton Band, presented by the Stratford Symphony Orchestra at Avondale United Church (also a 3 PM matinée).",
+      "url": "https://stratfordsymphonyorchestra.app.neoncrm.com/nx/portal/neonevents/events?path=%2Fportal%2Fevents%2F43353",
+      "image": null,
+      "featured": false,
+      "page": "events/a-celtic-celebration-evening-20270130.html"
+    },
+    {
       "title": "Mob Barley and The Railers",
       "date": "2027-01-30",
       "end_date": null,
@@ -2881,6 +3466,21 @@
       "image": null,
       "featured": false,
       "page": "events/mob-barley-and-the-railers-20270130.html"
+    },
+    {
+      "title": "Jazz & Cocktails",
+      "date": "2027-01-30",
+      "end_date": null,
+      "start_time": "21:00",
+      "venue": "The Lost Key",
+      "address": "6 Ontario Street, Stratford, ON",
+      "category": "Music",
+      "price": null,
+      "description": "Jazz & Cocktails at The Lost Key, 9 PM to midnight.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/jazz-cocktails-20270130.html"
     },
     {
       "title": "Free Skating",
@@ -2941,6 +3541,21 @@
       "image": null,
       "featured": false,
       "page": "events/public-skating-20270202.html"
+    },
+    {
+      "title": "Opera: Mignon (pt 2) Ambroise Thomas",
+      "date": "2027-02-02",
+      "end_date": null,
+      "start_time": "13:30",
+      "venue": "53 North Restaurant/Stratford Country Club",
+      "address": "53 Romeo Street North, Stratford, ON",
+      "category": "Music",
+      "price": null,
+      "description": "Opera: Mignon (pt 2) Ambroise Thomas — an afternoon opera session at 53 North Restaurant at the Stratford Country Club.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/opera-mignon-pt-2-ambroise-thomas-20270202.html"
     },
     {
       "title": "Adult Evening Open Lab 18+",
@@ -3078,6 +3693,21 @@
       "page": "events/working-with-an-editor-20270203.html"
     },
     {
+      "title": "The Bunker Open Mic Night",
+      "date": "2027-02-03",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Free",
+      "description": "The Bunker's open mic night — bring a song or a poem, or just listen. Free, drop in.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/the-bunker-open-mic-night-20270203.html"
+    },
+    {
       "title": "Public Skating",
       "date": "2027-02-04",
       "end_date": null,
@@ -3121,6 +3751,21 @@
       "image": null,
       "featured": false,
       "page": "events/reading-buddies-20270204.html"
+    },
+    {
+      "title": "Jazz Open Jam - Hosted by the Jack Wyndham Trio",
+      "date": "2027-02-04",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Free",
+      "description": "Jazz Open Jam at The Bunker, hosted by the Jack Wyndham Trio.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/jazz-open-jam-hosted-by-the-jack-wyndham-trio-20270204.html"
     },
     {
       "title": "Galentines Glitter and Glam — A Women's Dance Night",
@@ -3183,6 +3828,21 @@
       "page": "events/stratford-warriors-vs-woodstock-navy-vets-20270205.html"
     },
     {
+      "title": "Stratford Winter Film Festival",
+      "date": "2027-02-05",
+      "end_date": "2027-02-07",
+      "start_time": "20:00",
+      "venue": "Stratford City Hall",
+      "address": "1 Wellington Street, Stratford, ON",
+      "category": "Festival",
+      "price": null,
+      "description": "The fourth annual Stratford Winter Film Festival returns February 5-7, 2027, with screenings at Stratford City Hall.",
+      "url": "https://stratfordwinterfilmfestival.ca/",
+      "image": null,
+      "featured": false,
+      "page": "events/stratford-winter-film-festival-20270205.html"
+    },
+    {
       "title": "'Big Night' Dinner",
       "date": "2027-02-06",
       "end_date": null,
@@ -3241,6 +3901,21 @@
       "image": null,
       "featured": false,
       "page": "events/the-big-sing-returns-20270206.html"
+    },
+    {
+      "title": "Jazz & Cocktails",
+      "date": "2027-02-06",
+      "end_date": null,
+      "start_time": "21:00",
+      "venue": "The Lost Key",
+      "address": "6 Ontario Street, Stratford, ON",
+      "category": "Music",
+      "price": null,
+      "description": "Jazz & Cocktails at The Lost Key, 9 PM to midnight.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/jazz-cocktails-20270206.html"
     },
     {
       "title": "Intro to Fluid Art",
@@ -3303,6 +3978,21 @@
       "page": "events/public-skating-20270209.html"
     },
     {
+      "title": "Opera: Werther (pt 1) Jules Massenet",
+      "date": "2027-02-09",
+      "end_date": null,
+      "start_time": "13:30",
+      "venue": "53 North Restaurant/Stratford Country Club",
+      "address": "53 Romeo Street North, Stratford, ON",
+      "category": "Music",
+      "price": null,
+      "description": "Opera: Werther (pt 1) Jules Massenet — an afternoon opera session at 53 North Restaurant at the Stratford Country Club.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/opera-werther-pt-1-jules-massenet-20270209.html"
+    },
+    {
       "title": "Seed Starting",
       "date": "2027-02-09",
       "end_date": null,
@@ -3363,6 +4053,21 @@
       "page": "events/kid-s-kitchen-connection-senior-ages-11-13-20270210.html"
     },
     {
+      "title": "Velvet & Ivory",
+      "date": "2027-02-10",
+      "end_date": null,
+      "start_time": "18:00",
+      "venue": "Bijou at the Church",
+      "address": "70 Brunswick Street, Stratford, ON",
+      "category": "Music",
+      "price": "Free",
+      "description": "Velvet & Ivory play jazz at Bijou at the Church, 6-8 PM.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/velvet-ivory-20270210.html"
+    },
+    {
       "title": "Opting Out of AI",
       "date": "2027-02-10",
       "end_date": null,
@@ -3376,6 +4081,21 @@
       "image": null,
       "featured": false,
       "page": "events/opting-out-of-ai-20270210.html"
+    },
+    {
+      "title": "The Bunker Open Mic Night",
+      "date": "2027-02-10",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Free",
+      "description": "The Bunker's open mic night — bring a song or a poem, or just listen. Free, drop in.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/the-bunker-open-mic-night-20270210.html"
     },
     {
       "title": "Public Skating",
@@ -3421,6 +4141,21 @@
       "image": null,
       "featured": false,
       "page": "events/embroidery-101-20270211.html"
+    },
+    {
+      "title": "SWFF Presents: Bring Your Own Vinyl Night",
+      "date": "2027-02-11",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Free",
+      "description": "SWFF presents Bring Your Own Vinyl Night at The Bunker — bring a record to share.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/swff-presents-bring-your-own-vinyl-night-20270211.html"
     },
     {
       "title": "Music of the Movies",
@@ -3513,6 +4248,21 @@
       "page": "events/candlelight-the-best-of-hans-zimmer-20270212.html"
     },
     {
+      "title": "Jesse Grandmont and Brian Barber",
+      "date": "2027-02-12",
+      "end_date": null,
+      "start_time": "21:00",
+      "venue": "Gilly's Pubhouse",
+      "address": "92 Downie Street, Stratford, ON",
+      "category": "Music",
+      "price": "Free",
+      "description": "Jesse Grandmont and Brian Barber play covers at Gilly's Pubhouse, 9 PM to midnight.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/jesse-grandmont-and-brian-barber-20270212.html"
+    },
+    {
       "title": "Stratford Farmers' Market",
       "date": "2027-02-13",
       "end_date": null,
@@ -3586,6 +4336,21 @@
       "image": null,
       "featured": false,
       "page": "events/for-the-love-of-jazz-20270213.html"
+    },
+    {
+      "title": "Jazz & Cocktails",
+      "date": "2027-02-13",
+      "end_date": null,
+      "start_time": "21:00",
+      "venue": "The Lost Key",
+      "address": "6 Ontario Street, Stratford, ON",
+      "category": "Music",
+      "price": null,
+      "description": "Jazz & Cocktails at The Lost Key, 9 PM to midnight.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/jazz-cocktails-20270213.html"
     },
     {
       "title": "Cupid's Ball",
@@ -3691,6 +4456,21 @@
       "image": null,
       "featured": false,
       "page": "events/public-skating-20270216.html"
+    },
+    {
+      "title": "Opera: Werther (pt 2) Jules Massenet",
+      "date": "2027-02-16",
+      "end_date": null,
+      "start_time": "13:30",
+      "venue": "53 North Restaurant/Stratford Country Club",
+      "address": "53 Romeo Street North, Stratford, ON",
+      "category": "Music",
+      "price": null,
+      "description": "Opera: Werther (pt 2) Jules Massenet — an afternoon opera session at 53 North Restaurant at the Stratford Country Club.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/opera-werther-pt-2-jules-massenet-20270216.html"
     },
     {
       "title": "Teas & Titles",
@@ -3813,6 +4593,21 @@
       "page": "events/slow-stitch-journal-workshop-20270217.html"
     },
     {
+      "title": "The Bunker Open Mic Night",
+      "date": "2027-02-17",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Free",
+      "description": "The Bunker's open mic night — bring a song or a poem, or just listen. Free, drop in.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/the-bunker-open-mic-night-20270217.html"
+    },
+    {
       "title": "Public Skating",
       "date": "2027-02-18",
       "end_date": null,
@@ -3841,6 +4636,21 @@
       "image": null,
       "featured": false,
       "page": "events/settlement-worker-drop-in-hours-20270218.html"
+    },
+    {
+      "title": "Stratford Writes - Writers’ Meeting",
+      "date": "2027-02-18",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Community",
+      "price": "Free",
+      "description": "Stratford Writes writers' meeting at The Bunker, 7-11 PM.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/stratford-writes-writers-meeting-20270218.html"
     },
     {
       "title": "Music of the Movies",
@@ -3916,6 +4726,21 @@
       "image": null,
       "featured": false,
       "page": "events/stratford-warriors-vs-st-thomas-stars-20270220.html"
+    },
+    {
+      "title": "Jazz & Cocktails",
+      "date": "2027-02-20",
+      "end_date": null,
+      "start_time": "21:00",
+      "venue": "The Lost Key",
+      "address": "6 Ontario Street, Stratford, ON",
+      "category": "Music",
+      "price": null,
+      "description": "Jazz & Cocktails at The Lost Key, 9 PM to midnight.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/jazz-cocktails-20270220.html"
     },
     {
       "title": "Broadway and Beyond!",
@@ -4006,6 +4831,21 @@
       "image": null,
       "featured": false,
       "page": "events/six-week-book-club-for-seniors-20270224.html"
+    },
+    {
+      "title": "The Bunker Open Mic Night",
+      "date": "2027-02-24",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Free",
+      "description": "The Bunker's open mic night — bring a song or a poem, or just listen. Free, drop in.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/the-bunker-open-mic-night-20270224.html"
     },
     {
       "title": "Battle of the Sommeliers 3.0",
@@ -4173,6 +5013,21 @@
       "page": "events/the-bunker-comedy-nights-dustin-searcy-aj-bate-20270227.html"
     },
     {
+      "title": "Jazz & Cocktails",
+      "date": "2027-02-27",
+      "end_date": null,
+      "start_time": "21:00",
+      "venue": "The Lost Key",
+      "address": "6 Ontario Street, Stratford, ON",
+      "category": "Music",
+      "price": null,
+      "description": "Jazz & Cocktails at The Lost Key, 9 PM to midnight.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/jazz-cocktails-20270227.html"
+    },
+    {
       "title": "Free Community Breakfast",
       "date": "2027-02-28",
       "end_date": null,
@@ -4308,6 +5163,21 @@
       "page": "events/bibliomake-20270303.html"
     },
     {
+      "title": "The Bunker Open Mic Night",
+      "date": "2027-03-03",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Free",
+      "description": "The Bunker's open mic night — bring a song or a poem, or just listen. Free, drop in.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/the-bunker-open-mic-night-20270303.html"
+    },
+    {
       "title": "Public Skating",
       "date": "2027-03-04",
       "end_date": null,
@@ -4321,6 +5191,21 @@
       "image": null,
       "featured": false,
       "page": "events/public-skating-20270304.html"
+    },
+    {
+      "title": "Jazz Open Jam - Hosted by the Jack Wyndham Trio",
+      "date": "2027-03-04",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Free",
+      "description": "Jazz Open Jam at The Bunker, hosted by the Jack Wyndham Trio.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/jazz-open-jam-hosted-by-the-jack-wyndham-trio-20270304.html"
     },
     {
       "title": "Legacy of Rose McQueen",
@@ -4366,6 +5251,36 @@
       "image": null,
       "featured": false,
       "page": "events/girls-just-wanna-have-fun-music-bingo-20270305.html"
+    },
+    {
+      "title": "Stratford Symphony Orchestra: Venezuelan Songs from Sere Libre (Matinée)",
+      "date": "2027-03-06",
+      "end_date": null,
+      "start_time": "15:00",
+      "venue": "Avondale United Church",
+      "address": "194 Avondale Avenue, Stratford, ON",
+      "category": "Music",
+      "price": null,
+      "description": "The Stratford Symphony Orchestra presents Venezuelan songs from Seré Libre with singer-songwriter Eliana Cuevas at Avondale United Church.",
+      "url": "https://stratfordsymphonyorchestra.app.neoncrm.com/nx/portal/neonevents/events?path=%2Fportal%2Fevents%2F43354",
+      "image": null,
+      "featured": false,
+      "page": "events/stratford-symphony-orchestra-venezuelan-songs-from-sere-libre-matin-e-20270306.html"
+    },
+    {
+      "title": "Stratford Symphony Orchestra: Venezuelan Songs from Sere Libre (Evening)",
+      "date": "2027-03-06",
+      "end_date": null,
+      "start_time": "19:30",
+      "venue": "Avondale United Church",
+      "address": "194 Avondale Avenue, Stratford, ON",
+      "category": "Music",
+      "price": null,
+      "description": "The Stratford Symphony Orchestra presents Venezuelan songs from Seré Libre with singer-songwriter Eliana Cuevas at Avondale United Church.",
+      "url": "https://stratfordsymphonyorchestra.app.neoncrm.com/nx/portal/neonevents/events?path=%2Fportal%2Fevents%2F43354",
+      "image": null,
+      "featured": false,
+      "page": "events/stratford-symphony-orchestra-venezuelan-songs-from-sere-libre-evening-20270306.html"
     },
     {
       "title": "Free Skating",
@@ -4428,6 +5343,21 @@
       "page": "events/public-skating-20270309.html"
     },
     {
+      "title": "The Bunker Open Mic Night",
+      "date": "2027-03-10",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Free",
+      "description": "The Bunker's open mic night — bring a song or a poem, or just listen. Free, drop in.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/the-bunker-open-mic-night-20270310.html"
+    },
+    {
       "title": "Public Skating",
       "date": "2027-03-11",
       "end_date": null,
@@ -4441,6 +5371,21 @@
       "image": null,
       "featured": false,
       "page": "events/public-skating-20270311.html"
+    },
+    {
+      "title": "SWFF Presents: Bring Your Own Vinyl Night",
+      "date": "2027-03-11",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Free",
+      "description": "SWFF presents Bring Your Own Vinyl Night at The Bunker — bring a record to share.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/swff-presents-bring-your-own-vinyl-night-20270311.html"
     },
     {
       "title": "Musical Appreciation with Ann Reynolds",
@@ -4683,6 +5628,21 @@
       "page": "events/free-skating-20270317.html"
     },
     {
+      "title": "The Bunker Open Mic Night",
+      "date": "2027-03-17",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Free",
+      "description": "The Bunker's open mic night — bring a song or a poem, or just listen. Free, drop in.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/the-bunker-open-mic-night-20270317.html"
+    },
+    {
       "title": "March Break Day Camp: Space Adventure",
       "date": "2027-03-18",
       "end_date": null,
@@ -4726,6 +5686,21 @@
       "image": null,
       "featured": false,
       "page": "events/free-skating-20270318.html"
+    },
+    {
+      "title": "Stratford Writes - Writers’ Meeting",
+      "date": "2027-03-18",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Community",
+      "price": "Free",
+      "description": "Stratford Writes writers' meeting at The Bunker, 7-11 PM.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/stratford-writes-writers-meeting-20270318.html"
     },
     {
       "title": "March Break Day Camp: Magical Kingdom",
@@ -4938,6 +5913,21 @@
       "page": "events/bibliomake-20270324.html"
     },
     {
+      "title": "The Bunker Open Mic Night",
+      "date": "2027-03-24",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Free",
+      "description": "The Bunker's open mic night — bring a song or a poem, or just listen. Free, drop in.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/the-bunker-open-mic-night-20270324.html"
+    },
+    {
       "title": "Public Skating",
       "date": "2027-03-25",
       "end_date": null,
@@ -5026,6 +6016,21 @@
       "image": null,
       "featured": false,
       "page": "events/stratford-festival-2027-sneak-peek-a-legendary-season-20270331.html"
+    },
+    {
+      "title": "The Bunker Open Mic Night",
+      "date": "2027-03-31",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Free",
+      "description": "The Bunker's open mic night — bring a song or a poem, or just listen. Free, drop in.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/the-bunker-open-mic-night-20270331.html"
     },
     {
       "title": "Musical Appreciation with Ann Reynolds",
@@ -5146,6 +6151,36 @@
       "image": null,
       "featured": false,
       "page": "events/cyanotype-workshop-20270410.html"
+    },
+    {
+      "title": "Stratford Symphony Orchestra: Special Event, Hearing Pictures at an Exhibition",
+      "date": "2027-04-10",
+      "end_date": null,
+      "start_time": "15:00",
+      "venue": "Avondale United Church",
+      "address": "194 Avondale Avenue, Stratford, ON",
+      "category": "Music",
+      "price": null,
+      "description": "A hybrid concert and science experiment guiding audiences through Mussorgsky's Pictures at an Exhibition with Trevor Copp, ending with an audience vote.",
+      "url": "https://stratfordsymphonyorchestra.app.neoncrm.com/nx/portal/neonevents/events?path=%2Fportal%2Fevents%2F43348",
+      "image": null,
+      "featured": false,
+      "page": "events/stratford-symphony-orchestra-special-event-hearing-pictures-at-an-exhibition-20270410.html"
+    },
+    {
+      "title": "Stratford Symphony Orchestra: Pictures at an Exhibition",
+      "date": "2027-04-10",
+      "end_date": null,
+      "start_time": "19:30",
+      "venue": "Avondale United Church",
+      "address": "194 Avondale Avenue, Stratford, ON",
+      "category": "Music",
+      "price": null,
+      "description": "The Stratford Symphony Orchestra plays Mussorgsky's Pictures at an Exhibition, with works by Boulanger, Grieg and Ravel, at Avondale United Church.",
+      "url": "https://stratfordsymphonyorchestra.app.neoncrm.com/nx/portal/neonevents/events?path=%2Fportal%2Fevents%2F43350",
+      "image": null,
+      "featured": false,
+      "page": "events/stratford-symphony-orchestra-pictures-at-an-exhibition-20270410.html"
     },
     {
       "title": "BiblioMake",
@@ -5403,6 +6438,21 @@
       "page": "events/mary-poppins-20270429.html"
     },
     {
+      "title": "2027 Business LIFT Summit for Women",
+      "date": "2027-04-30",
+      "end_date": null,
+      "start_time": "09:30",
+      "venue": "Best Western Plus The Arden Park Hotel",
+      "address": "552 Ontario Street, Stratford, ON",
+      "category": "Community",
+      "price": null,
+      "description": "The 2027 Business LIFT Summit for Women, presented by Fresh Idea Collective: a full day for women entrepreneurs at the Best Western Arden Park Hotel.",
+      "url": "https://www.instagram.com/p/Df7GJOjRmpe/",
+      "image": null,
+      "featured": false,
+      "page": "events/2027-business-lift-summit-for-women-20270430.html"
+    },
+    {
       "title": "Soundwaves",
       "date": "2027-05-02",
       "end_date": null,
@@ -5478,6 +6528,21 @@
       "page": "events/the-merchant-of-venice-20270508.html"
     },
     {
+      "title": "Stratford Symphony Orchestra: Songs of Stratford",
+      "date": "2027-05-08",
+      "end_date": null,
+      "start_time": "19:30",
+      "venue": "Avondale United Church",
+      "address": "194 Avondale Avenue, Stratford, ON",
+      "category": "Music",
+      "price": null,
+      "description": "The Stratford Symphony Orchestra celebrates conductor William Rowson's 10th season with the premiere of his Songs of Stratford, plus Estacio and Dvorak's Symphony No. 7.",
+      "url": "https://stratfordsymphonyorchestra.app.neoncrm.com/nx/portal/neonevents/events?path=%2Fportal%2Fevents%2F43356",
+      "image": null,
+      "featured": false,
+      "page": "events/stratford-symphony-orchestra-songs-of-stratford-20270508.html"
+    },
+    {
       "title": "Stratford International Literary Festival",
       "date": "2027-05-14",
       "end_date": "2027-05-16",
@@ -5506,6 +6571,21 @@
       "image": null,
       "featured": false,
       "page": "events/abbamania-in-stratford-20270514.html"
+    },
+    {
+      "title": "INNERchamber: Summer Nights",
+      "date": "2027-05-16",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "Factory163",
+      "address": "163 King Street, Stratford, ON",
+      "category": "Music",
+      "price": null,
+      "description": "INNERchamber Season 17 closes with Summer Nights: mezzo-soprano Maria Soulis and the INNERchamber Ensemble play Debussy, Faure and Berlioz at Factory163.",
+      "url": "https://www.innerchamber.ca/summer-nights",
+      "image": null,
+      "featured": false,
+      "page": "events/innerchamber-summer-nights-20270516.html"
     },
     {
       "title": "Teas & Titles",
