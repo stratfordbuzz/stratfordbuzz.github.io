@@ -38,6 +38,19 @@
   .email-card{margin-top:30px;background:linear-gradient(180deg,var(--card),var(--bg2));border:1px solid var(--line);border-radius:var(--radius);padding:24px}
   .email-card .label{font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
   .email-card a{display:inline-block;margin-top:8px;font-size:clamp(1.1rem,4vw,1.45rem);font-weight:800;word-break:break-all}
+  form{margin-top:30px;background:linear-gradient(180deg,var(--card),var(--bg2));border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:grid;gap:16px}
+  form h2{font-size:1.3rem;font-weight:800}
+  label{display:grid;gap:7px;font-size:.9rem;font-weight:600;color:var(--text)}
+  input,select,textarea{background:var(--bg);border:1px solid var(--line);border-radius:10px;color:var(--text);font-family:inherit;font-size:1rem;padding:12px 14px;outline:none;width:100%}
+  input:focus,select:focus,textarea:focus{border-color:var(--gold)}
+  textarea{min-height:150px;resize:vertical}
+  button{background:var(--gold);border:0;border-radius:999px;color:#14100a;cursor:pointer;font-family:inherit;font-size:1rem;font-weight:800;padding:14px 26px;justify-self:start}
+  button:hover{filter:brightness(1.08)}
+  button:disabled{opacity:.55;cursor:wait}
+  .form-status{margin:0;font-size:.95rem}
+  .form-status.ok{color:#8fce9b}
+  .form-status.err{color:#e58aa5}
+  .hp{position:absolute;left:-9999px;opacity:0;height:0;overflow:hidden}
   footer{border-top:1px solid var(--line);background:var(--bg2)}
   .foot-inner{max-width:1060px;margin:0 auto;padding:28px 22px;color:var(--faint);font-size:.85rem}
 </style>
@@ -51,12 +64,59 @@
 <h1>Contact Stratford Buzz</h1>
 <p class="lead"><strong>Stratford Buzz is Stratford owned and operated.</strong></p>
 <p>We're a local, independent community listings page, run right here in Stratford, Ontario — not affiliated with the City of Stratford, Destination Stratford, or the Stratford Festival.</p>
-<p>Got an event we should list, a correction to a listing, or a question about the site? Send us an email and we'll get back to you.</p>
+<p>Got an event we should list, a correction to a listing, or a question about the site? Send us a message below, or email us directly — we'll get back to you.</p>
+<p><strong>We welcome sponsorship opportunities.</strong> If your Stratford business or organization would like to support Stratford Buzz and reach local event-goers, choose "Sponsorship" in the form below or email us — we'd love to hear from you.</p>
+<form id="contact-form" action="https://formsubmit.co/stratfordbuzz@northmail.ca" method="POST">
+<h2>Send us a message</h2>
+<label>Your name<input type="text" name="name" required autocomplete="name"></label>
+<label>Your email<input type="email" name="email" required autocomplete="email"></label>
+<label>Topic
+<select name="topic">
+<option>Event listing</option>
+<option>Correction to a listing</option>
+<option>Sponsorship</option>
+<option>Question about the site</option>
+<option>Other</option>
+</select></label>
+<label>Message<textarea name="message" required></textarea></label>
+<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button type="submit" id="send-btn">Send message</button>
+<p class="form-status" id="form-status" role="status"></p>
+</form>
 <div class="email-card">
 <div class="label">Email us</div>
 <a href="mailto:stratfordbuzz@northmail.ca">stratfordbuzz@northmail.ca</a>
 </div>
 </main>
 <footer><div class="foot-inner">Stratford Buzz is Stratford owned and operated. Contact: <a href="mailto:stratfordbuzz@northmail.ca">stratfordbuzz@northmail.ca</a> · <a href="contact.html">Contact page</a></div></footer>
+<script>
+document.getElementById('contact-form').addEventListener('submit', async function(e){
+  e.preventDefault();
+  var btn=document.getElementById('send-btn'), status=document.getElementById('form-status');
+  var data=Object.fromEntries(new FormData(this));
+  data._subject='Stratford Buzz contact: '+(data.topic||'Message');
+  data._template='table';
+  btn.disabled=true; btn.textContent='Sending…'; status.textContent=''; status.className='form-status';
+  try{
+    var res=await fetch('https://formsubmit.co/ajax/stratfordbuzz@northmail.ca',{
+      method:'POST',
+      headers:{'Content-Type':'application/json','Accept':'application/json'},
+      body:JSON.stringify(data)
+    });
+    var out=await res.json();
+    if(String(out.success)==='true'){
+      status.textContent='Thanks — your message is on its way. We\'ll get back to you soon.';
+      status.classList.add('ok'); this.reset();
+    }else{
+      status.textContent='Hmm, that didn\'t go through. Please email us directly at stratfordbuzz@northmail.ca.';
+      status.classList.add('err');
+    }
+  }catch(err){
+    status.textContent='Hmm, that didn\'t go through. Please email us directly at stratfordbuzz@northmail.ca.';
+    status.classList.add('err');
+  }
+  btn.disabled=false; btn.textContent='Send message';
+});
+</script>
 </body>
 </html>
