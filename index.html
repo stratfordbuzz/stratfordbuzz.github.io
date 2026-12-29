@@ -101,6 +101,12 @@ try{if(localStorage.getItem('buzz-theme')==='dark')document.documentElement.data
   .chip{background:var(--card);color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:.85rem;font-weight:600;cursor:pointer;font-family:inherit}
   .chip:hover{color:var(--text);border-color:var(--gold)}
   .chip.active{background:var(--gold-dim);color:var(--gold-soft);border-color:var(--gold)}
+  .date-range{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+  .date-range label{display:inline-flex;align-items:center;gap:6px;color:var(--muted);font-size:.85rem;font-weight:600}
+  .filters input[type="date"]{background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:999px;padding:8px 12px;font-size:.85rem;font-family:inherit;outline:none}
+  .filters input[type="date"]:focus{border-color:var(--gold)}
+  .filters input[type="date"].active{border-color:var(--gold);color:var(--gold-soft)}
+  .date-clear[hidden]{display:none}
   .cat-row{display:flex;gap:8px;flex-wrap:wrap}
   .cat{background:transparent;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.8rem;font-weight:600;cursor:pointer;font-family:inherit}
   .cat:hover{color:var(--text)}
@@ -183,6 +189,9 @@ try{if(localStorage.getItem('buzz-theme')==='dark')document.documentElement.data
   @media (max-width:640px){
     .meta span{white-space:normal;overflow-wrap:anywhere}
     .filters input[type="search"]{min-width:0;flex:1 1 100%}
+    .date-range{flex:1 1 100%}
+    .date-range label{flex:1 1 140px;min-width:0}
+    .filters input[type="date"]{flex:1;min-width:0}
     img{max-width:100%}
   }
 </style>
@@ -216,6 +225,11 @@ try{if(localStorage.getItem('buzz-theme')==='dark')document.documentElement.data
       <input type="search" id="search" placeholder="Search events, venues, places…" aria-label="Search events">
       <button class="chip" id="chip-today">Today</button>
       <button class="chip" id="chip-weekend">This weekend</button>
+      <div class="date-range" role="group" aria-label="Filter by date range">
+        <label for="date-from">From <input type="date" id="date-from"></label>
+        <label for="date-to">To <input type="date" id="date-to"></label>
+        <button class="chip date-clear" id="date-clear" type="button" hidden>✕ Clear dates</button>
+      </div>
     </div>
     <div class="cat-row" id="cat-row"></div>
   </div>
@@ -254,6 +268,8 @@ let DATA = null;
 let view = "upcoming";
 let catFilter = null;
 let quickFilter = null; // "today" | "weekend" | null
+let dateFrom = ""; // "YYYY-MM-DD" | "" (open-ended)
+let dateTo = "";   // "YYYY-MM-DD" | "" (open-ended)
 let query = "";
 
 const $ = s => document.querySelector(s);
@@ -281,6 +297,24 @@ function eventLive(e, today){
 function eventIsToday(e, today){
   return e.date <= today && (e.end_date || e.date) >= today;
 }
+// Date-range filter: an event matches when its run overlaps [dateFrom, dateTo]
+// (either bound may be open). A multi-day exhibition that started before the
+// range but is still running inside it therefore matches.
+function eventInDateRange(e){
+  if(!dateFrom && !dateTo) return true;
+  const end = e.end_date || e.date;
+  return (!dateFrom || end >= dateFrom) && (!dateTo || e.date <= dateTo);
+}
+// The day heading an event shows under: today for already-running events on
+// the upcoming view, otherwise its start date — but never before the first
+// day of an active date range, so a filtered list's headings all fall inside
+// the range (a long-running show filtered to next week groups under the
+// range's first day, with its full run shown on the card).
+function groupDate(e, today){
+  let key = (view === "upcoming" && e.date < today) ? today : e.date;
+  if(dateFrom && dateFrom > key) key = dateFrom;
+  return key;
+}
 
 function render(){
   const list = $("#list");
@@ -291,10 +325,10 @@ function render(){
   // base ordering — sort by the date the event shows under (today for
   // already-running events), then start time
   if(view === "upcoming"){
-    const eff = e => ((e.date < today ? today : e.date) + (e.start_time || "99"));
+    const eff = e => (groupDate(e, today) + (e.start_time || "99"));
     events.sort((a,b)=> eff(a) < eff(b) ? -1 : 1);
   }
-  else events.sort((a,b)=> b.date.localeCompare(a.date));
+  else events.sort((a,b)=> groupDate(b, today).localeCompare(groupDate(a, today)) || b.date.localeCompare(a.date));
 
   // filters
   if(catFilter === "Free") events = events.filter(e => (e.price||"").toLowerCase() === "free");
@@ -308,13 +342,21 @@ function render(){
       return isWeekend(e.date) || (e.end_date && e.end_date !== e.date && isWeekend(e.end_date));
     });
   }
+  // Date range combines with search/category/Free. It is mutually exclusive
+  // with the Today/This weekend quick filters (all three pick dates), and it
+  // survives tab switches so the same range can be viewed in Past Events.
+  events = events.filter(eventInDateRange);
   if(query){
     const q = query.toLowerCase();
     events = events.filter(e => [e.title, e.venue, e.address, e.description, e.category].join(" ").toLowerCase().includes(q));
   }
 
   if(!events.length){
-    list.innerHTML = '<div class="empty"><h3>Nothing matches that.</h3><p>Try clearing a filter — or check back tomorrow, new listings land daily.</p></div>';
+    const ranged = dateFrom || dateTo;
+    list.innerHTML = '<div class="empty"><h3>Nothing matches that.</h3><p>'
+      + (ranged ? 'No events fall in that date range with the other filters on. Try widening the dates or clearing a filter.'
+                : 'Try clearing a filter — or check back tomorrow, new listings land daily.')
+      + '</p></div>';
     return;
   }
 
@@ -323,7 +365,7 @@ function render(){
   // today and after.
   const groups = {};
   events.forEach(e => {
-    const key = (view === "upcoming" && e.date < today) ? today : e.date;
+    const key = groupDate(e, today);
     (groups[key] = groups[key] || []).push(e);
   });
   const dates = Object.keys(groups).sort((a,b)=> view==="upcoming" ? a.localeCompare(b) : b.localeCompare(a));
@@ -425,16 +467,50 @@ document.querySelectorAll(".tab").forEach(b => b.addEventListener("click", () =>
   window.scrollTo({top: document.querySelector(".controls").offsetTop, behavior:"smooth"});
 }));
 $("#search").addEventListener("input", ev => { query = ev.target.value.trim(); render(); });
+
+function syncDateUI(){
+  $("#date-from").value = dateFrom;
+  $("#date-to").value = dateTo;
+  $("#date-from").classList.toggle("active", !!dateFrom);
+  $("#date-to").classList.toggle("active", !!dateTo);
+  $("#date-clear").hidden = !(dateFrom || dateTo);
+}
+function clearQuickFilter(){
+  quickFilter = null;
+  $("#chip-today").classList.remove("active");
+  $("#chip-weekend").classList.remove("active");
+}
+function clearDateRange(){
+  dateFrom = ""; dateTo = "";
+  syncDateUI();
+}
+function onDateRangeChange(){
+  dateFrom = $("#date-from").value;
+  dateTo = $("#date-to").value;
+  // An inverted range (From after To) is read as the span between the two
+  // dates rather than matching nothing.
+  if(dateFrom && dateTo && dateFrom > dateTo){ const t = dateFrom; dateFrom = dateTo; dateTo = t; }
+  // Picking explicit dates replaces the Today/This weekend quick filter.
+  if(dateFrom || dateTo) clearQuickFilter();
+  syncDateUI();
+  render();
+}
+$("#date-from").addEventListener("change", onDateRangeChange);
+$("#date-to").addEventListener("change", onDateRangeChange);
+$("#date-clear").addEventListener("click", () => { clearDateRange(); render(); });
+
 $("#chip-today").addEventListener("click", ev => {
   quickFilter = quickFilter === "today" ? null : "today";
   $("#chip-weekend").classList.remove("active");
   ev.target.classList.toggle("active", quickFilter === "today");
+  if(quickFilter) clearDateRange();
   render();
 });
 $("#chip-weekend").addEventListener("click", ev => {
   quickFilter = quickFilter === "weekend" ? null : "weekend";
   $("#chip-today").classList.remove("active");
   ev.target.classList.toggle("active", quickFilter === "weekend");
+  if(quickFilter) clearDateRange();
   render();
 });
 </script>
