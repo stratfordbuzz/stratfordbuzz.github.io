@@ -107,6 +107,20 @@ try{if(localStorage.getItem('buzz-theme')==='dark')document.documentElement.data
   .filters input[type="date"]:focus{border-color:var(--gold)}
   .filters input[type="date"].active{border-color:var(--gold);color:var(--gold-soft)}
   .date-clear[hidden]{display:none}
+  .filters-toggle{display:none;font-family:'Inter',sans-serif;font-size:.95rem;font-weight:600;background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:9px 18px;cursor:pointer;align-items:center;gap:8px;transition:all .15s}
+  .filters-toggle:hover{border-color:var(--gold)}
+  .filters-toggle:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+  .filters-badge{background:var(--gold);color:#14100a;border-radius:999px;min-width:20px;height:20px;padding:0 6px;display:inline-flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:800}
+  .filters-badge[hidden]{display:none}
+  @media (max-width:900px){
+    .filters-toggle{display:inline-flex;flex:none}
+    .controls .filters input[type="search"]{min-width:0;flex:1 1 0}
+    .controls:not(.filters-open) .filters .chip,
+    .controls:not(.filters-open) .filters .date-range,
+    .controls:not(.filters-open) .cat-row{display:none}
+    .controls.filters-open .filters .date-range{flex:1 1 100%}
+    .controls.filters-open .filters input[type="search"]{flex:1 1 100%}
+  }
   .cat-row{display:flex;gap:8px;flex-wrap:wrap}
   .cat{background:transparent;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.8rem;font-weight:600;cursor:pointer;font-family:inherit}
   .cat:hover{color:var(--text)}
@@ -221,8 +235,9 @@ try{if(localStorage.getItem('buzz-theme')==='dark')document.documentElement.data
       <a class="tab" href="contact.html">Contact</a>
       <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode">🌙 Dark mode</button>
     </div>
-    <div class="filters">
+    <div class="filters" id="filter-panel">
       <input type="search" id="search" placeholder="Search events, venues, places…" aria-label="Search events">
+      <button class="filters-toggle" id="filters-toggle" type="button" aria-expanded="false" aria-controls="filter-panel cat-row" aria-label="Show filters"><span aria-hidden="true">⚙</span> Filters <span class="filters-badge" id="filters-badge" hidden></span></button>
       <button class="chip" id="chip-today">Today</button>
       <button class="chip" id="chip-weekend">This weekend</button>
       <div class="date-range" role="group" aria-label="Filter by date range">
@@ -317,6 +332,7 @@ function groupDate(e, today){
 }
 
 function render(){
+  updateFiltersBadge();
   const list = $("#list");
   if(!DATA){ list.innerHTML = '<div class="loading">Loading Stratford\'s calendar…</div>'; return; }
   const today = effectiveToday(DATA.today);
@@ -498,6 +514,31 @@ function onDateRangeChange(){
 $("#date-from").addEventListener("change", onDateRangeChange);
 $("#date-to").addEventListener("change", onDateRangeChange);
 $("#date-clear").addEventListener("click", () => { clearDateRange(); render(); });
+
+function updateFiltersBadge(){
+  const n = (catFilter ? 1 : 0) + (quickFilter ? 1 : 0) + ((dateFrom || dateTo) ? 1 : 0);
+  const badge = $("#filters-badge");
+  badge.textContent = n;
+  badge.hidden = n === 0;
+  $("#filters-toggle").setAttribute("aria-label",
+    (document.querySelector(".controls").classList.contains("filters-open") ? "Hide filters" : "Show filters")
+    + (n ? " (" + n + " active)" : ""));
+}
+(function(){
+  const btn = $("#filters-toggle"), controls = document.querySelector(".controls");
+  function set(open){
+    controls.classList.toggle("filters-open", open);
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    updateFiltersBadge();
+  }
+  btn.addEventListener("click", () => set(!controls.classList.contains("filters-open")));
+  document.addEventListener("click", e => {
+    if(controls.classList.contains("filters-open") && !controls.contains(e.target)) set(false);
+  });
+  document.addEventListener("keydown", e => {
+    if(e.key === "Escape" && controls.classList.contains("filters-open")){ set(false); btn.focus(); }
+  });
+})();
 
 $("#chip-today").addEventListener("click", ev => {
   quickFilter = quickFilter === "today" ? null : "today";
