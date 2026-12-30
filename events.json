@@ -1286,7 +1286,7 @@
       "address": "353 McCarthy Road, Stratford, ON",
       "category": "Food",
       "price": "Admission by donation",
-      "description": "Soup's On, presented by Hyde Construction and hosted by the Alzheimer Society Huron Perth: soups from local vendors, a silent auction, kids' activities and live music. Admission by donation; Soupons, the official currency, are 5 for $5. Bring your own spoon!",
+      "description": "The 32nd annual Soup's On, presented by Hyde Construction and hosted by the Alzheimer Society Huron Perth, in support of the Alzheimer Society Huron Perth and United Way Perth-Huron. This year's theme is \"Ladle Legends\": soups from local vendors, a silent auction, a kids' corner with games and face painting, and live music, 11 AM–2 PM. Admission by donation at the door; Soupons, the official currency, are 5 for $5 for soup samples. Bring your own spoon!",
       "url": "https://alzheimer.ca/huronperth/take-action/fundraise-participate/soups",
       "image": null,
       "featured": false,
@@ -3511,6 +3511,21 @@
       "image": null,
       "featured": false,
       "page": "events/community-safety-session-slaaa-55-20270127.html"
+    },
+    {
+      "title": "Safety Sessions",
+      "date": "2027-01-27",
+      "end_date": null,
+      "start_time": "09:00",
+      "venue": "Burnside Agriplex - Community Hall",
+      "address": "353 McCarthy Road, Stratford, ON",
+      "category": "Community",
+      "price": "Free",
+      "description": "A free half-day of safety tips and tricks from the Alzheimer Society Huron Perth, 9 AM–1 PM (coffee and registration 8:30 AM): interactive sessions with local experts on staying safe and secure. Registration via Eventbrite.",
+      "url": "https://alzheimer.ca/huronperth/en/node/3447",
+      "image": null,
+      "featured": false,
+      "page": "events/safety-sessions-20270127.html"
     },
     {
       "title": "Six-Week Book Club for Seniors",
