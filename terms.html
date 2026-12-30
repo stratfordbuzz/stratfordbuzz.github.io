@@ -206,7 +206,7 @@ try{if(localStorage.getItem('buzz-theme')==='dark')document.documentElement.data
 <h2>Using the site</h2>
 <p>You may browse the site and share links to its pages. Please don't misuse the site — for example, by submitting false event information, impersonating an organizer, or trying to disrupt the site or other visitors' use of it. Event descriptions and images remain the property of their respective owners; listings are shown here to help people find the original event.</p>
 <h2>Corrections and removals</h2>
-<p>If a listing is wrong, out of date, or shouldn't be here, tell us. Organizers can ask for an event to be corrected or removed using the <a href="remove-event.html">Remove an Event</a> form, and anyone can reach us through the <a href="contact.html">Contact page</a>. We review requests and update or remove listings where appropriate.</p>
+<p>If a listing is wrong, out of date, or shouldn't be here, tell us. Organizers can ask for an event to be corrected or removed using the <a href="remove-event.html">Remove/Report an Event</a> form — organizers can ask for a removal, and anyone can report a problem with a listing. We review requests and update or remove listings where appropriate.</p>
 <h2>No warranty; use at your own risk</h2>
 <p>The site is provided "as is," without warranties of any kind. Your use of the site, and any decision to attend an event or buy a ticket, is at your own risk. See also our <a href="liability.html">Limitation of Liability</a>.</p>
 <h2>Changes to these terms</h2>
@@ -215,7 +215,7 @@ try{if(localStorage.getItem('buzz-theme')==='dark')document.documentElement.data
 <p>Questions about these terms? Email <a href="mailto:stratfordbuzz@northmail.ca">stratfordbuzz@northmail.ca</a> or use the <a href="contact.html">Contact page</a>.</p>
 </div>
 </main></div>
-<footer><div class="foot-inner">Stratford Buzz is Stratford owned and operated. Contact: <a href="mailto:stratfordbuzz@northmail.ca">stratfordbuzz@northmail.ca</a> · <a href="contact.html">Contact page</a> · <a href="https://www.shopstratford.org" target="_blank" rel="noopener">Shop Stratford</a> · <a href="terms.html">Terms of Use</a> · <a href="liability.html">Limitation of Liability</a> · <a href="remove-event.html">Remove an Event</a></div></footer>
+<footer><div class="foot-inner">Stratford Buzz is Stratford owned and operated. Contact: <a href="mailto:stratfordbuzz@northmail.ca">stratfordbuzz@northmail.ca</a> · <a href="contact.html">Contact page</a> · <a href="https://www.shopstratford.org" target="_blank" rel="noopener">Shop Stratford</a> · <a href="terms.html">Terms of Use</a> · <a href="liability.html">Limitation of Liability</a> · <a href="remove-event.html">Remove/Report an Event</a></div></footer>
 <script>
 fetch('events.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
   var today=new Date(), iso=today.getFullYear()+'-'+String(today.getMonth()+1).padStart(2,'0')+'-'+String(today.getDate()).padStart(2,'0');
