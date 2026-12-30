@@ -2658,6 +2658,21 @@
       "page": "events/six-week-book-club-for-seniors-20270120.html"
     },
     {
+      "title": "Fatigue Risk Management: Our Biggest Risk Has A Heartbeat",
+      "date": "2027-01-20",
+      "end_date": null,
+      "start_time": "13:00",
+      "venue": "The Queen's Cue",
+      "address": "161 Ontario Street, Stratford, ON",
+      "category": "Community",
+      "price": null,
+      "description": "Stratford & District Chamber of Commerce panel, 1-3 PM: a multidisciplinary panel explores fatigue risk management through The Human Dashboard and body fluency, spotting early warning signs of stress and declining capacity.",
+      "url": "https://stratfordchamber.com/event/fatigue-risk-management-our-biggest-risk-has-a-heartbeat",
+      "image": null,
+      "featured": false,
+      "page": "events/fatigue-risk-management-our-biggest-risk-has-a-heartbeat-20270120.html"
+    },
+    {
       "title": "MakerSpace Open Lab",
       "date": "2027-01-20",
       "end_date": null,
@@ -3588,6 +3603,21 @@
       "page": "events/tech-tutor-drop-in-20270127.html"
     },
     {
+      "title": "Business After 5 - The Queen's Cue",
+      "date": "2027-01-27",
+      "end_date": null,
+      "start_time": "17:00",
+      "venue": "The Queen's Cue",
+      "address": "161 Ontario Street, Stratford, ON",
+      "category": "Community",
+      "price": null,
+      "description": "January edition of the Stratford & District Chamber of Commerce Business After 5 networking evening, hosted by The Queen's Cue, 5-7 PM with light refreshments.",
+      "url": "https://stratfordchamber.com/event/business-after-5---the-queens-cue",
+      "image": null,
+      "featured": false,
+      "page": "events/business-after-5-the-queen-s-cue-20270127.html"
+    },
+    {
       "title": "Stratford Chess Club Opening Night",
       "date": "2027-01-27",
       "end_date": null,
@@ -3657,7 +3687,7 @@
       "category": "Community",
       "price": "Free",
       "description": "The Downtown Stratford BIA's monthly morning mix-and-mingle for downtown businesses, hosted in January by Bijou at the Church, 8:30-9:45 AM; RSVP requested and drop-ins welcome.",
-      "url": "https://downtownstratford.ca/members_resources/bia-coffee-club/",
+      "url": "https://stratfordchamber.com/event/bia-coffee-club-bijou-at-the-church",
       "image": null,
       "featured": false,
       "page": "events/bia-coffee-club-20270128.html"
