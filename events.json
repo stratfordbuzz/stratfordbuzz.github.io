@@ -1,7 +1,22 @@
 {
-  "today": "2026-12-29",
-  "generated": "2026-12-29",
+  "today": "2026-12-30",
+  "generated": "2026-12-30",
   "upcoming": [
+    {
+      "title": "TALES & TRAILS: \"The Language of Birds\"",
+      "date": "2026-09-02",
+      "end_date": "2026-12-31",
+      "start_time": null,
+      "venue": "Stratford Perth Museum",
+      "address": "4275 Huron Road, Stratford, ON N5A 6S6",
+      "category": "Family",
+      "price": null,
+      "description": "Story-walk following the pages of The Language of Birds by Jon-Erik Lappano along the museum's Heritage Trails, through December 31.",
+      "url": "https://splibrary.ca/talestrails",
+      "image": null,
+      "featured": false,
+      "page": "events/tales-trails-the-language-of-birds-20260902.html"
+    },
     {
       "title": "COMMON COLLECTIVE: if you lived here, you'd be home by now",
       "date": "2026-10-24",
@@ -91,156 +106,6 @@
       "image": null,
       "featured": false,
       "page": "events/lights-on-stratford-20261218.html"
-    },
-    {
-      "title": "Winter Break Day Camp: Polar Expedition",
-      "date": "2026-12-29",
-      "end_date": null,
-      "start_time": "08:00",
-      "venue": "City of Stratford",
-      "address": null,
-      "category": "Family",
-      "price": "$38/day",
-      "description": "A City of Stratford winter break day camp for ages 4-12 with crafts, games, activities and outdoor sports; camp location is confirmed at registration.",
-      "url": "",
-      "image": null,
-      "featured": false,
-      "page": "events/winter-break-day-camp-polar-expedition-20261229.html"
-    },
-    {
-      "title": "Avon Trail Tuesday Morning Ramble",
-      "date": "2026-12-29",
-      "end_date": null,
-      "start_time": "08:45",
-      "venue": "William Allman Memorial Arena",
-      "address": "15 Morenz Drive, Stratford, ON N5A 1A1",
-      "category": "Sports",
-      "price": null,
-      "description": "A Tuesday morning group ramble with the Avon Trail, meeting at the William Allman Memorial Arena.",
-      "url": "",
-      "image": null,
-      "featured": false,
-      "page": "events/avon-trail-tuesday-morning-ramble-20261229.html"
-    },
-    {
-      "title": "Holiday Game On",
-      "date": "2026-12-29",
-      "end_date": null,
-      "start_time": "13:00",
-      "venue": "Stratford Public Library",
-      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
-      "category": "Family",
-      "price": "Free",
-      "description": "An afternoon of board games, card games and BINGO at the Stratford Public Library, 1:00-3:00 PM. Geared to JK/SK through grade 4, but all welcome; drop in.",
-      "url": "https://splibrary.ca/holiday-game-on",
-      "image": null,
-      "featured": false,
-      "page": "events/holiday-game-on-20261229.html"
-    },
-    {
-      "title": "Game On",
-      "date": "2026-12-29",
-      "end_date": null,
-      "start_time": "13:00",
-      "venue": "Stratford Public Library",
-      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
-      "category": "Family",
-      "price": null,
-      "description": "Game On in the Stratford Public Library auditorium, 1:00–3:00 PM.",
-      "url": "https://splibrary.ca/game-on",
-      "image": null,
-      "featured": false,
-      "page": "events/game-on-20261229.html"
-    },
-    {
-      "title": "Free Skating (Afternoon)",
-      "date": "2026-12-29",
-      "end_date": null,
-      "start_time": "13:15",
-      "venue": "Rotary Complex",
-      "address": "353 McCarthy Road, Stratford, ON",
-      "category": "Sports",
-      "price": "Free",
-      "description": "Free public skating at the Rotary Complex (Rink B).",
-      "url": "https://www.stratford.ca/play-here/facility-rentals/arenas/public-skating/",
-      "image": null,
-      "featured": false,
-      "page": "events/free-skating-afternoon-20261229.html"
-    },
-    {
-      "title": "Little Groovers Video Dance Party",
-      "date": "2026-12-29",
-      "end_date": null,
-      "start_time": "18:00",
-      "venue": "Grayson Mills",
-      "address": "114 Erie St, Stratford, ON N5A 2M4",
-      "category": "Family",
-      "price": "$11.83",
-      "description": "A video dance party for little groovers at Grayson Mills, starting 6:00 PM.",
-      "url": "",
-      "image": null,
-      "featured": false,
-      "page": "events/little-groovers-video-dance-party-20261229.html"
-    },
-    {
-      "title": "Casual Collage Collective",
-      "date": "2026-12-29",
-      "end_date": null,
-      "start_time": "18:00",
-      "venue": "Gallery Stratford",
-      "address": "54 Romeo Street South, Stratford, ON N5A 4S9",
-      "category": "Workshop",
-      "price": "$20/session",
-      "description": "Drop-in collage session at Gallery Stratford, 6:00–7:00 PM, all materials provided; enter through The Shed.",
-      "url": "https://www.gallerystratford.on.ca/events/recovered-light-studio-de-maurice-and-an-century-in-glass-dx93a-wj8me-j5sgt-eppsd-jnxny-hd4t5-bwdae-fnr43-fwsga-najcn-xjxz6-yzbns-6n7g8-enjkc-5sebe-wn7n3-5hh43-7gsgg-zmz63-f7hch-lyb6d-l7z38",
-      "image": null,
-      "featured": false,
-      "page": "events/casual-collage-collective-20261229.html"
-    },
-    {
-      "title": "Paint Night at Chuck's Roadhouse, Stratford",
-      "date": "2026-12-29",
-      "end_date": null,
-      "start_time": "18:30",
-      "venue": "Chuck's Roadhouse Bar & Grill",
-      "address": null,
-      "category": "Workshop",
-      "price": "$35",
-      "description": "Paint & Cocktails paint night painting \"Enchanted Globe\"; step-by-step instruction, all supplies included.",
-      "url": "https://www.facebook.com/events/1883296339755852/",
-      "image": null,
-      "featured": false,
-      "page": "events/paint-night-at-chuck-s-roadhouse-stratford-20261229.html"
-    },
-    {
-      "title": "Women Walking: Stratford | Holiday Leftovers Laps – December 29",
-      "date": "2026-12-29",
-      "end_date": null,
-      "start_time": "19:00",
-      "venue": "Upper Queen's Park",
-      "address": "55 Queen Street, Stratford, ON N5A 4M9",
-      "category": "Community",
-      "price": "Free",
-      "description": "Relaxed 30–40 minute laps around Upper Queen's Park with the Women Walking group, 7:00–8:00 PM; meet at the parking lot beside the children's playground. Free, all ages and abilities.",
-      "url": "https://www.eventbrite.com/e/women-walking-stratford-holiday-leftovers-laps-december-29-tickets-2006732981367",
-      "image": null,
-      "featured": false,
-      "page": "events/women-walking-stratford-holiday-leftovers-laps-december-29-20261229.html"
-    },
-    {
-      "title": "Free Skating (Evening)",
-      "date": "2026-12-29",
-      "end_date": null,
-      "start_time": "19:00",
-      "venue": "William Allman Memorial Arena",
-      "address": null,
-      "category": "Sports",
-      "price": "Free",
-      "description": "Free public skating at the William Allman Memorial Arena.",
-      "url": "https://www.stratford.ca/play-here/facility-rentals/arenas/public-skating/",
-      "image": null,
-      "featured": false,
-      "page": "events/free-skating-evening-20261229.html"
     },
     {
       "title": "Winter Break Day Camp: New Year Celebration",
@@ -1203,6 +1068,21 @@
       "page": "events/makerspace-open-lab-20270107.html"
     },
     {
+      "title": "Student Designed Menu | Student Chef Kerry Coyle",
+      "date": "2027-01-07",
+      "end_date": null,
+      "start_time": "18:45",
+      "venue": "Stratford Chefs School",
+      "address": "136 Ontario Street, Stratford, ON",
+      "category": "Food",
+      "price": "$70 + HST",
+      "description": "Prix-fixe dinner designed and cooked by student chef Kerry Coyle at the Stratford Chefs School; seatings 6:45 and 7 PM, tea and coffee included, optional wine pairing.",
+      "url": "https://www.exploretock.com/stratfordchefsschool/experience/633688/student-designed-menu-student-chef-kerry-coyle-thursday-january-7?date=2027-01-07&size=2&time=19%3A00",
+      "image": null,
+      "featured": false,
+      "page": "events/student-designed-menu-student-chef-kerry-coyle-20270107.html"
+    },
+    {
       "title": "Bradshaws January Sale",
       "date": "2027-01-08",
       "end_date": null,
@@ -1531,6 +1411,21 @@
       "image": null,
       "featured": false,
       "page": "events/pet-portrait-paint-night-20270109.html"
+    },
+    {
+      "title": "Student Designed Menu | Student Chef Logan Kelloway",
+      "date": "2027-01-09",
+      "end_date": null,
+      "start_time": "18:45",
+      "venue": "Stratford Chefs School",
+      "address": "136 Ontario Street, Stratford, ON",
+      "category": "Food",
+      "price": "$70 + HST",
+      "description": "Prix-fixe dinner designed and cooked by student chef Logan Kelloway at the Stratford Chefs School; seatings 6:45 and 7 PM, tea and coffee included, optional wine pairing.",
+      "url": "https://www.exploretock.com/stratfordchefsschool/experience/633799/student-designed-menu-student-chef-logan-kelloway-saturday-january-9?date=2027-01-09&size=2&time=19%3A00",
+      "image": null,
+      "featured": false,
+      "page": "events/student-designed-menu-student-chef-logan-kelloway-20270109.html"
     },
     {
       "title": "Lights on Stratford: Silent Disco Nights",
@@ -1938,6 +1833,21 @@
       "page": "events/just-chillin-paint-event-20270112.html"
     },
     {
+      "title": "Student Designed Menu | Student Chef Kaelan Mick",
+      "date": "2027-01-12",
+      "end_date": null,
+      "start_time": "18:45",
+      "venue": "Stratford Chefs School",
+      "address": "136 Ontario Street, Stratford, ON",
+      "category": "Food",
+      "price": "$70 + HST",
+      "description": "Prix-fixe dinner designed and cooked by student chef Kaelan Mick at the Stratford Chefs School; seatings 6:45 and 7 PM, tea and coffee included, optional wine pairing.",
+      "url": "https://www.exploretock.com/stratfordchefsschool/experience/633806/student-designed-menu-student-chef-kaelan-mick-tues-january-12?date=2027-01-12&size=2&time=19%3A00",
+      "image": null,
+      "featured": false,
+      "page": "events/student-designed-menu-student-chef-kaelan-mick-20270112.html"
+    },
+    {
       "title": "The Say More Club: A Free Introductory Experience",
       "date": "2027-01-13",
       "end_date": null,
@@ -1966,6 +1876,21 @@
       "image": null,
       "featured": false,
       "page": "events/makerspace-open-lab-20270113.html"
+    },
+    {
+      "title": "Kids Kitchen Connection Senior (ages 11 - 13)",
+      "date": "2027-01-13",
+      "end_date": null,
+      "start_time": "16:00",
+      "venue": "The Local Community Food Centre",
+      "address": "612 Erie Street, Stratford, ON N5A 2P1",
+      "category": "Family",
+      "price": "Free",
+      "description": "Free six-week interactive cooking class for ages 11-13, 4-7 PM: kitchen safety, food mapping, creating a recipe and shared meals.",
+      "url": "https://www.eventbrite.ca/e/kids-kitchen-connection-senior-ages-11-13-tickets-2006854734534",
+      "image": null,
+      "featured": false,
+      "page": "events/kids-kitchen-connection-senior-ages-11-13-20270113.html"
     },
     {
       "title": "Kid's Kitchen Connection Senior (ages 11 - 13)",
@@ -2101,6 +2026,21 @@
       "image": null,
       "featured": false,
       "page": "events/makerspace-open-lab-20270114.html"
+    },
+    {
+      "title": "Queer Music Bingo",
+      "date": "2027-01-14",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Starlight",
+      "address": "64 Wellington Street, Stratford, ON",
+      "category": "Community",
+      "price": null,
+      "description": "Campy music-bingo night hosted by Monty Hell at The Starlight, 8-11 PM; reservations recommended.",
+      "url": "https://www.thestarlightstratford.com/live-music/queer-bingo-52xay-j735l-byce7-snt8b-3ghry-292db-dr8a3",
+      "image": null,
+      "featured": false,
+      "page": "events/queer-music-bingo-20270114.html"
     },
     {
       "title": "Canva for Small Business: Breakfast Workshop Series",
@@ -2296,6 +2236,21 @@
       "image": null,
       "featured": false,
       "page": "events/indigenous-arts-and-cultural-learning-series-men-s-talking-circle-18-20270116.html"
+    },
+    {
+      "title": "Student Designed Menu | Student Chef Tyler McGrath",
+      "date": "2027-01-16",
+      "end_date": null,
+      "start_time": "18:45",
+      "venue": "Stratford Chefs School",
+      "address": "136 Ontario Street, Stratford, ON",
+      "category": "Food",
+      "price": "$70 + HST",
+      "description": "Prix-fixe dinner designed and cooked by student chef Tyler McGrath at the Stratford Chefs School; seatings 6:45 and 7 PM, tea and coffee included, optional wine pairing.",
+      "url": "https://www.exploretock.com/stratfordchefsschool/experience/633817/student-designed-menu-student-chef-tyler-mcgrath-saturday-january-16?date=2027-01-16&size=2&time=19%3A00",
+      "image": null,
+      "featured": false,
+      "page": "events/student-designed-menu-student-chef-tyler-mcgrath-20270116.html"
     },
     {
       "title": "Live Music - Double Take",
@@ -2658,6 +2613,21 @@
       "page": "events/pints-pages-20270119.html"
     },
     {
+      "title": "Student Designed Menu | Student Chef Tobias Fernandez-Garcia",
+      "date": "2027-01-19",
+      "end_date": null,
+      "start_time": "18:45",
+      "venue": "Stratford Chefs School",
+      "address": "136 Ontario Street, Stratford, ON",
+      "category": "Food",
+      "price": "$70 + HST",
+      "description": "Prix-fixe dinner designed and cooked by student chef Tobias Fernandez-Garcia at the Stratford Chefs School; seatings 6:45 and 7 PM, tea and coffee included, optional wine pairing.",
+      "url": "https://www.exploretock.com/stratfordchefsschool/experience/633821/student-designed-menu-student-chef-tobias-fernandez-garcia-tues-january-19?date=2027-01-19&size=2&time=19%3A00",
+      "image": null,
+      "featured": false,
+      "page": "events/student-designed-menu-student-chef-tobias-fernandez-garcia-20270119.html"
+    },
+    {
       "title": "Montana's Stratford Trivia Night",
       "date": "2027-01-19",
       "end_date": null,
@@ -2701,6 +2671,21 @@
       "image": null,
       "featured": false,
       "page": "events/makerspace-open-lab-20270120.html"
+    },
+    {
+      "title": "Kids Kitchen Connection Senior (ages 11 - 13)",
+      "date": "2027-01-20",
+      "end_date": null,
+      "start_time": "16:00",
+      "venue": "The Local Community Food Centre",
+      "address": "612 Erie Street, Stratford, ON N5A 2P1",
+      "category": "Family",
+      "price": "Free",
+      "description": "Free six-week interactive cooking class for ages 11-13, 4-7 PM: kitchen safety, food mapping, creating a recipe and shared meals.",
+      "url": "https://www.eventbrite.ca/e/kids-kitchen-connection-senior-ages-11-13-tickets-2006854734534",
+      "image": null,
+      "featured": false,
+      "page": "events/kids-kitchen-connection-senior-ages-11-13-20270120.html"
     },
     {
       "title": "Kid's Kitchen Connection Senior (ages 11 - 13)",
@@ -3138,6 +3123,36 @@
       "page": "events/the-ripple-effect-the-wider-implications-of-intimate-partner-violence-20270123.html"
     },
     {
+      "title": "Student Designed Menu | Student Chef Carlos Moran-Gonzalez",
+      "date": "2027-01-23",
+      "end_date": null,
+      "start_time": "18:45",
+      "venue": "Stratford Chefs School",
+      "address": "136 Ontario Street, Stratford, ON",
+      "category": "Food",
+      "price": "$70 + HST",
+      "description": "Prix-fixe dinner designed and cooked by student chef Carlos Moran-Gonzalez at the Stratford Chefs School; seatings 6:45 and 7 PM, tea and coffee included, optional wine pairing.",
+      "url": "https://www.exploretock.com/stratfordchefsschool/experience/633837/student-designed-menu-student-chef-carlos-moran-gonzalez-sat-january-23?date=2027-01-23&size=2&time=19%3A00",
+      "image": null,
+      "featured": false,
+      "page": "events/student-designed-menu-student-chef-carlos-moran-gonzalez-20270123.html"
+    },
+    {
+      "title": "First World Problems - Saturday Night Live",
+      "date": "2027-01-23",
+      "end_date": null,
+      "start_time": "20:00",
+      "venue": "The Bunker Performance Lounge & Cafe",
+      "address": "104 Wellington Street, Stratford, ON N5A 2L5",
+      "category": "Music",
+      "price": "Pay what you can ($15 recommended)",
+      "description": "Stratford four-piece classic-rock band First World Problems returns to The Bunker for Saturday Night Live; doors 7 PM, show 8 PM.",
+      "url": "https://www.simpletix.com/e/first-world-problems-saturday-night-live-tickets-307390",
+      "image": null,
+      "featured": false,
+      "page": "events/first-world-problems-saturday-night-live-20270123.html"
+    },
+    {
       "title": "John Powers",
       "date": "2027-01-23",
       "end_date": null,
@@ -3468,6 +3483,21 @@
       "page": "events/paint-night-at-chuck-s-roadhouse-stratford-20270126.html"
     },
     {
+      "title": "Student Designed Menu | Student Chef Hunter Chapin",
+      "date": "2027-01-26",
+      "end_date": null,
+      "start_time": "18:45",
+      "venue": "Stratford Chefs School",
+      "address": "136 Ontario Street, Stratford, ON",
+      "category": "Food",
+      "price": "$70 + HST",
+      "description": "Prix-fixe dinner designed and cooked by student chef Hunter Chapin at the Stratford Chefs School; seatings 6:45 and 7 PM, tea and coffee included, optional wine pairing.",
+      "url": "https://www.exploretock.com/stratfordchefsschool/experience/633846/student-designed-menu-student-chef-hunter-chapin-tuesday-january-26?date=2027-01-26&size=2&time=19%3A00",
+      "image": null,
+      "featured": false,
+      "page": "events/student-designed-menu-student-chef-hunter-chapin-20270126.html"
+    },
+    {
       "title": "Community Safety Session (SLAAA 55+)",
       "date": "2027-01-27",
       "end_date": null,
@@ -3498,6 +3528,21 @@
       "page": "events/six-week-book-club-for-seniors-20270127.html"
     },
     {
+      "title": "Kids Kitchen Connection Senior (ages 11 - 13)",
+      "date": "2027-01-27",
+      "end_date": null,
+      "start_time": "16:00",
+      "venue": "The Local Community Food Centre",
+      "address": "612 Erie Street, Stratford, ON N5A 2P1",
+      "category": "Family",
+      "price": "Free",
+      "description": "Free six-week interactive cooking class for ages 11-13, 4-7 PM: kitchen safety, food mapping, creating a recipe and shared meals.",
+      "url": "https://www.eventbrite.ca/e/kids-kitchen-connection-senior-ages-11-13-tickets-2006854734534",
+      "image": null,
+      "featured": false,
+      "page": "events/kids-kitchen-connection-senior-ages-11-13-20270127.html"
+    },
+    {
       "title": "Kid's Kitchen Connection Senior (ages 11 - 13)",
       "date": "2027-01-27",
       "end_date": null,
@@ -3526,6 +3571,21 @@
       "image": null,
       "featured": false,
       "page": "events/tech-tutor-drop-in-20270127.html"
+    },
+    {
+      "title": "Stratford Chess Club Opening Night",
+      "date": "2027-01-27",
+      "end_date": null,
+      "start_time": "17:00",
+      "venue": "Stratford Agriplex",
+      "address": "357 McCarthy Road, Stratford, ON",
+      "category": "Community",
+      "price": "Free",
+      "description": "Opening night for a new Stratford chess club, 5-8 PM; learn, play and meet other players, beginners welcome.",
+      "url": "https://visitstratford.ca/events/stratford-chess-club-opening-night/",
+      "image": null,
+      "featured": false,
+      "page": "events/stratford-chess-club-opening-night-20270127.html"
     },
     {
       "title": "Indigenous Arts and Cultural Learning Series - Painting",
@@ -3631,6 +3691,21 @@
       "image": null,
       "featured": false,
       "page": "events/reading-buddies-20270128.html"
+    },
+    {
+      "title": "Student Designed Menu | Student Chef Francesca Callow",
+      "date": "2027-01-28",
+      "end_date": null,
+      "start_time": "18:45",
+      "venue": "Stratford Chefs School",
+      "address": "136 Ontario Street, Stratford, ON",
+      "category": "Food",
+      "price": "$70 + HST",
+      "description": "Prix-fixe dinner designed and cooked by student chef Francesca Callow at the Stratford Chefs School; seatings 6:45 and 7 PM, tea and coffee included, optional wine pairing.",
+      "url": "https://www.exploretock.com/stratfordchefsschool/experience/633849/student-designed-menu-student-chef-francesca-callow-thursday-january-28?date=2027-01-28&size=2&time=19%3A00",
+      "image": null,
+      "featured": false,
+      "page": "events/student-designed-menu-student-chef-francesca-callow-20270128.html"
     },
     {
       "title": "Poetry Stratford Live",
@@ -3781,6 +3856,21 @@
       "image": null,
       "featured": false,
       "page": "events/bites-banter-the-snowy-edit-20270130.html"
+    },
+    {
+      "title": "Student Designed Menu | Student Chef Mason Dyet",
+      "date": "2027-01-30",
+      "end_date": null,
+      "start_time": "18:45",
+      "venue": "Stratford Chefs School",
+      "address": "136 Ontario Street, Stratford, ON",
+      "category": "Food",
+      "price": "$70 + HST",
+      "description": "Prix-fixe dinner designed and cooked by student chef Mason Dyet at the Stratford Chefs School; seatings 6:45 and 7 PM, tea and coffee included, optional wine pairing.",
+      "url": "https://www.exploretock.com/stratfordchefsschool/experience/633850/student-designed-menu-student-chef-mason-dyet-saturday-january-30?date=2027-01-30&size=2&time=19%3A00",
+      "image": null,
+      "featured": false,
+      "page": "events/student-designed-menu-student-chef-mason-dyet-20270130.html"
     },
     {
       "title": "A Celtic Celebration (Evening)",
@@ -3993,6 +4083,21 @@
       "page": "events/free-skating-20270203.html"
     },
     {
+      "title": "Kids Kitchen Connection Senior (ages 11 - 13)",
+      "date": "2027-02-03",
+      "end_date": null,
+      "start_time": "16:00",
+      "venue": "The Local Community Food Centre",
+      "address": "612 Erie Street, Stratford, ON N5A 2P1",
+      "category": "Family",
+      "price": "Free",
+      "description": "Free six-week interactive cooking class for ages 11-13, 4-7 PM: kitchen safety, food mapping, creating a recipe and shared meals.",
+      "url": "https://www.eventbrite.ca/e/kids-kitchen-connection-senior-ages-11-13-tickets-2006854734534",
+      "image": null,
+      "featured": false,
+      "page": "events/kids-kitchen-connection-senior-ages-11-13-20270203.html"
+    },
+    {
       "title": "Kid's Kitchen Connection Senior (ages 11 - 13)",
       "date": "2027-02-03",
       "end_date": null,
@@ -4126,6 +4231,21 @@
       "image": null,
       "featured": false,
       "page": "events/jazz-open-jam-hosted-by-the-jack-wyndham-trio-20270204.html"
+    },
+    {
+      "title": "Blind Date with a Book",
+      "date": "2027-02-05",
+      "end_date": "2027-02-14",
+      "start_time": null,
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Community",
+      "price": null,
+      "description": "Pick up a paper-wrapped blind-date book, with only the first line as a clue, February 5-14 or while supplies last; ballot inside, draw February 26.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/blind-date-with-a-book-20270205.html"
     },
     {
       "title": "Canva for Small Business: Breakfast Workshop Series",
@@ -4426,6 +4546,21 @@
       "image": null,
       "featured": false,
       "page": "events/six-week-book-club-for-seniors-20270210.html"
+    },
+    {
+      "title": "Kids Kitchen Connection Senior (ages 11 - 13)",
+      "date": "2027-02-10",
+      "end_date": null,
+      "start_time": "16:00",
+      "venue": "The Local Community Food Centre",
+      "address": "612 Erie Street, Stratford, ON N5A 2P1",
+      "category": "Family",
+      "price": "Free",
+      "description": "Free six-week interactive cooking class for ages 11-13, 4-7 PM: kitchen safety, food mapping, creating a recipe and shared meals.",
+      "url": "https://www.eventbrite.ca/e/kids-kitchen-connection-senior-ages-11-13-tickets-2006854734534",
+      "image": null,
+      "featured": false,
+      "page": "events/kids-kitchen-connection-senior-ages-11-13-20270210.html"
     },
     {
       "title": "Kid's Kitchen Connection Senior (ages 11 - 13)",
@@ -4936,6 +5071,21 @@
       "image": null,
       "featured": false,
       "page": "events/six-week-book-club-for-seniors-20270217.html"
+    },
+    {
+      "title": "Kids Kitchen Connection Senior (ages 11 - 13)",
+      "date": "2027-02-17",
+      "end_date": null,
+      "start_time": "16:00",
+      "venue": "The Local Community Food Centre",
+      "address": "612 Erie Street, Stratford, ON N5A 2P1",
+      "category": "Family",
+      "price": "Free",
+      "description": "Free six-week interactive cooking class for ages 11-13, 4-7 PM: kitchen safety, food mapping, creating a recipe and shared meals.",
+      "url": "https://www.eventbrite.ca/e/kids-kitchen-connection-senior-ages-11-13-tickets-2006854734534",
+      "image": null,
+      "featured": false,
+      "page": "events/kids-kitchen-connection-senior-ages-11-13-20270217.html"
     },
     {
       "title": "Kid's Kitchen Connection Senior (ages 11 - 13)",
@@ -5658,6 +5808,21 @@
       "page": "events/jazz-open-jam-hosted-by-the-jack-wyndham-trio-20270304.html"
     },
     {
+      "title": "Leveraging 3D Design for Small Business: Breakfast Workshop Series",
+      "date": "2027-03-05",
+      "end_date": null,
+      "start_time": "09:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Workshop",
+      "price": "Free",
+      "description": "Small-business breakfast workshop on leveraging 3D design, 9-10:30 AM in the library Auditorium.",
+      "url": "https://splibrary.ca/3d-business",
+      "image": null,
+      "featured": false,
+      "page": "events/leveraging-3d-design-for-small-business-breakfast-workshop-series-20270305.html"
+    },
+    {
       "title": "Legacy of Rose McQueen",
       "date": "2027-03-05",
       "end_date": null,
@@ -5821,6 +5986,21 @@
       "image": null,
       "featured": false,
       "page": "events/office-hours-with-adult-learning-20270309.html"
+    },
+    {
+      "title": "Small Business Analytics with Laurie Knechtel",
+      "date": "2027-03-10",
+      "end_date": null,
+      "start_time": "18:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Workshop",
+      "price": "Free",
+      "description": "Track the effectiveness of your online presence: tools and platforms website owners can use to evaluate what is working, 6-8 PM.",
+      "url": "https://splibrary.ca/small-business-analytics",
+      "image": null,
+      "featured": false,
+      "page": "events/small-business-analytics-with-laurie-knechtel-20270310.html"
     },
     {
       "title": "The Bunker Open Mic Night",
@@ -6018,6 +6198,21 @@
       "page": "events/march-break-day-camp-march-madness-20270316.html"
     },
     {
+      "title": "Creative Sparks 2027 Workshops: Acting: The Actor's Craft",
+      "date": "2027-03-16",
+      "end_date": null,
+      "start_time": "09:00",
+      "venue": "Factory 163",
+      "address": "163 King Street, Stratford, ON",
+      "category": "Workshop",
+      "price": "$80-$130",
+      "description": "March Break theatre workshop with Josue Laboucane, 9 AM to 4 PM: games, improv, monologues and scene work.",
+      "url": "https://stratfordoffthewall.com/courses/the-actors-craft-march-break-2027/",
+      "image": null,
+      "featured": false,
+      "page": "events/creative-sparks-2027-workshops-acting-the-actor-s-craft-20270316.html"
+    },
+    {
       "title": "Public Skating",
       "date": "2027-03-16",
       "end_date": null,
@@ -6093,6 +6288,21 @@
       "page": "events/march-break-day-camp-st-patrick-s-day-adventure-20270317.html"
     },
     {
+      "title": "Creative Sparks 2027 Workshops: Improv: A Foundational Skill",
+      "date": "2027-03-17",
+      "end_date": null,
+      "start_time": "09:00",
+      "venue": "Factory 163",
+      "address": "163 King Street, Stratford, ON",
+      "category": "Workshop",
+      "price": "$80-$130",
+      "description": "One-day March Break improv workshop led by Linda Kash, 9 AM to 4 PM, for all experience levels.",
+      "url": "https://stratfordoffthewall.com/courses/a-foundtional-skill-march-break-2027/",
+      "image": null,
+      "featured": false,
+      "page": "events/creative-sparks-2027-workshops-improv-a-foundational-skill-20270317.html"
+    },
+    {
       "title": "Free Skating",
       "date": "2027-03-17",
       "end_date": null,
@@ -6136,6 +6346,21 @@
       "image": null,
       "featured": false,
       "page": "events/march-break-day-camp-space-adventure-20270318.html"
+    },
+    {
+      "title": "Creative Sparks 2027 Workshops: Character Masks: Unmask Your Imagination!",
+      "date": "2027-03-18",
+      "end_date": null,
+      "start_time": "09:00",
+      "venue": "Factory 163",
+      "address": "163 King Street, Stratford, ON",
+      "category": "Workshop",
+      "price": "$80-$130",
+      "description": "Mask-based character creation workshop with Josue Laboucane, 9 AM to 4 PM.",
+      "url": "https://stratfordoffthewall.com/courses/unmask-your-imagination-march-break-2027/",
+      "image": null,
+      "featured": false,
+      "page": "events/creative-sparks-2027-workshops-character-masks-unmask-your-imagination-20270318.html"
     },
     {
       "title": "Public Skating",
@@ -6393,6 +6618,21 @@
       "page": "events/3d-design-20270323.html"
     },
     {
+      "title": "Tax Help for Small Business",
+      "date": "2027-03-24",
+      "end_date": null,
+      "start_time": "18:30",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Workshop",
+      "price": "Free",
+      "description": "Scott Reaume from the CRA on small-business deductions, what to collect all year, and getting the most from every filing, 6:30-8:30 PM. Drop-in.",
+      "url": "https://splibrary.ca/tax-help",
+      "image": null,
+      "featured": false,
+      "page": "events/tax-help-for-small-business-20270324.html"
+    },
+    {
       "title": "BiblioMake",
       "date": "2027-03-24",
       "end_date": null,
@@ -6541,6 +6781,21 @@
       "image": null,
       "featured": false,
       "page": "events/the-bunker-open-mic-night-20270331.html"
+    },
+    {
+      "title": "Leveraging 3D Design for Small Business: Breakfast Workshop Series",
+      "date": "2027-04-02",
+      "end_date": null,
+      "start_time": "09:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Workshop",
+      "price": "Free",
+      "description": "Small-business breakfast workshop on leveraging 3D design, 9-10:30 AM in the library Auditorium.",
+      "url": "https://splibrary.ca/3d-business",
+      "image": null,
+      "featured": false,
+      "page": "events/leveraging-3d-design-for-small-business-breakfast-workshop-series-20270402.html"
     },
     {
       "title": "Musical Appreciation with Ann Reynolds",
@@ -7278,6 +7533,21 @@
       "page": "events/playing-shylock-20270521.html"
     },
     {
+      "title": "Lakeside Arts, Crafts & Artisan Market",
+      "date": "2027-05-21",
+      "end_date": "2027-05-23",
+      "start_time": "10:00",
+      "venue": "Stratford Art in the Park",
+      "address": "Lakeside Drive, Stratford, ON N5A 7S3",
+      "category": "Market",
+      "price": "Free",
+      "description": "Handmade, visual-art and artisan vendor market on Lakeside Drive, 10 AM to 5:30 PM.",
+      "url": "https://www.eventbrite.com/e/lakeside-arts-crafts-artisan-market-tickets-2008189032455",
+      "image": null,
+      "featured": false,
+      "page": "events/lakeside-arts-crafts-artisan-market-20270521.html"
+    },
+    {
       "title": "Chicago",
       "date": "2027-05-24",
       "end_date": "2027-11-07",
@@ -7456,6 +7726,21 @@
       "image": null,
       "featured": false,
       "page": "events/the-vibe-is-on-20270611.html"
+    },
+    {
+      "title": "Avon River Handmade & Visual Arts Fair",
+      "date": "2027-06-11",
+      "end_date": "2027-06-13",
+      "start_time": "10:00",
+      "venue": "Stratford Art in the Park",
+      "address": "Lakeside Drive, Stratford, ON N5A 7S3",
+      "category": "Market",
+      "price": "Free",
+      "description": "Handmade, visual-art and artisan vendor market on Lakeside Drive, 10 AM to 5:30 PM.",
+      "url": "https://www.eventbrite.com/e/avon-river-handmade-visual-arts-fair-tickets-2008189295241",
+      "image": null,
+      "featured": false,
+      "page": "events/avon-river-handmade-visual-arts-fair-20270611.html"
     },
     {
       "title": "Words & Wonders Stratford, Ontario",
@@ -7786,6 +8071,21 @@
       "image": null,
       "featured": false,
       "page": "events/opening-night-hosted-by-mary-walsh-20270708.html"
+    },
+    {
+      "title": "Stratford Summer Craft & Creative Showcase",
+      "date": "2027-07-09",
+      "end_date": "2027-07-11",
+      "start_time": "10:00",
+      "venue": "Stratford Art in the Park",
+      "address": "Lakeside Drive, Stratford, ON N5A 7S3",
+      "category": "Market",
+      "price": "Free",
+      "description": "Handmade, visual-art and artisan vendor market on Lakeside Drive, 10 AM to 5:30 PM.",
+      "url": "https://www.eventbrite.com/e/stratford-summer-craft-creative-showcase-tickets-2008189337367",
+      "image": null,
+      "featured": false,
+      "page": "events/stratford-summer-craft-creative-showcase-20270709.html"
     },
     {
       "title": "Inside the Festival Prop Shop",
@@ -8463,6 +8763,21 @@
       "page": "events/vaudeville-20270812.html"
     },
     {
+      "title": "Lakeside Living, Art & Makers Festival",
+      "date": "2027-08-13",
+      "end_date": "2027-08-15",
+      "start_time": "10:00",
+      "venue": "Stratford Art in the Park",
+      "address": "Lakeside Drive, Stratford, ON N5A 7S3",
+      "category": "Market",
+      "price": "Free",
+      "description": "Handmade, visual-art and artisan vendor market on Lakeside Drive, 10 AM to 5:30 PM.",
+      "url": "https://www.eventbrite.com/e/lakeside-living-art-makers-festival-tickets-2008189383505",
+      "image": null,
+      "featured": false,
+      "page": "events/lakeside-living-art-makers-festival-20270813.html"
+    },
+    {
       "title": "Deaf Theatre with Chris Dodd",
       "date": "2027-08-13",
       "end_date": null,
@@ -8793,6 +9108,21 @@
       "page": "events/comparing-corruption-from-the-stage-to-the-real-world-20270917.html"
     },
     {
+      "title": "Farewell to Summer Artisan & Craft Exhibition",
+      "date": "2027-09-17",
+      "end_date": "2027-09-19",
+      "start_time": "10:00",
+      "venue": "Stratford Art in the Park",
+      "address": "Lakeside Drive, Stratford, ON N5A 7S3",
+      "category": "Market",
+      "price": "Free",
+      "description": "Handmade, visual-art and artisan vendor market on Lakeside Drive, 10 AM to 5:30 PM.",
+      "url": "https://www.eventbrite.com/e/farewell-to-summer-artisan-craft-exhibition-tickets-2008189436664",
+      "image": null,
+      "featured": false,
+      "page": "events/farewell-to-summer-artisan-craft-exhibition-20270917.html"
+    },
+    {
       "title": "Forum Talk: The Taming of the Shrew",
       "date": "2027-09-17",
       "end_date": null,
@@ -9064,6 +9394,156 @@
     }
   ],
   "past": [
+    {
+      "title": "Women Walking: Stratford | Holiday Leftovers Laps – December 29",
+      "date": "2026-12-29",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "Upper Queen's Park",
+      "address": "55 Queen Street, Stratford, ON N5A 4M9",
+      "category": "Community",
+      "price": "Free",
+      "description": "Relaxed 30–40 minute laps around Upper Queen's Park with the Women Walking group, 7:00–8:00 PM; meet at the parking lot beside the children's playground. Free, all ages and abilities.",
+      "url": "https://www.eventbrite.com/e/women-walking-stratford-holiday-leftovers-laps-december-29-tickets-2006732981367",
+      "image": null,
+      "featured": false,
+      "page": "events/women-walking-stratford-holiday-leftovers-laps-december-29-20261229.html"
+    },
+    {
+      "title": "Free Skating (Evening)",
+      "date": "2026-12-29",
+      "end_date": null,
+      "start_time": "19:00",
+      "venue": "William Allman Memorial Arena",
+      "address": null,
+      "category": "Sports",
+      "price": "Free",
+      "description": "Free public skating at the William Allman Memorial Arena.",
+      "url": "https://www.stratford.ca/play-here/facility-rentals/arenas/public-skating/",
+      "image": null,
+      "featured": false,
+      "page": "events/free-skating-evening-20261229.html"
+    },
+    {
+      "title": "Paint Night at Chuck's Roadhouse, Stratford",
+      "date": "2026-12-29",
+      "end_date": null,
+      "start_time": "18:30",
+      "venue": "Chuck's Roadhouse Bar & Grill",
+      "address": null,
+      "category": "Workshop",
+      "price": "$35",
+      "description": "Paint & Cocktails paint night painting \"Enchanted Globe\"; step-by-step instruction, all supplies included.",
+      "url": "https://www.facebook.com/events/1883296339755852/",
+      "image": null,
+      "featured": false,
+      "page": "events/paint-night-at-chuck-s-roadhouse-stratford-20261229.html"
+    },
+    {
+      "title": "Little Groovers Video Dance Party",
+      "date": "2026-12-29",
+      "end_date": null,
+      "start_time": "18:00",
+      "venue": "Grayson Mills",
+      "address": "114 Erie St, Stratford, ON N5A 2M4",
+      "category": "Family",
+      "price": "$11.83",
+      "description": "A video dance party for little groovers at Grayson Mills, starting 6:00 PM.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/little-groovers-video-dance-party-20261229.html"
+    },
+    {
+      "title": "Casual Collage Collective",
+      "date": "2026-12-29",
+      "end_date": null,
+      "start_time": "18:00",
+      "venue": "Gallery Stratford",
+      "address": "54 Romeo Street South, Stratford, ON N5A 4S9",
+      "category": "Workshop",
+      "price": "$20/session",
+      "description": "Drop-in collage session at Gallery Stratford, 6:00–7:00 PM, all materials provided; enter through The Shed.",
+      "url": "https://www.gallerystratford.on.ca/events/recovered-light-studio-de-maurice-and-an-century-in-glass-dx93a-wj8me-j5sgt-eppsd-jnxny-hd4t5-bwdae-fnr43-fwsga-najcn-xjxz6-yzbns-6n7g8-enjkc-5sebe-wn7n3-5hh43-7gsgg-zmz63-f7hch-lyb6d-l7z38",
+      "image": null,
+      "featured": false,
+      "page": "events/casual-collage-collective-20261229.html"
+    },
+    {
+      "title": "Free Skating (Afternoon)",
+      "date": "2026-12-29",
+      "end_date": null,
+      "start_time": "13:15",
+      "venue": "Rotary Complex",
+      "address": "353 McCarthy Road, Stratford, ON",
+      "category": "Sports",
+      "price": "Free",
+      "description": "Free public skating at the Rotary Complex (Rink B).",
+      "url": "https://www.stratford.ca/play-here/facility-rentals/arenas/public-skating/",
+      "image": null,
+      "featured": false,
+      "page": "events/free-skating-afternoon-20261229.html"
+    },
+    {
+      "title": "Holiday Game On",
+      "date": "2026-12-29",
+      "end_date": null,
+      "start_time": "13:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Family",
+      "price": "Free",
+      "description": "An afternoon of board games, card games and BINGO at the Stratford Public Library, 1:00-3:00 PM. Geared to JK/SK through grade 4, but all welcome; drop in.",
+      "url": "https://splibrary.ca/holiday-game-on",
+      "image": null,
+      "featured": false,
+      "page": "events/holiday-game-on-20261229.html"
+    },
+    {
+      "title": "Game On",
+      "date": "2026-12-29",
+      "end_date": null,
+      "start_time": "13:00",
+      "venue": "Stratford Public Library",
+      "address": "19 St. Andrew Street, Stratford, ON N5A 1A2",
+      "category": "Family",
+      "price": null,
+      "description": "Game On in the Stratford Public Library auditorium, 1:00–3:00 PM.",
+      "url": "https://splibrary.ca/game-on",
+      "image": null,
+      "featured": false,
+      "page": "events/game-on-20261229.html"
+    },
+    {
+      "title": "Avon Trail Tuesday Morning Ramble",
+      "date": "2026-12-29",
+      "end_date": null,
+      "start_time": "08:45",
+      "venue": "William Allman Memorial Arena",
+      "address": "15 Morenz Drive, Stratford, ON N5A 1A1",
+      "category": "Sports",
+      "price": null,
+      "description": "A Tuesday morning group ramble with the Avon Trail, meeting at the William Allman Memorial Arena.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/avon-trail-tuesday-morning-ramble-20261229.html"
+    },
+    {
+      "title": "Winter Break Day Camp: Polar Expedition",
+      "date": "2026-12-29",
+      "end_date": null,
+      "start_time": "08:00",
+      "venue": "City of Stratford",
+      "address": null,
+      "category": "Family",
+      "price": "$38/day",
+      "description": "A City of Stratford winter break day camp for ages 4-12 with crafts, games, activities and outdoor sports; camp location is confirmed at registration.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/winter-break-day-camp-polar-expedition-20261229.html"
+    },
     {
       "title": "Chess Knight at SPL",
       "date": "2026-12-28",
