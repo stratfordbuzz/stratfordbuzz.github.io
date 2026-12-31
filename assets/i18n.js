@@ -49,6 +49,8 @@
     "★ Featured Events": "★ Événements en vedette",
     "Featured Events": "Événements en vedette",
     "Blog": "Blogue",
+    "This Week's Blog Post": "Billet de la semaine",
+    "Today's Blog Post": "Billet du jour",
     "Contact": "Contact",
     "🌙 Dark mode": "🌙 Mode sombre",
     "☀️ Light mode": "☀️ Mode clair",
