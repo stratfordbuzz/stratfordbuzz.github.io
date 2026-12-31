@@ -43,14 +43,18 @@ if(window.BUZZ_LANG==='fr')document.documentElement.lang='fr-CA';}catch(e){windo
 <link rel="icon" type="image/jpeg" href="assets/favicon-64.jpg">
 <link rel="preload" as="image" href="assets/hero.jpg" media="(min-width:901px)">
 <link rel="preload" as="image" href="assets/hero-sm.jpg" media="(max-width:900px)">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="assets/inter-latin.woff2">
+<style>@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url('assets/inter-latin.woff2') format('woff2')}
+  .legal h2{margin-top:30px;font-size:1.25rem;font-weight:800;color:var(--text)}
+  .legal ul{margin:12px 0 0 20px;color:var(--muted)}
+  .legal li{margin-top:8px}
+  .updated{margin-top:14px;color:var(--faint);font-size:.92rem;font-weight:600}
+</style>
 <style>
   :root{
     color-scheme:light;
     --bg:#ffffff; --bg2:#f7f5ef; --card:#ffffff; --card2:#f4f0e3;
-    --line:#e4dfd0; --text:#1d1a13; --muted:#5b564a; --faint:#7c7668;
+    --line:#e4dfd0; --text:#1d1a13; --muted:#5b564a; --faint:#665f4f;
     --gold:#c9a227; --gold-soft:#7a5f00; --gold-dim:rgba(201,162,39,.14);
     --desc:#403c33; --lead:#454138; --tagline:#3f3b32;
     --controls-bg:rgba(255,255,255,.94);
@@ -67,7 +71,7 @@ if(window.BUZZ_LANG==='fr')document.documentElement.lang='fr-CA';}catch(e){windo
   html[data-theme="dark"]{
     color-scheme:dark;
     --bg:#0b0d12; --bg2:#10131a; --card:#151924; --card2:#1a1f2d;
-    --line:#262c3d; --text:#ece9e2; --muted:#9aa1b0; --faint:#6b7280;
+    --line:#262c3d; --text:#ece9e2; --muted:#9aa1b0; --faint:#98a0ae;
     --gold:#c9a227; --gold-soft:#e3c766; --gold-dim:rgba(201,162,39,.16);
     --desc:#c9cdd6; --lead:#d8d3c6; --tagline:#d8d3c6;
     --controls-bg:rgba(11,13,18,.92);
@@ -175,11 +179,6 @@ if(window.BUZZ_LANG==='fr')document.documentElement.lang='fr-CA';}catch(e){windo
     .filters input[type="search"]{min-width:0;flex:1 1 100%}
     img{max-width:100%}
   }
-
-  .legal h2{margin-top:30px;font-size:1.25rem;font-weight:800;color:var(--text)}
-  .legal ul{margin:12px 0 0 20px;color:var(--muted)}
-  .legal li{margin-top:8px}
-  .updated{margin-top:14px;color:var(--faint);font-size:.92rem;font-weight:600}
 </style>
 </head>
 <body>
@@ -204,7 +203,7 @@ if(window.BUZZ_LANG==='fr')document.documentElement.lang='fr-CA';}catch(e){windo
 <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode">🌙 Dark mode</button>
       <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Passer au français">Français</button>
 </div></div></div>
-<div class="layout"><aside class="sponsors" aria-label="Sponsors"><h4 class="sponsors-title">Sponsors</h4><div class="sponsor-row"><a href="https://www.jtsfiresecurity.ca" target="_blank" rel="noopener"><img src="assets/sponsor-jts-fire-security.png" alt="JTS Fire &amp; Security" width="396" height="151" loading="lazy" decoding="async"></a><a href="https://mscreations.ca/" target="_blank" rel="noopener"><img src="assets/sponsor-ms-creations.png" alt="MS Creations" width="267" height="140" loading="lazy" decoding="async"></a><a href="https://www.towncriermarketing.ca" target="_blank" rel="noopener"><img src="assets/sponsor-town-crier.png" alt="Town Crier Marketing" width="269" height="128" loading="lazy" decoding="async"></a></div></aside><main>
+<div class="layout"><aside class="sponsors" aria-label="Sponsors"><h2 class="sponsors-title">Sponsors</h2><div class="sponsor-row"><a href="https://www.jtsfiresecurity.ca" target="_blank" rel="noopener"><img src="assets/sponsor-jts-fire-security.png" alt="JTS Fire &amp; Security" width="396" height="151" loading="lazy" decoding="async"></a><a href="https://mscreations.ca/" target="_blank" rel="noopener"><img src="assets/sponsor-ms-creations.png" alt="MS Creations" width="267" height="140" loading="lazy" decoding="async"></a><a href="https://www.towncriermarketing.ca" target="_blank" rel="noopener"><img src="assets/sponsor-town-crier.png" alt="Town Crier Marketing" width="269" height="128" loading="lazy" decoding="async"></a></div></aside><main>
 <h1 class="page-title">Submit an Event</h1>
 <p class="lead">Running something in Stratford? Tell us about it and we'll add it to Stratford Buzz.</p>
 <p>We list events in <strong>Stratford, Ontario</strong> — concerts, theatre, markets, festivals, family activities, workshops, community gatherings, and more. Submissions are <strong>reviewed before listing</strong>, so please give us the details below as accurately as you can, and include a link to the organizer's own event page (tickets, registration, or announcement) if there is one — that's the page we'll link visitors to.</p>

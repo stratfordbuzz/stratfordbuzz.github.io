@@ -44,14 +44,20 @@ if(window.BUZZ_LANG==='fr')document.documentElement.lang='fr-CA';}catch(e){windo
 <link rel="icon" type="image/jpeg" href="assets/favicon-64.jpg">
 <link rel="preload" as="image" href="assets/hero.jpg" media="(min-width:901px)">
 <link rel="preload" as="image" href="assets/hero-sm.jpg" media="(max-width:900px)">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="assets/inter-latin.woff2">
+<style>@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url('assets/inter-latin.woff2') format('woff2')}  #list{min-height:120vh}
+  .hero-meta{min-height:34px}
+  .hero-meta b{display:inline-block;min-width:3ch;text-align:center}
+  #stat-updated{min-width:13ch}
+  .tab .count{display:inline-block;min-width:4.6ch;text-align:left}
+  .cat-row{min-height:32px}
+  .card{content-visibility:auto;contain-intrinsic-size:auto 190px}
+</style>
 <style>
   :root{
     color-scheme:light;
     --bg:#ffffff; --bg2:#f7f5ef; --card:#ffffff; --card2:#f4f0e3;
-    --line:#e4dfd0; --text:#1d1a13; --muted:#5b564a; --faint:#7c7668;
+    --line:#e4dfd0; --text:#1d1a13; --muted:#5b564a; --faint:#665f4f;
     --gold:#c9a227; --gold-soft:#7a5f00; --gold-dim:rgba(201,162,39,.14);
     --desc:#403c33; --lead:#454138; --tagline:#3f3b32;
     --controls-bg:rgba(255,255,255,.94);
@@ -68,7 +74,7 @@ if(window.BUZZ_LANG==='fr')document.documentElement.lang='fr-CA';}catch(e){windo
   html[data-theme="dark"]{
     color-scheme:dark;
     --bg:#0b0d12; --bg2:#10131a; --card:#151924; --card2:#1a1f2d;
-    --line:#262c3d; --text:#ece9e2; --muted:#9aa1b0; --faint:#6b7280;
+    --line:#262c3d; --text:#ece9e2; --muted:#9aa1b0; --faint:#98a0ae;
     --gold:#c9a227; --gold-soft:#e3c766; --gold-dim:rgba(201,162,39,.16);
     --desc:#c9cdd6; --lead:#d8d3c6; --tagline:#d8d3c6;
     --controls-bg:rgba(11,13,18,.92);
@@ -100,7 +106,7 @@ if(window.BUZZ_LANG==='fr')document.documentElement.lang='fr-CA';}catch(e){windo
     .sponsor-row img{width:auto;height:60px}
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
+  html{scroll-behavior:smooth;scrollbar-gutter:stable}
   body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,-apple-system,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
   a{color:var(--gold-soft);text-decoration:none}
   a:hover{text-decoration:underline}
@@ -233,12 +239,12 @@ if(window.BUZZ_LANG==='fr')document.documentElement.lang='fr-CA';}catch(e){windo
   .details-link{display:inline-block;margin-top:12px;font-weight:600;font-size:.9rem}
   .empty{padding:60px 20px;text-align:center;color:var(--muted)}
   .empty h3{font-family:'Inter',system-ui,-apple-system,sans-serif;font-size:1.4rem;color:var(--text);margin-bottom:8px}
-  .loading{padding:60px 20px;text-align:center;color:var(--muted);font-style:italic}
+  .loading{min-height:70vh;padding:60px 20px;text-align:center;color:var(--muted);font-style:italic}
 
   /* ---------- About / footer ---------- */
   footer{border-top:1px solid var(--line);background:var(--bg2)}
   .foot-inner{max-width:1060px;margin:0 auto;padding:40px 22px 46px;display:grid;gap:26px}
-  .foot-inner h4{font-family:'Inter',system-ui,-apple-system,sans-serif;font-size:1.15rem;margin-bottom:8px}
+  .foot-inner h2{font-family:'Inter',system-ui,-apple-system,sans-serif;font-size:1.15rem;margin-bottom:8px}
   .foot-inner p,.foot-inner li{color:var(--muted);font-size:.9rem}
   .foot-inner ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px 18px}
   .foot-inner .fine{color:var(--faint);font-size:.82rem}
@@ -318,11 +324,11 @@ if(window.BUZZ_LANG==='fr')document.documentElement.lang='fr-CA';}catch(e){windo
         <button class="chip date-clear" id="date-clear" type="button" hidden>✕ Clear dates</button>
       </div>
     </div>
-    <div class="cat-row" id="cat-row"></div>
+    <div class="cat-row" id="cat-row"><button class="cat active" data-cat="">All</button><button class="cat" data-cat="Music">Music</button><button class="cat" data-cat="Theatre">Theatre</button><button class="cat" data-cat="Festival">Festival</button><button class="cat" data-cat="Market">Market</button><button class="cat" data-cat="Workshop">Workshop</button><button class="cat" data-cat="Community">Community</button><button class="cat" data-cat="Sports">Sports</button><button class="cat" data-cat="Family">Family</button><button class="cat" data-cat="Food">Food</button><button class="cat" data-cat="Free">Free</button></div>
   </div>
 </div>
 
-<div class="layout"><aside class="sponsors" aria-label="Sponsors"><h4 class="sponsors-title">Sponsors</h4><div class="sponsor-row"><a href="https://www.jtsfiresecurity.ca" target="_blank" rel="noopener"><img src="assets/sponsor-jts-fire-security.png" alt="JTS Fire &amp; Security" width="396" height="151" loading="lazy" decoding="async"></a><a href="https://mscreations.ca/" target="_blank" rel="noopener"><img src="assets/sponsor-ms-creations.png" alt="MS Creations" width="267" height="140" loading="lazy" decoding="async"></a><a href="https://www.towncriermarketing.ca" target="_blank" rel="noopener"><img src="assets/sponsor-town-crier.png" alt="Town Crier Marketing" width="269" height="128" loading="lazy" decoding="async"></a></div></aside><main><section class="cal-panel" id="cal-panel" aria-label="Month At a Glance calendar" hidden><div class="cal-head"><h2 id="cal-title">Month At a Glance</h2><button class="cal-nav" id="cal-prev" type="button" aria-label="Previous month">‹</button><button class="cal-nav" id="cal-next" type="button" aria-label="Next month">›</button><button class="cal-close" id="cal-close" type="button">✕ Close</button></div><div class="cal-grid" id="cal-grid" role="group" aria-label="Days of the month"></div><div class="cal-foot"><span id="cal-status">Showing the whole month — pick a day to narrow it down.</span><span class="cal-actions"><button class="chip" id="cal-whole" type="button" aria-pressed="true">Show Whole Month</button><button class="chip" id="cal-clear" type="button" hidden>✕ Clear day</button></span></div></section><div id="list"><div class="loading">Loading Stratford's calendar…</div></div></main></div>
+<div class="layout"><aside class="sponsors" aria-label="Sponsors"><h2 class="sponsors-title">Sponsors</h2><div class="sponsor-row"><a href="https://www.jtsfiresecurity.ca" target="_blank" rel="noopener"><img src="assets/sponsor-jts-fire-security.png" alt="JTS Fire &amp; Security" width="396" height="151" loading="lazy" decoding="async"></a><a href="https://mscreations.ca/" target="_blank" rel="noopener"><img src="assets/sponsor-ms-creations.png" alt="MS Creations" width="267" height="140" loading="lazy" decoding="async"></a><a href="https://www.towncriermarketing.ca" target="_blank" rel="noopener"><img src="assets/sponsor-town-crier.png" alt="Town Crier Marketing" width="269" height="128" loading="lazy" decoding="async"></a></div></aside><main><section class="cal-panel" id="cal-panel" aria-label="Month At a Glance calendar" hidden><div class="cal-head"><h2 id="cal-title">Month At a Glance</h2><button class="cal-nav" id="cal-prev" type="button" aria-label="Previous month">‹</button><button class="cal-nav" id="cal-next" type="button" aria-label="Next month">›</button><button class="cal-close" id="cal-close" type="button">✕ Close</button></div><div class="cal-grid" id="cal-grid" role="group" aria-label="Days of the month"></div><div class="cal-foot"><span id="cal-status">Showing the whole month — pick a day to narrow it down.</span><span class="cal-actions"><button class="chip" id="cal-whole" type="button" aria-pressed="true">Show Whole Month</button><button class="chip" id="cal-clear" type="button" hidden>✕ Clear day</button></span></div></section><div id="list"><div class="loading">Loading Stratford's calendar…</div></div></main></div>
 
 <footer>
   <div class="foot-inner">
@@ -331,7 +337,7 @@ if(window.BUZZ_LANG==='fr')document.documentElement.lang='fr-CA';}catch(e){windo
       <div><b>Stratford Buzz</b><br><span style="color:var(--muted);font-size:.88rem">The swan city, out and about.</span></div>
     </div>
     <div>
-      <h4>Where the listings come from</h4>
+      <h2>Where the listings come from</h2>
       <p>Events are gathered daily from Stratford's own sources and checked against the organizer's page before they appear here. Every listing has its own detail page here on Stratford Buzz, and each one links out to the organizer's real event page — tickets, times and details live with the organizer, so please confirm there before you head out.</p>
       <ul style="margin-top:10px">
         <li><a href="https://visitstratford.ca/calendar/" target="_blank" rel="noopener">Destination Stratford</a></li>
@@ -358,6 +364,7 @@ let quickFilter = null; // "today" | "weekend" | null
 let dateFrom = ""; // "YYYY-MM-DD" | "" (open-ended)
 let dateTo = "";   // "YYYY-MM-DD" | "" (open-ended)
 let query = "";
+let renderLimit = 80; // chunked rendering: first 80 cards, more on scroll (DOM size)
 let calOpen = false;
 let calDay = ""; // selected day "YYYY-MM-DD" | ""
 let calWholeMonth = false; // whole displayed month selected (default on open)
@@ -468,8 +475,9 @@ function render(){
   if(calWholeMonth && !calDay && calMonth){
     let mhtml = '<div class="day-head"><h2>'+esc(fmtMonth(calMonth))+'</h2>'
       + '<span class="day-sub">'+events.length+' event'+(events.length>1?'s':'')+'</span></div><div class="cards">';
-    events.forEach(e => { mhtml += cardHTML(e, today, view, groupDate(e, today)); });
-    list.innerHTML = mhtml + '</div>';
+    events.slice(0, renderLimit).forEach(e => { mhtml += cardHTML(e, today, view, groupDate(e, today)); });
+    list.innerHTML = mhtml + '</div>' + (events.length > renderLimit ? '<div id="more-sentinel" style="min-height:40px"></div>' : '');
+    watchSentinel();
     return;
   }
 
@@ -484,19 +492,32 @@ function render(){
   const dates = Object.keys(groups).sort((a,b)=> view==="upcoming" ? a.localeCompare(b) : b.localeCompare(a));
 
   let html = "";
+  let shownCards = 0;
   dates.forEach(date => {
-    const dayEvents = groups[date];
+    if(shownCards >= renderLimit) return;
+    const dayEvents = groups[date].slice(0, renderLimit - shownCards);
+    shownCards += dayEvents.length;
     const isToday = date === today;
     const isWknd = isWeekend(date);
     html += '<div class="day-head"><h2>'+esc(fmtDay(date))+'</h2>'
       + (isToday ? '<span class="today-badge">Today</span>' : '')
       + (isWknd && !isToday ? '<span class="weekend-badge">Weekend</span>' : '')
-      + '<span class="day-sub">'+dayEvents.length+' event'+(dayEvents.length>1?'s':'')+'</span></div>';
+      + '<span class="day-sub">'+groups[date].length+' event'+(groups[date].length>1?'s':'')+'</span></div>';
     html += '<div class="cards">';
     dayEvents.forEach(e => { html += cardHTML(e, today, view, date); });
     html += '</div>';
   });
-  list.innerHTML = html;
+  list.innerHTML = html + (events.length > renderLimit ? '<div id="more-sentinel" style="min-height:40px"></div>' : '');
+  watchSentinel();
+}
+function watchSentinel(){
+  const el = document.getElementById("more-sentinel");
+  if(!el) return;
+  if(!("IntersectionObserver" in window)){ renderLimit = Infinity; render(); return; }
+  const io = new IntersectionObserver(en => {
+    if(en.some(x => x.isIntersecting)){ io.disconnect(); renderLimit += 120; render(); }
+  }, {rootMargin: "1200px"});
+  io.observe(el);
 }
 
 function cardHTML(e, today, view, groupDate){
@@ -528,7 +549,7 @@ function cardHTML(e, today, view, groupDate){
     + (ended ? '<span class="pill">Ended</span>' : '')
     + '</div>'
     + (e.description ? '<p class="desc">'+esc(e.description)+'</p>' : '')
-    + '<a class="details-link" href="'+esc(detailURL(e))+'">Event details →</a>'
+    + '<a class="details-link" href="'+esc(detailURL(e))+'" aria-label="Event details: '+esc(e.title)+'">Event details →</a>'
     + '</div></article>';
 }
 
@@ -559,6 +580,7 @@ function updateStats(){
   $("#count-past").textContent = "("+DATA.past.length+")";
 }
 
+renderCats();
 fetch(window.BUZZ_LANG==='fr'?"events-fr.json":"events.json", {cache: "no-cache"}).then(r => r.json()).then(data => {
   DATA = data;
   updateStats(); renderCats(); render();
