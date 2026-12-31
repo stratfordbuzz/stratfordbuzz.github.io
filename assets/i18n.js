@@ -52,6 +52,8 @@
     "This Week's Blog Post": "Billet de la semaine",
     "Today's Blog Post": "Billet du jour",
     "Contact": "Contact",
+    "Resources": "Ressources",
+    "Local Resources": "Ressources locales",
     "🌙 Dark mode": "🌙 Mode sombre",
     "☀️ Light mode": "☀️ Mode clair",
     "Switch to dark mode": "Passer au mode sombre",
