@@ -753,6 +753,21 @@
       "page": "events/makerspace-open-lab-20270104.html"
     },
     {
+      "title": "Community Meal at The Local",
+      "date": "2027-01-04",
+      "end_date": null,
+      "start_time": "16:30",
+      "venue": "The Local Community Food Centre",
+      "address": "612 Erie Street, Stratford, ON N5A 2P1",
+      "category": "Community",
+      "price": "Free",
+      "description": "Free Monday community dinner at The Local Community Food Centre, 4:30-6 PM, open to everyone with no registration needed. The low-cost Community Access Market runs alongside, 4-6 PM.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/community-meal-at-the-local-20270104.html"
+    },
+    {
       "title": "Staff Meal Mondays",
       "date": "2027-01-04",
       "end_date": null,
@@ -1126,6 +1141,21 @@
       "image": null,
       "featured": false,
       "page": "events/chair-yoga-20270108.html"
+    },
+    {
+      "title": "Market Cafe Lunch at The Local",
+      "date": "2027-01-08",
+      "end_date": null,
+      "start_time": "11:00",
+      "venue": "The Local Community Food Centre",
+      "address": "612 Erie Street, Stratford, ON N5A 2P1",
+      "category": "Community",
+      "price": "Free",
+      "description": "Free Friday Market Cafe lunch at The Local Community Food Centre, 11 AM-1 PM, open to everyone with no registration needed. The low-cost Community Access Market runs at the same time.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/market-cafe-lunch-at-the-local-20270108.html"
     },
     {
       "title": "Justin Bieber: Steps to Stardom- VIP Exhibit Tour",
@@ -1591,6 +1621,21 @@
       "image": null,
       "featured": false,
       "page": "events/makerspace-open-lab-20270111.html"
+    },
+    {
+      "title": "Community Meal at The Local",
+      "date": "2027-01-11",
+      "end_date": null,
+      "start_time": "16:30",
+      "venue": "The Local Community Food Centre",
+      "address": "612 Erie Street, Stratford, ON N5A 2P1",
+      "category": "Community",
+      "price": "Free",
+      "description": "Free Monday community dinner at The Local Community Food Centre, 4:30-6 PM, open to everyone with no registration needed. The low-cost Community Access Market runs alongside, 4-6 PM.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/community-meal-at-the-local-20270111.html"
     },
     {
       "title": "Staff Meal Mondays",
@@ -2073,6 +2118,21 @@
       "page": "events/introductory-mahjong-slaaa-55-20270115.html"
     },
     {
+      "title": "Market Cafe Lunch at The Local",
+      "date": "2027-01-15",
+      "end_date": null,
+      "start_time": "11:00",
+      "venue": "The Local Community Food Centre",
+      "address": "612 Erie Street, Stratford, ON N5A 2P1",
+      "category": "Community",
+      "price": "Free",
+      "description": "Free Friday Market Cafe lunch at The Local Community Food Centre, 11 AM-1 PM, open to everyone with no registration needed. The low-cost Community Access Market runs at the same time.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/market-cafe-lunch-at-the-local-20270115.html"
+    },
+    {
       "title": "KatFight Keys",
       "date": "2027-01-15",
       "end_date": null,
@@ -2433,6 +2493,21 @@
       "page": "events/makerspace-open-lab-20270118.html"
     },
     {
+      "title": "Community Meal at The Local",
+      "date": "2027-01-18",
+      "end_date": null,
+      "start_time": "16:30",
+      "venue": "The Local Community Food Centre",
+      "address": "612 Erie Street, Stratford, ON N5A 2P1",
+      "category": "Community",
+      "price": "Free",
+      "description": "Free Monday community dinner at The Local Community Food Centre, 4:30-6 PM, open to everyone with no registration needed. The low-cost Community Access Market runs alongside, 4-6 PM.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/community-meal-at-the-local-20270118.html"
+    },
+    {
       "title": "Staff Meal Mondays",
       "date": "2027-01-18",
       "end_date": null,
@@ -2763,21 +2838,6 @@
       "page": "events/dotable-mandalas-20270120.html"
     },
     {
-      "title": "Indigenous Arts and Cultural Learning Series - Bone Chokers",
-      "date": "2027-01-20",
-      "end_date": null,
-      "start_time": "18:00",
-      "venue": "Falstaff Family Centre",
-      "address": "35 Waterloo Street North, Stratford, ON N5A 5H6",
-      "category": "Community",
-      "price": "Free",
-      "description": "A free Indigenous arts and cultural learning workshop on bone chokers, led by Knowledge Carrier Christin Dennis.",
-      "url": "https://www.eventbrite.ca/e/indigenous-arts-and-cultural-learning-series-bone-chokers-tickets-2006415126655",
-      "image": null,
-      "featured": false,
-      "page": "events/indigenous-arts-and-cultural-learning-series-bone-chokers-20270120.html"
-    },
-    {
       "title": "Bijou Kenya Fundraiser",
       "date": "2027-01-20",
       "end_date": null,
@@ -2791,6 +2851,21 @@
       "image": null,
       "featured": false,
       "page": "events/bijou-kenya-fundraiser-20270120.html"
+    },
+    {
+      "title": "Indigenous Arts and Cultural Learning Series - Bone Chokers",
+      "date": "2027-01-20",
+      "end_date": null,
+      "start_time": "18:00",
+      "venue": "Falstaff Family Centre",
+      "address": "35 Waterloo Street North, Stratford, ON N5A 5H6",
+      "category": "Community",
+      "price": "Free",
+      "description": "A free Indigenous arts and cultural learning workshop on bone chokers, led by Knowledge Carrier Christin Dennis.",
+      "url": "https://www.eventbrite.ca/e/indigenous-arts-and-cultural-learning-series-bone-chokers-tickets-2006415126655",
+      "image": null,
+      "featured": false,
+      "page": "events/indigenous-arts-and-cultural-learning-series-bone-chokers-20270120.html"
     },
     {
       "title": "AI for Everyday",
@@ -2956,6 +3031,21 @@
       "image": null,
       "featured": false,
       "page": "events/introductory-mahjong-slaaa-55-20270122.html"
+    },
+    {
+      "title": "Market Cafe Lunch at The Local",
+      "date": "2027-01-22",
+      "end_date": null,
+      "start_time": "11:00",
+      "venue": "The Local Community Food Centre",
+      "address": "612 Erie Street, Stratford, ON N5A 2P1",
+      "category": "Community",
+      "price": "Free",
+      "description": "Free Friday Market Cafe lunch at The Local Community Food Centre, 11 AM-1 PM, open to everyone with no registration needed. The low-cost Community Access Market runs at the same time.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/market-cafe-lunch-at-the-local-20270122.html"
     },
     {
       "title": "Yuk Yuk's Dinner and Show",
@@ -3361,6 +3451,21 @@
       "image": null,
       "featured": false,
       "page": "events/makerspace-open-lab-20270125.html"
+    },
+    {
+      "title": "Community Meal at The Local",
+      "date": "2027-01-25",
+      "end_date": null,
+      "start_time": "16:30",
+      "venue": "The Local Community Food Centre",
+      "address": "612 Erie Street, Stratford, ON N5A 2P1",
+      "category": "Community",
+      "price": "Free",
+      "description": "Free Monday community dinner at The Local Community Food Centre, 4:30-6 PM, open to everyone with no registration needed. The low-cost Community Access Market runs alongside, 4-6 PM.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/community-meal-at-the-local-20270125.html"
     },
     {
       "title": "Wine 101: Wine Grapes and Styles",
@@ -3781,6 +3886,21 @@
       "image": null,
       "featured": false,
       "page": "events/poetry-stratford-live-20270128.html"
+    },
+    {
+      "title": "Market Cafe Lunch at The Local",
+      "date": "2027-01-29",
+      "end_date": null,
+      "start_time": "11:00",
+      "venue": "The Local Community Food Centre",
+      "address": "612 Erie Street, Stratford, ON N5A 2P1",
+      "category": "Community",
+      "price": "Free",
+      "description": "Free Friday Market Cafe lunch at The Local Community Food Centre, 11 AM-1 PM, open to everyone with no registration needed. The low-cost Community Access Market runs at the same time.",
+      "url": "",
+      "image": null,
+      "featured": false,
+      "page": "events/market-cafe-lunch-at-the-local-20270129.html"
     },
     {
       "title": "Candlelight: Vivaldi's Four Seasons",

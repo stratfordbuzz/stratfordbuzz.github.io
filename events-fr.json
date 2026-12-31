@@ -853,6 +853,23 @@
    "price_en": "Free"
   },
   {
+   "title": "Repas communautaire au Local",
+   "date": "2027-01-04",
+   "end_date": null,
+   "start_time": "16:30",
+   "venue": "Centre alimentaire communautaire The Local",
+   "address": "612 Erie Street, Stratford, ON N5A 2P1",
+   "category": "Communauté",
+   "price": "Gratuit",
+   "description": "Souper communautaire gratuit du lundi au Local Community Food Centre, de 16 h 30 à 18 h, ouvert à tout le monde sans inscription. Le marché communautaire à bas prix (Community Access Market) a lieu en même temps, de 16 h à 18 h.",
+   "url": "",
+   "image": null,
+   "featured": false,
+   "page": "events/community-meal-at-the-local-20270104.html",
+   "category_en": "Community",
+   "price_en": "Free"
+  },
+  {
    "title": "Lundis du repas du personnel",
    "date": "2027-01-04",
    "end_date": null,
@@ -1276,6 +1293,23 @@
    "page": "events/chair-yoga-20270108.html",
    "category_en": "Community",
    "price_en": null
+  },
+  {
+   "title": "Dîner Market Cafe au Local",
+   "date": "2027-01-08",
+   "end_date": null,
+   "start_time": "11:00",
+   "venue": "Centre alimentaire communautaire The Local",
+   "address": "612 Erie Street, Stratford, ON N5A 2P1",
+   "category": "Communauté",
+   "price": "Gratuit",
+   "description": "Dîner Market Cafe gratuit du vendredi au Local Community Food Centre, de 11 h à 13 h, ouvert à tout le monde sans inscription. Le marché communautaire à bas prix (Community Access Market) a lieu en même temps.",
+   "url": "",
+   "image": null,
+   "featured": false,
+   "page": "events/market-cafe-lunch-at-the-local-20270108.html",
+   "category_en": "Community",
+   "price_en": "Free"
   },
   {
    "title": "Justin Bieber : Steps to Stardom- visite VIP de l'exposition",
@@ -1802,6 +1836,23 @@
    "featured": false,
    "page": "events/makerspace-open-lab-20270111.html",
    "category_en": "Workshop",
+   "price_en": "Free"
+  },
+  {
+   "title": "Repas communautaire au Local",
+   "date": "2027-01-11",
+   "end_date": null,
+   "start_time": "16:30",
+   "venue": "Centre alimentaire communautaire The Local",
+   "address": "612 Erie Street, Stratford, ON N5A 2P1",
+   "category": "Communauté",
+   "price": "Gratuit",
+   "description": "Souper communautaire gratuit du lundi au Local Community Food Centre, de 16 h 30 à 18 h, ouvert à tout le monde sans inscription. Le marché communautaire à bas prix (Community Access Market) a lieu en même temps, de 16 h à 18 h.",
+   "url": "",
+   "image": null,
+   "featured": false,
+   "page": "events/community-meal-at-the-local-20270111.html",
+   "category_en": "Community",
    "price_en": "Free"
   },
   {
@@ -2349,6 +2400,23 @@
    "price_en": "Free for members; $5 non-members"
   },
   {
+   "title": "Dîner Market Cafe au Local",
+   "date": "2027-01-15",
+   "end_date": null,
+   "start_time": "11:00",
+   "venue": "Centre alimentaire communautaire The Local",
+   "address": "612 Erie Street, Stratford, ON N5A 2P1",
+   "category": "Communauté",
+   "price": "Gratuit",
+   "description": "Dîner Market Cafe gratuit du vendredi au Local Community Food Centre, de 11 h à 13 h, ouvert à tout le monde sans inscription. Le marché communautaire à bas prix (Community Access Market) a lieu en même temps.",
+   "url": "",
+   "image": null,
+   "featured": false,
+   "page": "events/market-cafe-lunch-at-the-local-20270115.html",
+   "category_en": "Community",
+   "price_en": "Free"
+  },
+  {
    "title": "KatFight Keys",
    "date": "2027-01-15",
    "end_date": null,
@@ -2757,6 +2825,23 @@
    "price_en": "Free"
   },
   {
+   "title": "Repas communautaire au Local",
+   "date": "2027-01-18",
+   "end_date": null,
+   "start_time": "16:30",
+   "venue": "Centre alimentaire communautaire The Local",
+   "address": "612 Erie Street, Stratford, ON N5A 2P1",
+   "category": "Communauté",
+   "price": "Gratuit",
+   "description": "Souper communautaire gratuit du lundi au Local Community Food Centre, de 16 h 30 à 18 h, ouvert à tout le monde sans inscription. Le marché communautaire à bas prix (Community Access Market) a lieu en même temps, de 16 h à 18 h.",
+   "url": "",
+   "image": null,
+   "featured": false,
+   "page": "events/community-meal-at-the-local-20270118.html",
+   "category_en": "Community",
+   "price_en": "Free"
+  },
+  {
    "title": "Lundis du repas du personnel",
    "date": "2027-01-18",
    "end_date": null,
@@ -3131,23 +3216,6 @@
    "price_en": null
   },
   {
-   "title": "Série d'apprentissage des arts et de la culture autochtones - Ras-de-cou en os",
-   "date": "2027-01-20",
-   "end_date": null,
-   "start_time": "18:00",
-   "venue": "Centre familial Falstaff",
-   "address": "35 Waterloo Street North, Stratford, ON N5A 5H6",
-   "category": "Communauté",
-   "price": "Gratuit",
-   "description": "Un atelier gratuit d'apprentissage des arts et de la culture autochtones sur les colliers ras-du-cou en os, animé par Christin Dennis, Knowledge Carrier.",
-   "url": "https://www.eventbrite.ca/e/indigenous-arts-and-cultural-learning-series-bone-chokers-tickets-2006415126655",
-   "image": null,
-   "featured": false,
-   "page": "events/indigenous-arts-and-cultural-learning-series-bone-chokers-20270120.html",
-   "category_en": "Community",
-   "price_en": "Free"
-  },
-  {
    "title": "Collecte de fonds Bijou pour le Kenya",
    "date": "2027-01-20",
    "end_date": null,
@@ -3163,6 +3231,23 @@
    "page": "events/bijou-kenya-fundraiser-20270120.html",
    "category_en": "Food",
    "price_en": "$125"
+  },
+  {
+   "title": "Série d'apprentissage des arts et de la culture autochtones - Ras-de-cou en os",
+   "date": "2027-01-20",
+   "end_date": null,
+   "start_time": "18:00",
+   "venue": "Centre familial Falstaff",
+   "address": "35 Waterloo Street North, Stratford, ON N5A 5H6",
+   "category": "Communauté",
+   "price": "Gratuit",
+   "description": "Un atelier gratuit d'apprentissage des arts et de la culture autochtones sur les colliers ras-du-cou en os, animé par Christin Dennis, Knowledge Carrier.",
+   "url": "https://www.eventbrite.ca/e/indigenous-arts-and-cultural-learning-series-bone-chokers-tickets-2006415126655",
+   "image": null,
+   "featured": false,
+   "page": "events/indigenous-arts-and-cultural-learning-series-bone-chokers-20270120.html",
+   "category_en": "Community",
+   "price_en": "Free"
   },
   {
    "title": "L'IA au quotidien",
@@ -3350,6 +3435,23 @@
    "page": "events/introductory-mahjong-slaaa-55-20270122.html",
    "category_en": "Community",
    "price_en": "Free for members; $5 non-members"
+  },
+  {
+   "title": "Dîner Market Cafe au Local",
+   "date": "2027-01-22",
+   "end_date": null,
+   "start_time": "11:00",
+   "venue": "Centre alimentaire communautaire The Local",
+   "address": "612 Erie Street, Stratford, ON N5A 2P1",
+   "category": "Communauté",
+   "price": "Gratuit",
+   "description": "Dîner Market Cafe gratuit du vendredi au Local Community Food Centre, de 11 h à 13 h, ouvert à tout le monde sans inscription. Le marché communautaire à bas prix (Community Access Market) a lieu en même temps.",
+   "url": "",
+   "image": null,
+   "featured": false,
+   "page": "events/market-cafe-lunch-at-the-local-20270122.html",
+   "category_en": "Community",
+   "price_en": "Free"
   },
   {
    "title": "Souper-spectacle Yuk Yuk's",
@@ -3808,6 +3910,23 @@
    "featured": false,
    "page": "events/makerspace-open-lab-20270125.html",
    "category_en": "Workshop",
+   "price_en": "Free"
+  },
+  {
+   "title": "Repas communautaire au Local",
+   "date": "2027-01-25",
+   "end_date": null,
+   "start_time": "16:30",
+   "venue": "Centre alimentaire communautaire The Local",
+   "address": "612 Erie Street, Stratford, ON N5A 2P1",
+   "category": "Communauté",
+   "price": "Gratuit",
+   "description": "Souper communautaire gratuit du lundi au Local Community Food Centre, de 16 h 30 à 18 h, ouvert à tout le monde sans inscription. Le marché communautaire à bas prix (Community Access Market) a lieu en même temps, de 16 h à 18 h.",
+   "url": "",
+   "image": null,
+   "featured": false,
+   "page": "events/community-meal-at-the-local-20270125.html",
+   "category_en": "Community",
    "price_en": "Free"
   },
   {
@@ -4283,6 +4402,23 @@
    "image": null,
    "featured": false,
    "page": "events/poetry-stratford-live-20270128.html",
+   "category_en": "Community",
+   "price_en": "Free"
+  },
+  {
+   "title": "Dîner Market Cafe au Local",
+   "date": "2027-01-29",
+   "end_date": null,
+   "start_time": "11:00",
+   "venue": "Centre alimentaire communautaire The Local",
+   "address": "612 Erie Street, Stratford, ON N5A 2P1",
+   "category": "Communauté",
+   "price": "Gratuit",
+   "description": "Dîner Market Cafe gratuit du vendredi au Local Community Food Centre, de 11 h à 13 h, ouvert à tout le monde sans inscription. Le marché communautaire à bas prix (Community Access Market) a lieu en même temps.",
+   "url": "",
+   "image": null,
+   "featured": false,
+   "page": "events/market-cafe-lunch-at-the-local-20270129.html",
    "category_en": "Community",
    "price_en": "Free"
   },
