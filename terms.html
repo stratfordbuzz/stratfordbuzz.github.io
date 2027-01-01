@@ -7,6 +7,17 @@ try{var q=new URLSearchParams(location.search).get('lang');
 if(q==='fr'||q==='en')localStorage.setItem('buzz-lang',q);
 window.BUZZ_LANG=localStorage.getItem('buzz-lang')==='fr'?'fr':'en';
 if(window.BUZZ_LANG==='fr')document.documentElement.lang='fr-CA';}catch(e){window.BUZZ_LANG='en';}
+try{var m=new Date().getMonth()+1;
+var season=(m===12||m<=2)?'winter':(m<=5)?'spring':(m<=8)?'summer':'fall';
+window.BUZZ_SEASON=season;document.documentElement.dataset.season=season;
+var pre=/\/(blog|events)\//.test(location.pathname)?'../':'';
+var root=document.documentElement.style;
+root.setProperty('--hero-img',"url('"+pre+"assets/hero-"+season+".jpg')");
+root.setProperty('--hero-img-sm',"url('"+pre+"assets/hero-"+season+"-sm.jpg')");
+if(/(^|\/)(index\.html|contact\.html|blog\.html|resources\.html|sponsors\.html|terms\.html|liability\.html|remove-event\.html|submit-event\.html)?$/.test(location.pathname)||/\/blog\//.test(location.pathname)){
+var l=document.createElement('link');l.rel='preload';l.as='image';
+l.href=pre+'assets/hero-'+season+(window.innerWidth<=900?'-sm':'')+'.jpg';
+document.head.appendChild(l);}}catch(e){}
 </script>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T6JFC5QC"></script>
 <script>
@@ -41,8 +52,6 @@ if(window.BUZZ_LANG==='fr')document.documentElement.lang='fr-CA';}catch(e){windo
 <meta name="twitter:image:alt" content="Swans on the Avon River at dusk below a stone bridge in downtown Stratford, Ontario">
 <!-- seo:end -->
 <link rel="icon" type="image/jpeg" href="assets/favicon-64.jpg">
-<link rel="preload" as="image" href="assets/hero.jpg" media="(min-width:901px)">
-<link rel="preload" as="image" href="assets/hero-sm.jpg" media="(max-width:900px)">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/inter-latin.woff2">
 <style>@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url('assets/inter-latin.woff2') format('woff2')}
   .legal h2{margin-top:30px;font-size:1.25rem;font-weight:800;color:var(--text)}
@@ -58,6 +67,8 @@ if(window.BUZZ_LANG==='fr')document.documentElement.lang='fr-CA';}catch(e){windo
     --gold:#c9a227; --gold-soft:#7a5f00; --gold-dim:rgba(201,162,39,.14);
     --desc:#403c33; --lead:#454138; --tagline:#3f3b32;
     --controls-bg:rgba(255,255,255,.94);
+    --hero-img:url('assets/hero-winter.jpg'); --hero-img-sm:url('assets/hero-winter-sm.jpg');
+    --hero-img:url('assets/hero-winter.jpg'); --hero-img-sm:url('assets/hero-winter-sm.jpg');
     --hero-shade:linear-gradient(180deg,rgba(255,255,255,.66) 0%,rgba(255,255,255,.58) 45%,rgba(255,255,255,.97) 100%);
     --hero-meta-bg:rgba(255,255,255,.8); --hero-meta-line:rgba(154,123,20,.45);
     --hero-meta-text:#4a463c;
@@ -107,8 +118,8 @@ if(window.BUZZ_LANG==='fr')document.documentElement.lang='fr-CA';}catch(e){windo
   a{color:var(--gold-soft);text-decoration:none}
   a:hover{text-decoration:underline}
   header.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
-  header.hero::before{content:"";position:absolute;inset:0;background:url('assets/hero.jpg') center 62%/cover no-repeat;opacity:.85}
-  @media(max-width:900px){header.hero::before{background-image:url('assets/hero-sm.jpg')}}
+  header.hero::before{content:"";position:absolute;inset:0;background:var(--hero-img) center 62%/cover no-repeat;opacity:.85}
+  @media(max-width:900px){header.hero::before{background-image:var(--hero-img-sm)}}
   header.hero::after{content:"";position:absolute;inset:0;background:var(--hero-shade)}
   .hero-inner{position:relative;z-index:2;max-width:1060px;margin:0 auto;padding:30px 22px 24px;text-align:center}
   p.wordmark{font-weight:900;font-size:clamp(2.6rem,7vw,4.4rem);letter-spacing:-.02em;line-height:1.05}
@@ -293,5 +304,19 @@ fetch('events.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
 })();
 </script>
 <script src="assets/i18n.js" defer></script>
+
+<script>
+(function(){var h=document.querySelector('header.hero');if(!h)return;
+var s=window.BUZZ_SEASON||'winter',fr=window.BUZZ_LANG==='fr';
+var en={winter:'Winter in Stratford: snow on the Avon River bridge, swans on the water',
+spring:'Spring in Stratford: fresh green willows by the Avon River bridge, swans on the water',
+summer:'Summer in Stratford: lush willows by the Avon River bridge, swans on the water',
+fall:'Fall in Stratford: autumn colours by the Avon River bridge, swans on the water'};
+var frt={winter:'Hiver à Stratford : neige sur le pont de la rivière Avon, cygnes sur l\'eau',
+spring:'Printemps à Stratford : saules verts près du pont de la rivière Avon, cygnes sur l\'eau',
+summer:'Été à Stratford : saules luxuriants près du pont de la rivière Avon, cygnes sur l\'eau',
+fall:'Automne à Stratford : couleurs d\'automne près du pont de la rivière Avon, cygnes sur l\'eau'};
+h.setAttribute('role','img');h.setAttribute('aria-label',(fr?frt:en)[s]);})();
+</script>
 </body>
 </html>
