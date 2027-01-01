@@ -217,7 +217,10 @@ document.head.appendChild(l);}}catch(e){}
 <p>We're a local, independent community listings page, run right here in Stratford, Ontario — not affiliated with the City of Stratford, Destination Stratford, or the Stratford Festival.</p>
 <p>Got an event we should list, a correction to a listing, or a question about the site? Send us a message below, or email us directly — we'll get back to you.</p>
 <p><strong>We welcome sponsorship opportunities.</strong> If your Stratford business or organization would like to support Stratford Buzz and reach local event-goers, choose "Sponsorship" in the form below or email us — we'd love to hear from you.</p>
-<form id="contact-form" action="https://formsubmit.co/stratfordbuzz@northmail.ca" method="POST">
+<form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="c5adf0c9-fc20-4655-8c6e-286d6f46dcf6">
+<input type="hidden" name="from_name" value="Stratford Buzz">
+<input type="hidden" name="subject" value="Stratford Buzz contact">
 <h2>Send us a message</h2>
 <label>Your name<input type="text" name="name" required autocomplete="name"></label>
 <label>Your email<input type="email" name="email" required autocomplete="email"></label>
@@ -230,7 +233,7 @@ document.head.appendChild(l);}}catch(e){}
 <option>Other</option>
 </select></label>
 <label>Message<textarea name="message" required></textarea></label>
-<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
 <button type="submit" id="send-btn">Send message</button>
 <p class="form-status" id="form-status" role="status"></p>
 </form>
@@ -258,11 +261,13 @@ document.getElementById('contact-form').addEventListener('submit', async functio
   e.preventDefault();
   var btn=document.getElementById('send-btn'), status=document.getElementById('form-status');
   var data=Object.fromEntries(new FormData(this));
-  data._subject='Stratford Buzz contact: '+(data.topic||'Message');
-  data._template='table';
+  data.subject='Stratford Buzz contact: '+(data.topic||'Message');
+  data.access_key='c5adf0c9-fc20-4655-8c6e-286d6f46dcf6';
+  data.from_name='Stratford Buzz';
+  data.replyto=data.email||'';
   btn.disabled=true; btn.textContent='Sending…'; status.textContent=''; status.className='form-status';
   try{
-    var res=await fetch('https://formsubmit.co/ajax/stratfordbuzz@northmail.ca',{
+    var res=await fetch('https://api.web3forms.com/submit',{
       method:'POST',
       headers:{'Content-Type':'application/json','Accept':'application/json'},
       body:JSON.stringify(data)

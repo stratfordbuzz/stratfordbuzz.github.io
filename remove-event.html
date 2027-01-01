@@ -222,7 +222,10 @@ document.head.appendChild(l);}}catch(e){}
 <p><strong>Remove this event</strong> — if you're the organizer, venue, or performer and want your event taken down (or corrected), choose that below and tell us why.</p>
 <p><strong>Report a problem</strong> — anyone can flag a listing that's wrong: incorrect date, time, or venue, a cancelled event, a duplicate, or anything else that looks off. You don't need to be connected to the event.</p>
 <p>Either way, please include the link to the event's page here on Stratford Buzz so we can find it quickly, and use an email address we can reply to if we need to check anything with you. We'll review it and update or remove the listing where appropriate.</p>
-<form id="remove-form" action="https://formsubmit.co/stratfordbuzz@northmail.ca" method="POST">
+<form id="remove-form" action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="c5adf0c9-fc20-4655-8c6e-286d6f46dcf6">
+<input type="hidden" name="from_name" value="Stratford Buzz">
+<input type="hidden" name="subject" value="Stratford Buzz event removal/report">
 <h2>Remove or report an event</h2>
 <label>What would you like to do?
 <select name="request_type" id="request-type">
@@ -246,7 +249,7 @@ document.head.appendChild(l);}}catch(e){}
 <label>Reason
 <select name="reason" id="reason"></select></label>
 <label>Message<textarea name="message" placeholder="Anything else we should know?"></textarea></label>
-<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
 <button type="submit" id="send-btn">Send request</button>
 <p class="form-status" id="form-status" role="status"></p>
 </form>
@@ -289,11 +292,13 @@ document.getElementById('remove-form').addEventListener('submit', async function
   var btn=document.getElementById('send-btn'), status=document.getElementById('form-status');
   var data=Object.fromEntries(new FormData(this));
   var kind=(data.request_type==='Report a problem')?'event report':'event removal request';
-  data._subject='Stratford Buzz '+kind+': '+(data.event_title||'Event');
-  data._template='table';
+  data.subject='Stratford Buzz '+kind+': '+(data.event_title||'Event');
+  data.access_key='c5adf0c9-fc20-4655-8c6e-286d6f46dcf6';
+  data.from_name='Stratford Buzz';
+  data.replyto=data.email||'';
   btn.disabled=true; btn.textContent='Sending…'; status.textContent=''; status.className='form-status';
   try{
-    var res=await fetch('https://formsubmit.co/ajax/stratfordbuzz@northmail.ca',{
+    var res=await fetch('https://api.web3forms.com/submit',{
       method:'POST',
       headers:{'Content-Type':'application/json','Accept':'application/json'},
       body:JSON.stringify(data)

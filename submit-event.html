@@ -221,7 +221,10 @@ document.head.appendChild(l);}}catch(e){}
 <p class="lead">Running something in Stratford? Tell us about it and we'll add it to Stratford Buzz.</p>
 <p>We list events in <strong>Stratford, Ontario</strong> — concerts, theatre, markets, festivals, family activities, workshops, community gatherings, and more. Submissions are <strong>reviewed before listing</strong>, so please give us the details below as accurately as you can, and include a link to the organizer's own event page (tickets, registration, or announcement) if there is one — that's the page we'll link visitors to.</p>
 <p>Recurring event? Use the recurring field to list the other dates or the pattern (for example, "every Saturday" or "Jan 10, Feb 14, Mar 14") and we'll list each date. Use an email address we can reply to in case we need to check anything with you.</p>
-<form id="submit-form" action="https://formsubmit.co/stratfordbuzz@northmail.ca" method="POST">
+<form id="submit-form" action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="c5adf0c9-fc20-4655-8c6e-286d6f46dcf6">
+<input type="hidden" name="from_name" value="Stratford Buzz">
+<input type="hidden" name="subject" value="Stratford Buzz event submission">
 <h2>Event details</h2>
 <label>Your name<input type="text" name="name" required autocomplete="name"></label>
 <label>Your email<input type="email" name="email" required autocomplete="email"></label>
@@ -256,7 +259,7 @@ document.head.appendChild(l);}}catch(e){}
 <label>Event link (organizer page)<input type="url" name="event_link" placeholder="https://…" inputmode="url"></label>
 <label>Description<textarea name="description" required placeholder="What is it, who is it for, and anything visitors should know?"></textarea></label>
 <label>Recurring? Other dates or pattern (optional)<input type="text" name="recurring" placeholder="e.g. Every Saturday, or Jan 10 / Feb 14 / Mar 14"></label>
-<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
 <button type="submit" id="send-btn">Submit event</button>
 <p class="form-status" id="form-status" role="status"></p>
 </form>
@@ -284,25 +287,27 @@ document.getElementById('submit-form').addEventListener('submit', async function
   e.preventDefault();
   var btn=document.getElementById('send-btn'), status=document.getElementById('form-status');
   var data=Object.fromEntries(new FormData(this));
-  data._subject='Stratford Buzz event submission: '+(data.event_title||'Event');
-  data._template='table';
+  data.subject='Stratford Buzz event submission: '+(data.event_title||'Event');
+  data.access_key='c5adf0c9-fc20-4655-8c6e-286d6f46dcf6';
+  data.from_name='Stratford Buzz';
+  data.replyto=data.email||'';
   btn.disabled=true; btn.textContent='Sending…'; status.textContent=''; status.className='form-status';
   try{
-    var res=await fetch('https://formsubmit.co/ajax/stratfordbuzz@northmail.ca',{
+    var res=await fetch('https://api.web3forms.com/submit',{
       method:'POST',
       headers:{'Content-Type':'application/json','Accept':'application/json'},
       body:JSON.stringify(data)
     });
     var out=await res.json();
     if(String(out.success)==='true'){
-      status.textContent='Thanks — your event is on its way. We'll review it and add it to Stratford Buzz if it fits; we'll email you if we need anything else.';
+      status.textContent='Thanks — your event is on its way. We\'ll review it and add it to Stratford Buzz if it fits; we\'ll email you if we need anything else.';
       status.classList.add('ok'); this.reset();
     }else{
-      status.textContent='Hmm, that didn't go through. Please email us directly at stratfordbuzz@northmail.ca.';
+      status.textContent='Hmm, that didn\'t go through. Please email us directly at stratfordbuzz@northmail.ca.';
       status.classList.add('err');
     }
   }catch(err){
-    status.textContent='Hmm, that didn't go through. Please email us directly at stratfordbuzz@northmail.ca.';
+    status.textContent='Hmm, that didn\'t go through. Please email us directly at stratfordbuzz@northmail.ca.';
     status.classList.add('err');
   }
   btn.disabled=false; btn.textContent='Submit event';

@@ -225,14 +225,17 @@ document.head.appendChild(l);}}catch(e){}
 </div>
 <h2 class="invite-title" data-fr="Devenez commanditaire">Become a sponsor</h2>
 <p class="invite-copy" data-fr="Vous voulez appuyer Stratford Buzz et rejoindre les gens qui sortent à Stratford? Les commanditaires apparaissent sur chaque page du site. Dites-nous quelques mots sur votre entreprise ci-dessous, ou écrivez-nous à stratfordbuzz@northmail.ca — nous serons ravis de vous entendre.">Want to support Stratford Buzz and reach local event-goers? Sponsors appear on every page of the site. Tell us a bit about your business below, or email us at <a href="mailto:stratfordbuzz@northmail.ca">stratfordbuzz@northmail.ca</a> — we'd love to hear from you.</p>
-<form id="sponsor-form" action="https://formsubmit.co/stratfordbuzz@northmail.ca" method="POST">
+<form id="sponsor-form" action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="c5adf0c9-fc20-4655-8c6e-286d6f46dcf6">
+<input type="hidden" name="from_name" value="Stratford Buzz">
+<input type="hidden" name="subject" value="Stratford Buzz sponsorship inquiry">
 <h3 data-fr="Demande de commandite">Sponsorship inquiry</h3>
 <label><span data-fr="Votre nom">Your name</span><input type="text" name="name" required autocomplete="name"></label>
 <label><span data-fr="Nom de l'entreprise">Business name</span><input type="text" name="business" required autocomplete="organization"></label>
 <label><span data-fr="Votre courriel">Your email</span><input type="email" name="email" required autocomplete="email"></label>
 <label><span data-fr="Téléphone (facultatif)">Phone (optional)</span><input type="tel" name="phone" autocomplete="tel"></label>
 <label><span data-fr="Message">Message</span><textarea name="message" required></textarea></label>
-<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
 <button type="submit" id="send-btn" data-fr="Envoyer la demande">Send inquiry</button>
 <p class="form-status" id="form-status" role="status"></p>
 </form>
@@ -257,11 +260,13 @@ document.getElementById('sponsor-form').addEventListener('submit', async functio
   var fr=window.BUZZ_LANG==='fr';
   var btn=document.getElementById('send-btn'), status=document.getElementById('form-status');
   var data=Object.fromEntries(new FormData(this));
-  data._subject='Stratford Buzz sponsorship inquiry: '+(data.business||'Sponsor');
-  data._template='table';
+  data.subject='Stratford Buzz sponsorship inquiry: '+(data.business||'Sponsor');
+  data.access_key='c5adf0c9-fc20-4655-8c6e-286d6f46dcf6';
+  data.from_name='Stratford Buzz';
+  data.replyto=data.email||'';
   btn.disabled=true; btn.textContent=fr?'Envoi en cours…':'Sending…'; status.textContent=''; status.className='form-status';
   try{
-    var res=await fetch('https://formsubmit.co/ajax/stratfordbuzz@northmail.ca',{
+    var res=await fetch('https://api.web3forms.com/submit',{
       method:'POST',
       headers:{'Content-Type':'application/json','Accept':'application/json'},
       body:JSON.stringify(data)
